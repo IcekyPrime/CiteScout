@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>著名学者引用智能体 · 后端演示</title>
+  <style>
+    :root {
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --primary: #1d4ed8;
+      --primary-dark: #1e40af;
+      --ok: #047857;
+      --warn: #b45309;
+      --bad: #b91c1c;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
+    header h1 { font-size: 24px; margin: 0 0 6px; }
+    header p { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
+    .grid { display: grid; grid-template-columns: 380px 1fr; gap: 18px; align-items: start; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    }
+    .card + .card { margin-top: 18px; }
+    .card h2 { font-size: 16px; margin: 0 0 14px; }
+    label { display: block; font-size: 13px; color: var(--muted); margin: 10px 0 4px; }
+    input {
+      width: 100%;
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--text);
+      background: #fff;
+    }
+    input:focus { outline: 2px solid #bfdbfe; border-color: var(--primary); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    button {
+      width: 100%;
+      margin-top: 16px;
+      padding: 11px 14px;
+      border: 0;
+      border-radius: 9px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--primary-dark); }
+    button:disabled { background: #93a3b8; cursor: not-allowed; }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 10px; }
+    .status-line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #e5e7eb;
+      color: #374151;
+    }
+    .badge.running { background: #dbeafe; color: #1e40af; }
+    .badge.completed { background: #d1fae5; color: #047857; }
+    .badge.failed { background: #fee2e2; color: #b91c1c; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .log {
+      margin-top: 12px;
+      max-height: 280px;
+      overflow: auto;
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 9px;
+      padding: 12px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+      line-height: 1.55;
+    }
+    .log div { margin-bottom: 6px; word-break: break-word; }
+    .log .step { color: #93c5fd; }
+    .log .action { color: #fbbf24; }
+    .log .result { color: #86efac; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 14px; }
+    @media (max-width: 620px) { .stats { grid-template-columns: 1fr 1fr; } }
+    .stat { background: #f9fafb; border: 1px solid var(--line); border-radius: 9px; padding: 10px 12px; }
+    .stat b { display: block; font-size: 20px; line-height: 1.2; }
+    .stat span { font-size: 12px; color: var(--muted); }
+    .report-link {
+      display: inline-block;
+      margin: 4px 0 12px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .report-link:hover { text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; font-size: 12px; background: #f9fafb; }
+    td.title { max-width: 340px; }
+    .quote { color: #374151; font-size: 12px; }
+    .empty { color: var(--muted); font-size: 13px; padding: 12px 0; }
+    details { margin-top: 12px; }
+    summary { cursor: pointer; color: var(--primary); font-size: 13px; }
+    pre { background: #f9fafb; border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow: auto; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>著名学者引用智能体 · 后端演示</h1>
+      <p>输入学者与调查范围，运行一次真实调研，查看报告、证据表、覆盖统计和 Agent 决策过程。正式前端由成员 B 负责，本页仅用于后端联调与验收演示。</p>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>输入</h2>
+        <label for="name">学者姓名</label>
+        <input id="name" value="俞凯" />
+
+        <label for="institution">所属机构</label>
+        <input id="institution" value="Shanghai Jiao Tong University" />
+
+        <div class="row">
+          <div>
+            <label for="yearFrom">起始年份</label>
+            <input id="yearFrom" type="number" value="2015" />
+          </div>
+          <div>
+            <label for="yearTo">结束年份</label>
+            <input id="yearTo" type="number" value="2026" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="works">代表作数量</label>
+            <input id="works" type="number" min="1" max="10" value="1" />
+          </div>
+          <div>
+            <label for="citations">每篇核查引用数</label>
+            <input id="citations" type="number" min="1" max="20" value="2" />
+          </div>
+        </div>
+
+        <button id="runBtn" onclick="startRun()">开始运行</button>
+        <p class="hint">最小验证建议：1 篇代表作 × 2 篇引用，约 1–3 分钟。首次运行需要下载 PDF，可能更慢。</p>
+      </section>
+
+      <div>
+        <section class="card">
+          <h2>运行状态</h2>
+          <div class="status-line">
+            <span id="statusBadge" class="badge">未开始</span>
+            <span id="runId" class="meta"></span>
+            <span id="elapsed" class="meta"></span>
+          </div>
+          <div id="errorBox" class="empty" style="color: var(--bad); display: none;"></div>
+          <div id="log" class="log"><div class="meta" style="color:#94a3b8">等待开始…</div></div>
+        </section>
+
+        <section class="card" id="resultCard" style="display: none;">
+          <h2>结果</h2>
+          <div class="stats">
+            <div class="stat"><b id="statWorks">0</b><span>代表作</span></div>
+            <div class="stat"><b id="statEvidence">0</b><span>证据</span></div>
+            <div class="stat"><b id="statPositive">0</b><span>正向证据</span></div>
+            <div class="stat"><b id="statFulltext">0</b><span>解析全文</span></div>
+          </div>
+          <a id="reportLink" class="report-link" target="_blank" rel="noopener">打开完整报告 →</a>
+          <div id="evidenceWrap">
+            <div class="empty">运行完成后显示证据表。</div>
+          </div>
+          <details>
+            <summary>查看覆盖统计 coverage.json</summary>
+            <pre id="coverageBox">{}</pre>
+          </details>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let timer = null;
+    let startedAt = 0;
+    let seenEvents = new Set();
+
+    function setStatus(status) {
+      const badge = $("statusBadge");
+      badge.textContent = status;
+      badge.className = "badge " + (status === "running" || status === "completed" || status === "failed" ? status : "");
+    }
+
+    function startTimer() {
+      startedAt = Date.now();
+      if (timer) clearInterval(timer);
+      timer = setInterval(() => {
+        const sec = Math.floor((Date.now() - startedAt) / 1000);
+        $("elapsed").textContent = `已用时 ${sec}s`;
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timer) clearInterval(timer);
+      timer = null;
+    }
+
+    function resetLog() {
+      seenEvents = new Set();
+      $("log").innerHTML = "";
+      $("errorBox").style.display = "none";
+      $("resultCard").style.display = "none";
+    }
+
+    function addLog(ev) {
+      const key = `${ev.ts}|${ev.step}|${ev.target_id}|${ev.action}`;
+      if (seenEvents.has(key)) return;
+      seenEvents.add(key);
+      const line = document.createElement("div");
+      const time = (ev.ts || "").slice(11, 19);
+      line.innerHTML =
+        `<span class="step">[${time}] ${escapeHtml(ev.step || "")}</span> ` +
+        `<span class="action">${escapeHtml(ev.action || "")}</span> ` +
+        `${escapeHtml(ev.trigger || "")} ` +
+        `<span class="result">${escapeHtml(ev.result || "")}</span>`;
+      $("log").appendChild(line);
+      $("log").scrollTop = $("log").scrollHeight;
+    }
+
+    function escapeHtml(value) {
+      return String(value == null ? "" : value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    async function startRun() {
+      const name = $("name").value.trim();
+      if (!name) {
+        alert("请填写学者姓名");
+        return;
+      }
+      const works = Math.max(1, parseInt($("works").value || "1", 10));
+      const citations = Math.max(1, parseInt($("citations").value || "2", 10));
+      const body = {
+        target: {
+          name: name,
+          institution: $("institution").value.trim(),
+          aliases: []
+        },
+        scope: {
+          year_from: parseInt($("yearFrom").value || "2015", 10),
+          year_to: parseInt($("yearTo").value || "2026", 10),
+          max_representative_works: works,
+          max_citing_per_work: citations,
+          max_fulltext_per_work: citations
+        },
+        focus: {
+          method_adoption: true,
+          positive_assessment: true,
+          research_extension: true,
+          notable_scholar_citation: true
+        }
+      };
+
+      $("runBtn").disabled = true;
+      resetLog();
+      setStatus("running");
+      $("runId").textContent = "";
+      startTimer();
+
+      try {
+        const resp = await fetch("/api/research/run", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(body)
+        });
+        if (!resp.ok) {
+          const text = await resp.text();
+          throw new Error(`HTTP ${resp.status}: ${text}`);
+        }
+        const data = await resp.json();
+        $("runId").textContent = `run_id: ${data.run_id}`;
+        poll(data.run_id);
+      } catch (err) {
+        fail(err.message || String(err));
+      }
+    }
+
+    async function poll(runId) {
+      try {
+        const resp = await fetch(`/api/research/${encodeURIComponent(runId)}`);
+        if (!resp.ok) throw new Error(`状态查询失败：HTTP ${resp.status}`);
+        const data = await resp.json();
+        setStatus(data.status);
+
+        await refreshTrace(runId);
+
+        if (data.status === "completed") {
+          stopTimer();
+          $("runBtn").disabled = false;
+          await loadResult(runId, data);
+          return;
+        }
+        if (data.status === "failed") {
+          fail(data.error || "运行失败");
+          return;
+        }
+        setTimeout(() => poll(runId), 2500);
+      } catch (err) {
+        fail(err.message || String(err));
+      }
+    }
+
+    async function refreshTrace(runId) {
+      try {
+        const resp = await fetch(`/api/research/${encodeURIComponent(runId)}/trace`);
+        if (!resp.ok) return;
+        const events = await resp.json();
+        (events || []).forEach(addLog);
+      } catch (_) {
+        // 运行早期 trace 文件可能还没生成，忽略。
+      }
+    }
+
+    async function loadResult(runId, data) {
+      const summary = data.summary || {};
+      const coverage = summary.coverage || {};
+      $("statWorks").textContent = summary.works || 0;
+      $("statEvidence").textContent = summary.evidence || 0;
+      $("statPositive").textContent = coverage.positive_evidence || 0;
+      $("statFulltext").textContent = coverage.fulltext_parsed || 0;
+      $("coverageBox").textContent = JSON.stringify(coverage, null, 2);
+      $("reportLink").href = `/api/research/${encodeURIComponent(runId)}/report`;
+      $("resultCard").style.display = "block";
+
+      try {
+        const resp = await fetch(`/api/research/${encodeURIComponent(runId)}/evidence`);
+        const evidence = await resp.json();
+        renderEvidence(evidence || []);
+      } catch (err) {
+        $("evidenceWrap").innerHTML = `<div class="empty" style="color:var(--bad)">证据表加载失败：${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    function renderEvidence(items) {
+      if (!items.length) {
+        $("evidenceWrap").innerHTML = '<div class="empty">本次没有生成证据记录。</div>';
+        return;
+      }
+      const rows = items.map((e) => {
+        const type = escapeHtml(e.citation_type || "");
+        const status = escapeHtml(e.verification_status || "");
+        const title = escapeHtml(e.citing_title || "");
+        const quote = escapeHtml((e.citation_context || "").slice(0, 180));
+        const link = e.source_url
+          ? `<a href="${escapeHtml(e.source_url)}" target="_blank" rel="noopener">来源</a>`
+          : "";
+        return `<tr>
+          <td>${escapeHtml(e.evidence_id || "")}</td>
+          <td>${type}</td>
+          <td>${status}</td>
+          <td class="title">${title}<div class="quote">${quote}</div></td>
+          <td>${link}</td>
+        </tr>`;
+      }).join("");
+      $("evidenceWrap").innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>引用性质</th><th>核验状态</th><th>引用论文 / 原文片段</th><th>链接</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>`;
+    }
+
+    function fail(message) {
+      stopTimer();
+      $("runBtn").disabled = false;
+      setStatus("failed");
+      const box = $("errorBox");
+      box.style.display = "block";
+      box.textContent = `运行失败：${message}`;
+    }
+  </script>
+</body>
+</html>

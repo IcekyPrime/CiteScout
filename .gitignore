@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+cache/
+*.log
+.DS_Store
+Thumbs.db
+outputs/**/pdfs/

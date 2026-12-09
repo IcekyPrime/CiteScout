@@ -1,0 +1,126 @@
+# {{ scholar.name }} 学术影响力调研报告（系统原始输出）
+
+> run_id：{{ run_id }}  
+> 生成时间：{{ generated_at }}  
+> 说明：本报告由 Scholar Citation Audit 系统自动生成，未经人工润色；人工修正须在附录中单独标明。
+
+## 摘要
+
+本次调研以 {{ scholar.name }}（{{ scholar.english_name }}，{{ scholar.institution }}）为对象，时间范围 {{ request.scope.year_from }}–{{ request.scope.year_to }} 年，共筛选 {{ works|length }} 篇代表作，追踪后续引用文献 {{ coverage.candidates_selected }} 篇，取得并解析全文 {{ coverage.fulltext_parsed }} 篇。
+
+在可回查原文的材料中，识别出 {{ stats.positive }} 条正向实质引用证据（方法采用、方法扩展或明确正面评价），{{ stats.filtered }} 条经正文核查后按规则过滤（仅数据复用、背景提及或负向讨论），{{ stats.unknown }} 条因全文缺失或引文无法回查而未能确认用途。
+
+上述结论严格限定于本次实际核查的材料；未取得全文的文献不纳入正向统计，也不据此推断其不存在正向引用。
+
+## 一、调研对象与范围
+
+- 学者：{{ scholar.name }} / {{ scholar.english_name }}
+- 机构：{{ scholar.institution }}{% if scholar.lab %}（{{ scholar.lab }}）{% endif %}
+- 主页：{{ scholar.homepage or "未提供" }}
+- 时间范围：{{ request.scope.year_from }}–{{ request.scope.year_to }}
+- 代表作上限：{{ request.scope.max_representative_works }} 篇
+- 单篇代表作核查引用上限：{{ request.scope.max_citing_per_work }} 篇
+- 关注方向：{{ focus | tojson }}
+
+## 二、数据源与方法
+
+1. 学者身份与论文清单：优先使用课程学者库与 X-LANCE 官方论文数据；消歧依据为姓名、英文名、机构与作者列表位置。
+2. 被引关系：Semantic Scholar Academic Graph API；OpenAlex 作为可选补充（未配置 Key 时自动降级）。
+3. 全文获取顺序：ACL Anthology 正式版 → arXiv 预印本 → 出版社/机构开放获取版 → Unpaywall。
+4. 引用语境定位：先在参考文献中匹配目标论文条目，再用编号或作者-年份在正文中定位，抽取上下文；上下文过短时自动扩展。
+5. 引用性质判断：大模型仅依据给定上下文输出结构化判断，且要求逐字引文；引文无法在原文中回查时降级为 UNKNOWN。
+
+## 三、代表作筛选
+
+| 编号 | 代表作 | 年份 / 发表处 | 被引 | 作者角色 | 入选理由 |
+|---|---|---|---|---|---|
+{% for w in work_rows -%}
+| W{{ "%02d"|format(loop.index) }} | {{ w.work.title }} | {{ w.work.year or "?" }} / {{ w.work.venue or "未知" }} | {{ w.work.citation_count if w.work.citation_count is not none else "未取得" }} | 第 {{ w.work.teacher_role.author_position or "?" }} / {{ w.work.teacher_role.total_authors or "?" }} 位 | {{ w.work.selection_reasons | join("；") }} |
+{% endfor %}
+
+筛选规则：按 Semantic Scholar 被引次数优先排序，其次参考会议/期刊层级与发表年份；预筛阶段综合考虑目标学者的署名位置与研究方向相关性。未取得被引数据的论文不直接排除，但在排序中处于劣势。
+
+## 四、逐篇引用影响力分析
+
+{% for w in work_rows %}
+### W{{ "%02d"|format(loop.index) }} {{ w.work.title }}
+
+- 作者：{{ w.work.authors | join(", ") }}
+- 发表：{{ w.work.venue or "未知" }} {{ w.work.year or "" }}
+- 被引：{{ w.work.citation_count if w.work.citation_count is not none else "未取得" }}
+- 作者角色：{{ w.work.teacher_role.author_role_evidence }}
+- 核查统计：候选 {{ w.work.candidate_count }} 篇；取得全文 {{ w.fulltext_obtained }} 篇；正向证据 {{ w.positive|length }} 条；过滤 {{ w.filtered|length }} 条；未确认 {{ w.unknown|length }} 条。
+
+{% if w.positive %}
+**正向实质引用证据**
+
+| 证据 | 引用论文 | 性质 | 原文片段 | 位置 |
+|---|---|---|---|---|
+{% for e in w.positive -%}
+| {{ e.evidence_id }} | {{ e.citing_title }}（{{ e.citing_year or "?" }}） | {{ e.citation_types | map("type_label") | join(" + ") }} | {{ e.citation_context | truncate(180) }} | {{ e.context_position }} |
+{% endfor %}
+{% else %}
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+{% endif %}
+{% if w.filtered %}
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+{% for e in w.filtered -%}
+| {{ e.evidence_id }} | {{ e.citing_title }}（{{ e.citing_year or "?" }}） | {{ e.citation_types | map("type_label") | join(" + ") }} | {{ e.decision_note or e.llm_reasoning or "按规则过滤" }} |
+{% endfor %}
+{% endif %}
+{% if w.unknown %}
+**未能确认用途**
+
+| 证据 | 引用论文 | 状态 | 原因 |
+|---|---|---|---|
+{% for e in w.unknown -%}
+| {{ e.evidence_id }} | {{ e.citing_title }}（{{ e.citing_year or "?" }}） | {{ e.verification_status }} | {{ e.decision_note or ("已取得全文，但模型未给出可回查的实质判断" if e.verification_status == "VERIFIED_FULLTEXT" else "未取得可解析全文") }} |
+{% endfor %}
+{% endif %}
+
+{% endfor %}
+
+## 五、覆盖统计
+
+| 指标 | 数值 |
+|---|---|
+| 代表作数 | {{ coverage.works_selected }} |
+| 有引用记录的代表作 | {{ coverage.works_with_citations }} |
+| 检索到的候选引用（原始 / 去重后 / 最终核查） | {{ coverage.candidates_found }} / {{ coverage.candidates_deduped }} / {{ coverage.candidates_selected }} |
+| 尝试获取全文 | {{ coverage.fulltext_attempted }} |
+| 成功获取全文 | {{ coverage.fulltext_obtained }} |
+| 成功解析全文 | {{ coverage.fulltext_parsed }} |
+| 定位到引用语境 | {{ coverage.context_located }} |
+| 完成分类 | {{ coverage.classified }} |
+| 正向证据 | {{ coverage.positive_evidence }} |
+| 过滤（数据复用/背景/负向） | {{ coverage.filtered_negative_or_background }} |
+| 全文缺失导致未知 | {{ coverage.unknown_due_to_missing_fulltext }} |
+| 引文回查失败 | {{ coverage.quote_verification_failed }} |
+
+失败来源统计：{{ coverage.failed_sources | tojson }}
+
+## 六、Agent 自主决策记录
+
+| 时间 | 步骤 | 动作 | 触发 | 结果 |
+|---|---|---|---|---|
+{% for e in trace if e.action -%}
+| {{ e.ts }} | {{ e.step }} | {{ e.action }} | {{ e.trigger }} | {{ e.result }} |
+{% endfor %}
+
+## 七、局限与未知
+
+{% for n in notes -%}
+- {{ n }}
+{% endfor %}
+- 未被本次实际取得并解析的材料，不纳入结论范围。
+- 全文缺失与“读过正文确认无正向引用”严格区分；前者标记为未知。
+- 引用者名单中的知名学者只作为候选提示，未取得个人显性评价证据时不表述为“该学者评价了目标论文”。
+- 预印本与正式版按 DOI / arXiv ID / 标题去重，同一论文的多处引用不重复计为多份独立支持。
+
+## 附录：证据表
+
+完整字段见同目录 `evidence.csv` 与 `evidence.json`。每条证据均可通过 `source_url` 与 `citation_context` 回查原文。

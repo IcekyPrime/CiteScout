@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kai-yu",
+    "name": "俞凯",
+    "english_name": "Kai Yu",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/index_zh.html",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "kai.yu@sjtu.edu.cn",
+    "research_interests": [
+      "speech recognition",
+      "speech synthesis",
+      "spoken dialogue systems",
+      "conversational agents",
+      "multimodal large language models",
+      "speech and audio processing"
+    ],
+    "research_interests_zh": [
+      "语音及音频信息处理",
+      "自然语言处理与对话智能体",
+      "多模态大语言模型与交互"
+    ],
+    "aliases": ["Kai Yu", "Yu Kai"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "lu-chen",
+    "name": "陈露",
+    "english_name": "Lu Chen",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "COAI / X-LANCE",
+    "homepage": "https://coai-sjtu.github.io/",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "chenlusz@sjtu.edu.cn",
+    "research_interests": [
+      "dialogue systems",
+      "large language models",
+      "agents",
+      "AI for science"
+    ],
+    "research_interests_zh": [
+      "对话系统",
+      "大语言模型",
+      "智能体",
+      "科学智能"
+    ],
+    "aliases": ["Lu Chen"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "rui-wang",
+    "name": "王瑞",
+    "english_name": "Rui Wang",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "",
+    "homepage": "",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "",
+    "research_interests": [
+      "speech processing",
+      "large language models"
+    ],
+    "research_interests_zh": [
+      "语音处理",
+      "大语言模型"
+    ],
+    "aliases": ["Rui Wang"],
+    "seed_papers": "integration/xlance_papers.json"
+  }
+]
