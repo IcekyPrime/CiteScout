@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+
+  /* 文本与表面 */
+  --ink: #1b1f24;
+  --ink-soft: #3f4753;
+  --muted: #5b6572;
+  --line: #e3e7ec;
+  --line-strong: #cfd6e0;
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-soft: #fbfcfd;
+  --surface-sunken: #f3f5f8;
+  --track: #eef1f5;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --overlay: rgba(15, 19, 24, 0.45);
+
+  /* 品牌与焦点 */
+  --accent: #2c5cc5;
+  --accent-weak: #eaf0fb;
+  --focus: #2c5cc5;
+  --cta-ink: #ffffff;
+  --spot-gold: #d4b13a;
+
+  /* 语义状态色 */
+  --ok-bg: #eef7ef;
+  --ok-line: #a5d6a7;
+  --ok-ink: #1b5e20;
+  --warn-bg: #fff8ec;
+  --warn-line: #f0c98a;
+  --warn-ink: #7a4f00;
+  --info-bg: #f2f6fd;
+  --info-line: #c9d8f2;
+  --info-ink: #26406e;
+  --danger-bg: #fdf1f1;
+  --danger-line: #efc2c2;
+  --danger-ink: #8b2020;
+
+  --intent-adopt: #2e7d32;
+  --intent-extend: #1565c0;
+  --intent-praise: #00838f;
+  --intent-data: #b26a00;
+  --intent-bg: #6b7280;
+  --intent-neg: #c62828;
+  --intent-unknown: #9ca3af;
+  --notable: #a97400;
+
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --font-sans: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-num: "Inter", "SF Mono", ui-monospace, monospace;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --r-1: 4px;
+  --r-2: 8px;
+  --r-3: 12px;
+  --sh-1: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --sh-2: 0 8px 24px rgba(16, 24, 40, 0.08);
+  --maxw: 1280px;
+}
+
+/* 深色模式：只覆盖颜色类变量，尺寸与字体保持不变 */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ink: #e7eaef;
+  --ink-soft: #c3cbd6;
+  --muted: #9aa5b4;
+  --line: #2b323b;
+  --line-strong: #3a434f;
+  --bg: #0f1318;
+  --surface: #161c23;
+  --surface-soft: #1b222b;
+  --surface-sunken: #1e262f;
+  --track: #26303b;
+  --header-bg: rgba(15, 19, 24, 0.92);
+  --overlay: rgba(0, 0, 0, 0.62);
+
+  --accent: #7aa2ff;
+  --accent-weak: #1c2a44;
+  --focus: #9ab8ff;
+  --cta-ink: #0b1220;
+  --spot-gold: #8a6a1a;
+
+  --ok-bg: #16281a;
+  --ok-line: #2e5b35;
+  --ok-ink: #8fd39a;
+  --warn-bg: #2a2113;
+  --warn-line: #5c451f;
+  --warn-ink: #e6c087;
+  --info-bg: #14202f;
+  --info-line: #2a4664;
+  --info-ink: #a8c6ea;
+  --danger-bg: #2b1616;
+  --danger-line: #5c2a2a;
+  --danger-ink: #efa3a3;
+
+  --sh-1: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --sh-2: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+  --intent-data: #e0a24a;
+  --notable: #d9b25e;
+}
