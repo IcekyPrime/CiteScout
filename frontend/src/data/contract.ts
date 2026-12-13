@@ -1,0 +1,199 @@
+/**
+ * 与后端（A 模块）的数据契约，字段名与 `docs/interface_contract.md` 保持一致。
+ * 前端只读这些字段，不推断、不补全。
+ */
+
+export type CitationType =
+  | 'METHOD_ADOPTION'
+  | 'METHOD_EXTENSION'
+  | 'POSITIVE_ASSESSMENT'
+  | 'DATASET_REUSE_ONLY'
+  | 'BACKGROUND_MENTION'
+  | 'NEGATIVE_OR_LIMITATION'
+  | 'UNKNOWN';
+
+export type VerificationStatus =
+  | 'VERIFIED_FULLTEXT'
+  | 'PARTIAL_ABSTRACT_ONLY'
+  | 'FULLTEXT_UNAVAILABLE'
+  | 'NOT_CHECKED';
+
+export type Stance = 'POSITIVE' | 'NEUTRAL' | 'NEGATIVE' | 'UNCLEAR';
+export type RunStatus = 'running' | 'completed' | 'failed';
+
+export interface AuthorRole {
+  author_position: number | null;
+  total_authors: number | null;
+  is_first_author: boolean;
+  is_corresponding_author: boolean | null;
+  is_co_first_author: boolean | null;
+  author_role_evidence: string;
+}
+
+export interface RepresentativeWork {
+  paper_id: string;
+  title: string;
+  authors: string[];
+  year: number | null;
+  venue: string;
+  doi: string;
+  arxiv_id: string;
+  acl_id: string;
+  citation_count: number | null;
+  abstract: string;
+  open_access_pdf: string;
+  source: string;
+  teacher_role: AuthorRole;
+  selection_reasons: string[];
+  direction_relevance: number;
+  candidate_count: number;
+}
+
+export interface EvidenceRecord {
+  evidence_id: string;
+  target_paper_id: string;
+  target_title: string;
+  citing_paper_id: string;
+  citing_title: string;
+  citing_authors: string[];
+  citing_year: number | null;
+  citation_context: string;
+  context_position: string;
+  source_url: string;
+  paper_version: string;
+  citation_type: CitationType;
+  citation_types: CitationType[];
+  stance: Stance;
+  author_honor_evidence: string[];
+  verification_status: VerificationStatus;
+  quote_verified: boolean;
+  confidence: number;
+  decision_note: string;
+  llm_reasoning: string;
+}
+
+export interface Coverage {
+  works_selected: number;
+  works_with_citations: number;
+  candidates_found: number;
+  candidates_deduped: number;
+  candidates_selected: number;
+  fulltext_attempted: number;
+  fulltext_obtained: number;
+  fulltext_parsed: number;
+  context_located: number;
+  classified: number;
+  positive_evidence: number;
+  filtered_negative_or_background: number;
+  unknown_due_to_missing_fulltext: number;
+  quote_verification_failed: number;
+  failed_sources: Record<string, number>;
+  notes: string[];
+}
+
+export interface TraceEvent {
+  ts: string;
+  run_id: string;
+  step: string;
+  target_id: string;
+  action: string;
+  trigger: string;
+  tool: string;
+  tool_args: Record<string, unknown>;
+  result: string;
+  rationale: string;
+  state_before: string;
+  state_after: string;
+}
+
+export interface ScholarInfo {
+  id?: string;
+  name: string;
+  english_name?: string;
+  institution?: string;
+  lab?: string;
+  homepage?: string;
+  orcid?: string;
+  openalex_id?: string;
+  email?: string;
+  research_interests?: string[];
+  research_interests_zh?: string[];
+  aliases?: string[];
+}
+
+export interface ResearchRequest {
+  target: {
+    name: string;
+    institution: string;
+    homepage: string;
+    orcid: string;
+    openalex_id: string;
+    aliases: string[];
+  };
+  scope: {
+    year_from: number;
+    year_to: number;
+    max_representative_works: number;
+    max_citing_per_work: number;
+    max_fulltext_per_work: number;
+  };
+  focus: {
+    method_adoption: boolean;
+    positive_assessment: boolean;
+    research_extension: boolean;
+    notable_scholar_citation: boolean;
+  };
+}
+
+export interface RunListItem {
+  run_id: string;
+  status: RunStatus;
+}
+
+export interface RunStatusResponse {
+  run_id: string;
+  status: RunStatus;
+  error: string;
+  summary: {
+    works: number;
+    evidence: number;
+    coverage: Partial<Coverage>;
+  };
+  report_url: string;
+}
+
+/** 一次运行的完整前端数据（由 outputs/ 静态文件拼装） */export interface RunBundle {
+  runId: string;
+  scholar: ScholarInfo;
+  works: RepresentativeWork[];
+  evidence: EvidenceRecord[];
+  coverage: Coverage;
+  trace: TraceEvent[];
+  input: ResearchRequest | null;
+  reportUrl: string;
+  loadedAt: string;
+}
+
+/** 后端模型与 API 配置（密钥永不回传明文） */
+export interface ApiConfig {
+  provider: string;
+  base_url: string;
+  model: string;
+  api_key_set: boolean;
+  api_key_hint: string;
+  openalex_api_key_set: boolean;
+}
+
+export interface ApiConfigInput {
+  provider: string;
+  base_url: string;
+  model: string;
+  api_key?: string;
+  openalex_api_key?: string;
+}
+
+export interface ApiTestResult {
+  ok: boolean;
+  message: string;
+  latency_ms?: number;
+}
