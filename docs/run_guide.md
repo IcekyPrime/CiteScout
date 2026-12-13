@@ -27,6 +27,16 @@ CONTACT_EMAIL=你的邮箱
 python -m backend.cli --scholar 俞凯 --works 3 --citations 6
 ```
 
+三位课程老师分别运行：
+
+```bash
+python -m backend.cli --scholar 俞凯 --institution 上海交通大学 --works 3 --citations 6
+python -m backend.cli --scholar 陈露 --institution 上交 --works 3 --citations 6
+python -m backend.cli --scholar 王瑞 --institution SJTU --works 1 --citations 3
+```
+
+王瑞在官方种子数据中只有 1 篇署名论文，报告中会如实标注“样本不足”，不要为了凑数放宽筛选。
+
 参数：
 
 | 参数 | 含义 | 默认 |
@@ -53,6 +63,16 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 - `GET /api/research/{run_id}/trace`：Agent 决策记录
 - `GET /api/research/{run_id}/evidence`：证据表
 - `GET /api/research/{run_id}/report`：HTML 报告
+- `GET /api/config`：查询当前模型配置（只返回是否已配置与掩码）
+- `POST /api/config`：在本次进程内修改 Base URL、模型与 Key
+- `POST /api/config/test`：测试模型连接
+
+前端页面：
+
+- 开发模式：`cd frontend && npm install && npm run dev`，打开 `http://localhost:5173/`
+- 免 Node 模式：后端已挂载 `frontend/dist/`，直接打开 `http://127.0.0.1:8000/app/`
+
+`/api/config` 保存的 Key 只在后端进程内存中有效，服务重启后需要重新填写；`.env` 中的配置仍然优先作为启动默认值。
 
 ## 4. 输出目录
 
@@ -82,3 +102,5 @@ integration/prompts/citation_classification.txt
 - Semantic Scholar 未认证接口有频率限制，首次运行会较慢；HTTP 响应与 PDF 会缓存到 `cache/`，后续重跑明显加快。
 - OpenAlex 现在要求 API Key；未配置时自动使用 Semantic Scholar + Crossref。
 - Acemap 当前没有稳定公开 REST API，适配器只做可用性探测并如实记录失败，不伪造数据。
+- 机构名通过 `integration/institution_aliases.json` 做中英文与缩写归一化，例如“上海交通大学 / 上海交大 / 上交 / 上交大 / SJTU”都会落到同一机构；未收录的机构会先做相似度匹配，低于阈值时标记为待人工核验，而不是强行匹配。
+- 作者角色目前只记录作者位置与是否第一作者，通讯作者标记为未知；中间作者（如 7/8）仍可能因被引次数和会议层级进入候选，尚未加“核心代表作 / 参与论文”分档。C3 的方案已讨论，暂未改代码。

@@ -65,7 +65,7 @@ outputs/run_20261208_211607_776e6d    对照实验：S2+OpenAlex，240 条候选
 outputs/run_20261209_225529_776e6d    最小案例：1 篇代表作 × 2 条引用，用于快速联调
 
 主结果里 E06 是唯一一条正向证据：
-FlowTTS-GRPO 在实验中微调 F5-TTS，分类为“方法采用”，原文短引已通过回查。
+《Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution》在实验的 Arm 2 中把 F5-TTS 作为零样本 TTS 生成器使用，分类为“方法采纳”，原文短引已通过回查，置信度 0.90。
 
 七、目录说明
 backend/            后端代码（含 static/demo.html 演示页）

@@ -97,19 +97,24 @@ def run_research(request: ResearchRequest, run_id: str | None = None) -> RunResu
     fulltext_stats = {"attempted": 0, "obtained": 0, "parsed": 0}
 
     resolution = resolve_scholar(request.target, registry, s2, openalex)
+    institution = resolution.get("institution") or {}
     trace.add(
         "RESOLVE_SCHOLAR",
         action="USE_REGISTRY" if resolution["entry"] else "FALLBACK_SEARCH",
-        trigger=f"输入学者：{request.target.name}",
+        trigger=f"输入学者：{request.target.name}；机构：{request.target.institution or '未提供'}",
         tool=resolution["method"],
-        result=resolution["status"],
-        rationale="优先使用课程学者库；未命中时回退到 OpenAlex / Semantic Scholar 候选。",
+        result=(
+            f"{resolution['status']}；机构归一化为 {institution.get('canonical') or '未识别'}"
+            f"（{institution.get('method') or 'none'}，{institution.get('score') or 0}）"
+        ),
+        rationale="优先使用课程学者库；未命中时回退到 OpenAlex / Semantic Scholar 候选，并用机构别名与相似度排序。",
         state_before="unresolved",
         state_after=resolution["status"],
     )
 
     entry = resolution["entry"]
     scholar_info = dict(entry) if entry else {"name": request.target.name, "english_name": request.target.name}
+    scholar_info["institution_resolution"] = institution
 
     if entry:
         entry["_seed_papers"] = registry.seed_papers(entry)

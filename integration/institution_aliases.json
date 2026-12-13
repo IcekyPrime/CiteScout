@@ -1,0 +1,101 @@
+{
+  "Shanghai Jiao Tong University": {
+    "aliases": [
+      "上海交通大学",
+      "上海交大",
+      "上交",
+      "上交大",
+      "SJTU",
+      "Shanghai Jiao Tong Univ",
+      "Shanghai Jiaotong University",
+      "上海交通大学电子信息与电气工程学院"
+    ]
+  },
+  "Tsinghua University": {
+    "aliases": ["清华大学", "清华", "THU", "Tsinghua"]
+  },
+  "Peking University": {
+    "aliases": ["北京大学", "北大", "PKU", "Peking Univ"]
+  },
+  "Zhejiang University": {
+    "aliases": ["浙江大学", "浙大", "ZJU", "Zhejiang Univ"]
+  },
+  "Fudan University": {
+    "aliases": ["复旦大学", "复旦", "Fudan"]
+  },
+  "University of Science and Technology of China": {
+    "aliases": ["中国科学技术大学", "中科大", "科大", "USTC"]
+  },
+  "Chinese Academy of Sciences": {
+    "aliases": ["中国科学院", "中科院", "CAS"]
+  },
+  "Nanjing University": {
+    "aliases": ["南京大学", "南大", "NJU"]
+  },
+  "Wuhan University": {
+    "aliases": ["武汉大学", "武大", "WHU"]
+  },
+  "Huazhong University of Science and Technology": {
+    "aliases": ["华中科技大学", "华科", "HUST"]
+  },
+  "Xi'an Jiaotong University": {
+    "aliases": ["西安交通大学", "西安交大", "西交", "XJTU"]
+  },
+  "Harbin Institute of Technology": {
+    "aliases": ["哈尔滨工业大学", "哈工大", "HIT"]
+  },
+  "Beijing University of Posts and Telecommunications": {
+    "aliases": ["北京邮电大学", "北邮", "BUPT"]
+  },
+  "Sun Yat-sen University": {
+    "aliases": ["中山大学", "中大", "SYSU"]
+  },
+  "Tongji University": {
+    "aliases": ["同济大学", "同济", "Tongji"]
+  },
+  "Southeast University": {
+    "aliases": ["东南大学", "东南", "SEU"]
+  },
+  "Beihang University": {
+    "aliases": ["北京航空航天大学", "北航", "BUAA"]
+  },
+  "Beijing Institute of Technology": {
+    "aliases": ["北京理工大学", "北理工", "BIT"]
+  },
+  "Renmin University of China": {
+    "aliases": ["中国人民大学", "人大", "RUC"]
+  },
+  "ShanghaiTech University": {
+    "aliases": ["上海科技大学", "上科大", "ShanghaiTech"]
+  },
+  "Westlake University": {
+    "aliases": ["西湖大学", "Westlake"]
+  },
+  "Hong Kong University of Science and Technology": {
+    "aliases": ["香港科技大学", "港科大", "HKUST"]
+  },
+  "The University of Hong Kong": {
+    "aliases": ["香港大学", "港大", "HKU"]
+  },
+  "The Chinese University of Hong Kong": {
+    "aliases": ["香港中文大学", "港中文", "CUHK"]
+  },
+  "Nanyang Technological University": {
+    "aliases": ["南洋理工大学", "南洋理工", "NTU"]
+  },
+  "National University of Singapore": {
+    "aliases": ["新加坡国立大学", "新国立", "NUS"]
+  },
+  "Massachusetts Institute of Technology": {
+    "aliases": ["麻省理工学院", "麻省理工", "MIT"]
+  },
+  "Stanford University": {
+    "aliases": ["斯坦福大学", "斯坦福", "Stanford"]
+  },
+  "Carnegie Mellon University": {
+    "aliases": ["卡内基梅隆大学", "卡梅", "CMU"]
+  },
+  "University of Edinburgh": {
+    "aliases": ["爱丁堡大学", "爱丁堡", "Edinburgh"]
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "paper_id": "c6811c3874d3b0e85755b86ff47ec1cdb40866f8",
+    "title": "AlignSum: Data Pyramid Hierarchical Fine-tuning for Aligning with Human Summarization Preference",
+    "authors": [
+      "Yang Han",
+      "Yiming Wang",
+      "Rui Wang",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "year": 2024,
+    "venue": "EMNLP",
+    "doi": "10.48550/arXiv.2410.00409",
+    "arxiv_id": "2410.00409",
+    "acl_id": "",
+    "citation_count": 6,
+    "abstract": "Text summarization tasks commonly employ Pre-trained Language Models (PLMs) to fit diverse standard datasets. While these PLMs excel in automatic evaluations, they frequently underperform in human evaluations, indicating a deviation between their generated summaries and human summarization preferences. This discrepancy is likely due to the low quality of fine-tuning datasets and the limited availability of high-quality human-annotated data that reflect true human preference. To address this challenge, we introduce a novel human summarization preference alignment framework AlignSum. This framework consists of three parts: Firstly, we construct a Data Pymarid with extractive, abstractive, and human-annotated summary data. Secondly, we conduct the Gaussian Resampling to remove summaries with extreme lengths. Finally, we implement the two-stage hierarchical fine-tuning with Data Pymarid after Gaussian Resampling. We apply AlignSum to PLMs on the human-annotated CNN/DailyMail and BBC XSum datasets. Experiments show that with AlignSum, PLMs like BART-Large surpass 175B GPT-3 in both automatic and human evaluations. This demonstrates that AlignSum significantly enhances the alignment of language models with human summarization preferences.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 3,
+      "total_authors": 5,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 3 位，共 5 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 6 次",
+      "发表于 EMNLP 2024"
+    ],
+    "direction_relevance": 1.0,
+    "candidate_count": 3
+  }
+]
