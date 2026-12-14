@@ -1,0 +1,18 @@
+{
+  "note": "仅作为候选提示，不作为已核实的头衔证据。author_honor_evidence 为空时必须标记为未核实。",
+  "scholars": [
+    {"name": "Yoshua Bengio", "honor": "图灵奖（2018）", "evidence_url": "https://amturing.acm.org/award_winners/bengio_3406375.cfm"},
+    {"name": "Geoffrey Hinton", "honor": "图灵奖（2018）/ 诺贝尔物理学奖（2024）", "evidence_url": "https://amturing.acm.org/award_winners/hinton_4791679.cfm"},
+    {"name": "Yann LeCun", "honor": "图灵奖（2018）", "evidence_url": "https://amturing.acm.org/award_winners/lecun_6017366.cfm"},
+    {"name": "Fei-Fei Li", "honor": "斯坦福大学教授", "evidence_url": "https://profiles.stanford.edu/fei-fei-li"},
+    {"name": "Christopher Manning", "honor": "ACL Fellow", "evidence_url": "https://nlp.stanford.edu/~manning/"},
+    {"name": "Dan Jurafsky", "honor": "ACL Fellow", "evidence_url": "https://web.stanford.edu/~jurafsky/"},
+    {"name": "Li Deng", "honor": "IEEE Fellow", "evidence_url": "https://ieeexplore.ieee.org/author/37272525200"},
+    {"name": "Hermann Ney", "honor": "IEEE Fellow", "evidence_url": "https://www-i6.informatik.rwth-aachen.de/~ney/"},
+    {"name": "Steve Renals", "honor": "爱丁堡大学教授", "evidence_url": "https://homepages.inf.ed.ac.uk/srenals/"},
+    {"name": "Mark Gales", "honor": "剑桥大学教授", "evidence_url": "https://www.eng.cam.ac.uk/profiles/mjfg"},
+    {"name": "Chin-Hui Lee", "honor": "IEEE Fellow", "evidence_url": "https://www.ece.gatech.edu/faculty-staff-directory/chin-hui-lee"},
+    {"name": "Biing-Hwang Juang", "honor": "IEEE Fellow", "evidence_url": "https://www.gatech.edu/"},
+    {"name": "Phil Woodland", "honor": "剑桥大学教授", "evidence_url": "https://www.eng.cam.ac.uk/profiles/pcw"}
+  ]
+}

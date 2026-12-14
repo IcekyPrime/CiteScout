@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "陈露",
+    "institution": "上海交通大学",
+    "homepage": "",
+    "orcid": "",
+    "openalex_id": "",
+    "aliases": []
+  },
+  "scope": {
+    "year_from": 2015,
+    "year_to": 2026,
+    "max_representative_works": 3,
+    "max_citing_per_work": 6,
+    "max_fulltext_per_work": 6
+  },
+  "focus": {
+    "method_adoption": true,
+    "positive_assessment": true,
+    "research_extension": true,
+    "notable_scholar_citation": true
+  }
+}

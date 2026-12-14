@@ -1,0 +1,111 @@
+[
+  {
+    "paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "authors": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhennan Shen",
+      "Baocai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "year": 2024,
+    "venue": "AAAI",
+    "doi": "10.48550/arXiv.2308.13149",
+    "arxiv_id": "2308.13149",
+    "acl_id": "",
+    "citation_count": 190,
+    "abstract": "Recently, there has been growing interest in using Large Language Models (LLMs) for scientific research. Numerous benchmarks have been proposed to evaluate the ability of LLMs for scientific research. However, current benchmarks are mostly based on pre-collected objective questions. This design suffers from data leakage problem and lacks the evaluation of subjective Q/A ability. In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues. Based on Bloom's taxonomy, SciEval covers four dimensions to systematically evaluate scientific research ability. In particular, we design a \"dynamic\" subset based on scientific principles to prevent evaluation from potential data leakage. Both objective and subjective questions are included in SciEval. These characteristics make SciEval a more effective benchmark for scientific research ability evaluation of LLMs. Comprehensive experiments on most advanced LLMs show that, although GPT-4 achieves SOTA performance compared to other LLMs, there is still substantial room for improvement, especially for dynamic questions. The codes and data are publicly available on https://github.com/OpenDFM/SciEval.",
+    "open_access_pdf": "https://arxiv.org/pdf/2308.13149",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 7,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 7 位，共 8 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 190 次",
+      "发表于 AAAI 2024",
+      "类型：基准/数据集（最多各保留 1 篇）",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.25,
+    "candidate_count": 6
+  },
+  {
+    "paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+    "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+    "authors": [
+      "Lu Chen",
+      "Boer Lv",
+      "Chi Wang",
+      "Su Zhu",
+      "Bowen Tan",
+      "Kai Yu"
+    ],
+    "year": 2020,
+    "venue": "AAAI",
+    "doi": "10.1609/AAAI.V34I05.6250",
+    "arxiv_id": "",
+    "acl_id": "",
+    "citation_count": 148,
+    "abstract": "Dialogue state tracking (DST) aims at estimating the current dialogue state given all the preceding conversation. For multi-domain DST, the data sparsity problem is also a major obstacle due to the increased number of state candidates. Existing approaches generally predict the value for each slot independently and do not consider slot relations, which may aggravate the data sparsity problem. In this paper, we propose a Schema-guided multi-domain dialogue State Tracker with graph attention networks (SST) that predicts dialogue states from dialogue utterances and schema graphs which contain slot relations in edges. We also introduce a graph attention matching network to fuse information from utterances and graphs, and a recurrent graph attention network to control state updating. Experiment results show that our approach obtains new state-of-the-art performance on both MultiWOZ 2.0 and MultiWOZ 2.1 benchmarks.",
+    "open_access_pdf": "https://doi.org/10.1609/aaai.v34i05.6250",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 1,
+      "total_authors": 6,
+      "is_first_author": true,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 1 位，共 6 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 148 次",
+      "第一作者",
+      "发表于 AAAI 2020"
+    ],
+    "direction_relevance": 0.25,
+    "candidate_count": 6
+  },
+  {
+    "paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+    "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "authors": [
+      "Hanchong Zhang",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Hongshen Xu",
+      "Kai Yu"
+    ],
+    "year": 2023,
+    "venue": "EMNLP",
+    "doi": "10.48550/arXiv.2310.17342",
+    "arxiv_id": "2310.17342",
+    "acl_id": "",
+    "citation_count": 136,
+    "abstract": "Recently Large Language Models (LLMs) have been proven to have strong abilities in various domains and tasks. We study the problem of prompt designing in the text-to-SQL task and attempt to improve the LLMs' reasoning ability when generating SQL queries. Besides the trivial few-shot in-context learning setting, we design our chain-of-thought (CoT) prompt with a similar method to schema linking. We provide a method named ACT-SQL to automatically generate auto-CoT exemplars and thus the whole process doesn't need manual labeling. Our approach is cost-saving since we only use the LLMs' API call once when generating one SQL query. Furthermore, we extend our in-context learning method to the multi-turn text-to-SQL task. The experiment results show that the LLMs' performance can benefit from our ACT-SQL approach. Our approach achieves SOTA performance on the Spider dev set among existing in-context learning approaches.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 3,
+      "total_authors": 5,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 3 位，共 5 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 136 次",
+      "发表于 EMNLP 2023"
+    ],
+    "direction_relevance": 0.25,
+    "candidate_count": 6
+  }
+]

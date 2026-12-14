@@ -1,0 +1,30 @@
+{
+  "id": "rui-wang",
+  "name": "王瑞",
+  "english_name": "Rui Wang",
+  "institution": "Shanghai Jiao Tong University",
+  "lab": "",
+  "homepage": "",
+  "orcid": "",
+  "openalex_id": "",
+  "email": "",
+  "research_interests": [
+    "speech processing",
+    "large language models"
+  ],
+  "research_interests_zh": [
+    "语音处理",
+    "大语言模型"
+  ],
+  "aliases": [
+    "Rui Wang"
+  ],
+  "seed_papers": "integration/xlance_papers.json",
+  "institution_resolution": {
+    "input": "上海交大",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  }
+}

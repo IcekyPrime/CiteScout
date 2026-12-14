@@ -1,0 +1,111 @@
+[
+  {
+    "paper_id": "54dd1600ad9e0b2d5a2899c3b7a7a403087823ae",
+    "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+    "authors": [
+      "Xingyu Chen",
+      "Zihan Zhao",
+      "Lu Chen",
+      "JiaBao Ji",
+      "Danyang Zhang",
+      "Ao Luo",
+      "Yuxuan Xiong",
+      "Kai Yu"
+    ],
+    "year": 2021,
+    "venue": "EMNLP",
+    "doi": "10.18653/v1/2021.emnlp-main.343",
+    "arxiv_id": "2101.09465",
+    "acl_id": "2021.emnlp-main.343",
+    "citation_count": 141,
+    "abstract": "Web search is an essential way for humans to obtain information, but it’s still a great challenge for machines to understand the contents of web pages. In this paper, we introduce the task of web-based structural reading comprehension. Given a web page and a question about it, the task is to find an answer from the web page. This task requires a system not only to understand the semantics of texts but also the structure of the web page. Moreover, we proposed WebSRC, a novel Web-based Structural Reading Comprehension dataset. WebSRC consists of 400K question-answer pairs, which are collected from 6.4K web pages with corresponding HTML source code, screenshots, and metadata. Each question in WebSRC requires a certain structural understanding of a web page to answer, and the answer is either a text span on the web page or yes/no. We evaluate various strong baselines on our dataset to show the difficulty of our task. We also investigate the usefulness of structural information and visual features. Our dataset and baselines have been publicly available.",
+    "open_access_pdf": "https://aclanthology.org/2021.emnlp-main.343.pdf",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 8,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 8 位，共 8 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。 该文为末位作者，通常对应通讯作者，但元数据未直接标注。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 141 次",
+      "末位作者（课题主导）",
+      "发表于 EMNLP 2021",
+      "类型：基准/数据集（最多各保留 1 篇）"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 6
+  },
+  {
+    "paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+    "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "authors": [
+      "Hanchong Zhang",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Hongshen Xu",
+      "Kai Yu"
+    ],
+    "year": 2023,
+    "venue": "EMNLP",
+    "doi": "10.48550/arXiv.2310.17342",
+    "arxiv_id": "2310.17342",
+    "acl_id": "",
+    "citation_count": 136,
+    "abstract": "Recently Large Language Models (LLMs) have been proven to have strong abilities in various domains and tasks. We study the problem of prompt designing in the text-to-SQL task and attempt to improve the LLMs' reasoning ability when generating SQL queries. Besides the trivial few-shot in-context learning setting, we design our chain-of-thought (CoT) prompt with a similar method to schema linking. We provide a method named ACT-SQL to automatically generate auto-CoT exemplars and thus the whole process doesn't need manual labeling. Our approach is cost-saving since we only use the LLMs' API call once when generating one SQL query. Furthermore, we extend our in-context learning method to the multi-turn text-to-SQL task. The experiment results show that the LLMs' performance can benefit from our ACT-SQL approach. Our approach achieves SOTA performance on the Spider dev set among existing in-context learning approaches.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 5,
+      "total_authors": 5,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 5 位，共 5 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。 该文为末位作者，通常对应通讯作者，但元数据未直接标注。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 136 次",
+      "末位作者（课题主导）",
+      "发表于 EMNLP 2023"
+    ],
+    "direction_relevance": 0.111,
+    "candidate_count": 6
+  },
+  {
+    "paper_id": "d07485497d9e603817d1198bf559a42402821b0a",
+    "title": "IBSEN: Director-Actor Agent Collaboration for Controllable and Interactive Drama Script Generation",
+    "authors": [
+      "Senyu Han",
+      "Lu Chen",
+      "Li-Min Lin",
+      "Zhengshan Xu",
+      "Kai Yu"
+    ],
+    "year": 2024,
+    "venue": "ACL",
+    "doi": "10.48550/arXiv.2407.01093",
+    "arxiv_id": "2407.01093",
+    "acl_id": "",
+    "citation_count": 62,
+    "abstract": "Large language models have demonstrated their capabilities in storyline creation and human-like character role-playing. Current language model agents mainly focus on reasonable behaviors from the level of individuals, and their behaviors might be hard to constraint on the level of the whole storyline. In this paper we introduce IBSEN, a director-actor coordinate agent framework that generates drama scripts and makes the plot played by agents more controllable. The director agent writes plot outlines that the user desires to see, instructs the actor agents to role-play their characters, and reschedules the plot when human players participate in the scenario to ensure the plot is progressing towards the objective. To evaluate the framework, we create a novel drama plot that involves several actor agents and check the interactions between them under the instruction of the director agent. Evaluation results show that our framework could generate complete, diverse drama scripts from only a rough outline of plot objectives, meanwhile maintaining the characteristics of characters in the drama. Our codes and prompts are available at https://github.com/OpenDFM/ibsen.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 5,
+      "total_authors": 5,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "author_role_evidence": "作者列表第 5 位，共 5 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。 该文为末位作者，通常对应通讯作者，但元数据未直接标注。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 62 次",
+      "末位作者（课题主导）",
+      "发表于 ACL 2024"
+    ],
+    "direction_relevance": 0.222,
+    "candidate_count": 6
+  }
+]

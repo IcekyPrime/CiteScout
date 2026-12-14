@@ -1,0 +1,1076 @@
+{
+  "run_id": "run_20261207_215412_776e6d",
+  "status": "completed",
+  "request": {
+    "target": {
+      "name": "俞凯",
+      "institution": "Shanghai Jiao Tong University",
+      "homepage": "",
+      "orcid": "",
+      "openalex_id": "",
+      "aliases": []
+    },
+    "scope": {
+      "year_from": 2015,
+      "year_to": 2026,
+      "max_representative_works": 3,
+      "max_citing_per_work": 6,
+      "max_fulltext_per_work": 6
+    },
+    "focus": {
+      "method_adoption": true,
+      "positive_assessment": true,
+      "research_extension": true,
+      "notable_scholar_citation": true
+    }
+  },
+  "scholar": {
+    "id": "kai-yu",
+    "name": "俞凯",
+    "english_name": "Kai Yu",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/index_zh.html",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "kai.yu@sjtu.edu.cn",
+    "research_interests": [
+      "speech recognition",
+      "speech synthesis",
+      "spoken dialogue systems",
+      "conversational agents",
+      "multimodal large language models",
+      "speech and audio processing"
+    ],
+    "research_interests_zh": [
+      "语音及音频信息处理",
+      "自然语言处理与对话智能体",
+      "多模态大语言模型与交互"
+    ],
+    "aliases": [
+      "Kai Yu",
+      "Yu Kai"
+    ],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  "representative_works": [
+    {
+      "paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "authors": [
+        "Yushen Chen",
+        "Zhikang Niu",
+        "Ziyang Ma",
+        "Keqi Deng",
+        "Chunhui Wang",
+        "Jian Zhao",
+        "Kai Yu",
+        "Xie Chen"
+      ],
+      "year": 2025,
+      "venue": "ACL",
+      "doi": "10.48550/arXiv.2410.06885",
+      "arxiv_id": "2410.06885",
+      "acl_id": "",
+      "citation_count": 709,
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model's performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/.",
+      "open_access_pdf": "",
+      "source": "xlance_seed+semanticscholar",
+      "teacher_role": {
+        "author_position": 7,
+        "total_authors": 8,
+        "is_first_author": false,
+        "is_corresponding_author": null,
+        "is_co_first_author": null,
+        "author_role_evidence": "作者列表第 7 位，共 8 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。"
+      },
+      "selection_reasons": [
+        "Semantic Scholar 被引 709 次",
+        "发表于 ACL 2025",
+        "提供 arXiv 全文，可核查引用语境"
+      ],
+      "direction_relevance": 0.0,
+      "candidate_count": 6
+    },
+    {
+      "paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "authors": [
+        "Liangtai Sun",
+        "Yang Han",
+        "Zihan Zhao",
+        "Da Ma",
+        "Zhennan Shen",
+        "Baocai Chen",
+        "Lu Chen",
+        "Kai Yu"
+      ],
+      "year": 2024,
+      "venue": "AAAI",
+      "doi": "10.48550/arXiv.2308.13149",
+      "arxiv_id": "2308.13149",
+      "acl_id": "",
+      "citation_count": 190,
+      "abstract": "Recently, there has been growing interest in using Large Language Models (LLMs) for scientific research. Numerous benchmarks have been proposed to evaluate the ability of LLMs for scientific research. However, current benchmarks are mostly based on pre-collected objective questions. This design suffers from data leakage problem and lacks the evaluation of subjective Q/A ability. In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues. Based on Bloom's taxonomy, SciEval covers four dimensions to systematically evaluate scientific research ability. In particular, we design a \"dynamic\" subset based on scientific principles to prevent evaluation from potential data leakage. Both objective and subjective questions are included in SciEval. These characteristics make SciEval a more effective benchmark for scientific research ability evaluation of LLMs. Comprehensive experiments on most advanced LLMs show that, although GPT-4 achieves SOTA performance compared to other LLMs, there is still substantial room for improvement, especially for dynamic questions. The codes and data are publicly available on https://github.com/OpenDFM/SciEval.",
+      "open_access_pdf": "https://arxiv.org/pdf/2308.13149",
+      "source": "xlance_seed+semanticscholar",
+      "teacher_role": {
+        "author_position": 8,
+        "total_authors": 8,
+        "is_first_author": false,
+        "is_corresponding_author": null,
+        "is_co_first_author": null,
+        "author_role_evidence": "作者列表第 8 位，共 8 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。 该文为末位作者，通常对应通讯作者，但元数据未直接标注。"
+      },
+      "selection_reasons": [
+        "Semantic Scholar 被引 190 次",
+        "末位作者（课题主导）",
+        "发表于 AAAI 2024",
+        "类型：基准/数据集（最多各保留 1 篇）",
+        "提供 arXiv 全文，可核查引用语境"
+      ],
+      "direction_relevance": 0.111,
+      "candidate_count": 6
+    },
+    {
+      "paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "authors": [
+        "Hanchong Zhang",
+        "Ruisheng Cao",
+        "Lu Chen",
+        "Hongshen Xu",
+        "Kai Yu"
+      ],
+      "year": 2023,
+      "venue": "EMNLP",
+      "doi": "10.48550/arXiv.2310.17342",
+      "arxiv_id": "2310.17342",
+      "acl_id": "",
+      "citation_count": 135,
+      "abstract": "Recently Large Language Models (LLMs) have been proven to have strong abilities in various domains and tasks. We study the problem of prompt designing in the text-to-SQL task and attempt to improve the LLMs' reasoning ability when generating SQL queries. Besides the trivial few-shot in-context learning setting, we design our chain-of-thought (CoT) prompt with a similar method to schema linking. We provide a method named ACT-SQL to automatically generate auto-CoT exemplars and thus the whole process doesn't need manual labeling. Our approach is cost-saving since we only use the LLMs' API call once when generating one SQL query. Furthermore, we extend our in-context learning method to the multi-turn text-to-SQL task. The experiment results show that the LLMs' performance can benefit from our ACT-SQL approach. Our approach achieves SOTA performance on the Spider dev set among existing in-context learning approaches.",
+      "open_access_pdf": "",
+      "source": "xlance_seed+semanticscholar",
+      "teacher_role": {
+        "author_position": 5,
+        "total_authors": 5,
+        "is_first_author": false,
+        "is_corresponding_author": null,
+        "is_co_first_author": null,
+        "author_role_evidence": "作者列表第 5 位，共 5 位；来源：X-LANCE 官方论文数据。通讯作者标记需在论文首页或脚注中单独核验。 该文为末位作者，通常对应通讯作者，但元数据未直接标注。"
+      },
+      "selection_reasons": [
+        "Semantic Scholar 被引 135 次",
+        "末位作者（课题主导）",
+        "发表于 EMNLP 2023"
+      ],
+      "direction_relevance": 0.111,
+      "candidate_count": 6
+    }
+  ],
+  "citation_candidates": [],
+  "evidence": [
+    {
+      "evidence_id": "E01",
+      "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "citing_paper_id": "17f764874454dff7dd6c5f297ac46ba02aaadeb9",
+      "citing_title": "Ruby-OPD: Enhancing Pronunciation Controllability and Accuracy for Flow-Matching Text-to-Speech via On-Policy Distillation",
+      "citing_authors": [
+        "Rui Hu",
+        "Xiao-Long Lin",
+        "Zhen Zhan"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Index Terms: text-to-speech, on-policy distillation, pronunciation accuracy, controllability, Japanese 1. Introduction Traditional neural text-to-speech (TTS) systems [1, 2, 3] follow a cascaded pipeline comprising a text front-end, an acoustic model, and a vocoder, where the front-end extracts phonemes and prosodic features from raw text. Recently, scaling model capacity and data has driven the rise of zero-shot TTS across both autoregressive (AR) [4, 5, 6, 7, 8] and non-autoregressive (NAR) [9, 10, 11, 12] paradigms. These models bypass complex front-ends and directly consume raw orthographic text, leveraging surface lexical semantics to synthesize natural speech. In Japanese TTS, however, directly consuming orthographic text poses severe challenges for pronunciation accuracy and controllability.",
+      "context_position": "p.2, §Introduction",
+      "source_url": "https://arxiv.org/pdf/2611.06403",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.55,
+      "decision_note": "",
+      "llm_reasoning": "目标论文仅可能作为非自回归零样本TTS范式引用列表[9-12]中的一项被背景性提及，上下文未给出具体描述、采用或评价，无法确认具体指代。"
+    },
+    {
+      "evidence_id": "E02",
+      "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "citing_paper_id": "112b0b8fa91efee3f46e8db1de6c1b6e8476a21a",
+      "citing_title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+      "citing_authors": [
+        "Bagzhan Karl"
+      ],
+      "citing_year": 2026,
+      "citation_context": "CosyVoice [7] generates supervised semantic tokens with a language model and turns them into speech with conditional flow matching; CosyVoice 2 [8] initialises that language model from a pretrained text LLM. Caesura makes the opposite choice: its backbone is pretrained on speech, not on text. F5-TTS [4] is fully non-autoregressive, a flow-matching diffusion transformer that pads the text to the length of the speech and needs no duration model or alignment. Closest to Caesura are models that aim at conversational rather than read speech. CSM [17] also works on Mimi tokens with a backbone for the first codebook and a smaller decoder for the rest, and conditions on the history of the conversation; it is trained on interleaved text and audio from the start, whereas Caesura learns audio alone first and adds text only in the reading stage.",
+      "context_position": "p.3, §Related Work",
+      "source_url": "https://arxiv.org/pdf/2612.05410",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.9,
+      "decision_note": "",
+      "llm_reasoning": "该句仅对F5-TTS的架构作中性描述，用于相关工作背景，未采用、扩展或评价其方法。"
+    },
+    {
+      "evidence_id": "E03",
+      "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "citing_paper_id": "9d96b4672fb9a906faa1846578a881bd5a8792a1",
+      "citing_title": "EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech",
+      "citing_authors": [
+        "Yi-Yang Chen",
+        "Tian-Ze Xu",
+        "Aref Farhadipour",
+        "Sergio Gastón Burdisso",
+        "Pawel Cyrta",
+        "Volker Dellwo",
+        "Srikanth R. Madikeri",
+        "R. Marxer",
+        "Petr Motlı́ček"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Retrieval-Augmented Generation TTS (RAG-TTS) [7] notes that speech prompts influence speaker style, prosody, and emotion, F5-TTS [2] reports limited fine-grained control over emotion-related paralinguistic details, and CosyVoice3 [3] shows weaker emotion accuracy when target text is unrelated to the desired emotion.",
+      "context_position": "p.2",
+      "source_url": "https://arxiv.org/pdf/2612.05671",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "NEGATIVE_OR_LIMITATION",
+      "citation_types": [
+        "NEGATIVE_OR_LIMITATION",
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEGATIVE",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.85,
+      "decision_note": "",
+      "llm_reasoning": "上下文明确指出F5-TTS在情感相关副语言细节上缺乏细粒度控制，属于对其局限性的负面提及，用于引出后续情感可控TTS的动机。"
+    },
+    {
+      "evidence_id": "E04",
+      "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "citing_paper_id": "8cd5bda668b4354951c87b88b487ccb1dafe0c50",
+      "citing_title": "Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech",
+      "citing_authors": [
+        "Akash Paswan",
+        "S. Umesh"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Four-call WER falls by about 37% in Hindi and 34% in Tamil. This shows that the English-trained few-call correction transfers to two languages already supported by the multilingual decoder. MaskGCT [2], F5-TTS [14], IndicF5 [15], and Sooktam-2 [16] establish cross-family competitiveness, while equal-call OmniVoice pairs isolate RTD's effect. RTD-8 improves every English quality metric over both external systems at lower RTF. It also gives the highest UTMOS among the two Indic-native external systems, with competitive intelligibility and similarity.",
+      "context_position": "p.4",
+      "source_url": "https://arxiv.org/pdf/2612.05282",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.8,
+      "decision_note": "",
+      "llm_reasoning": "F5-TTS 仅与其他系统并列提及以说明跨家族竞争力，无实质采用、扩展或评价。"
+    },
+    {
+      "evidence_id": "E05",
+      "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "citing_paper_id": "1a834087047ca873bacc7182a943a8a153bd88ae",
+      "citing_title": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech",
+      "citing_authors": [
+        "Hai Zhao",
+        "Yuan Ge",
+        "Bin Zhou",
+        "Bing Liu",
+        "Ao-Kai Hao",
+        "Kai-Yang Ye",
+        "Jun-Xia Zhang",
+        "Chenglong Wang",
+        "Jing-Bo Zhu",
+        "Zheng-Tao Yu",
+        "Tong Xiao"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Our findings highlight the importance of reliable, de-biased rewards for effective emotional TTS training.1 1 INTRODUCTION Driven by the rapid evolution of generative neural networks, text-to-speech (TTS) synthesis has achieved remarkable milestones (Ren et al., 2019; Li et al., 2023; Chen et al., 2025c; Wang et al., 2025c; Lee et al., 2025).",
+      "context_position": "p.2, §Introduction",
+      "source_url": "https://arxiv.org/pdf/2612.01849",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.85,
+      "decision_note": "",
+      "llm_reasoning": "目标论文仅作为TTS领域里程碑式进展的并列引用之一出现在引言背景句中，无实质描述、采用或评价。"
+    },
+    {
+      "evidence_id": "E06",
+      "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "citing_paper_id": "a8d5ae3554d96cd5039cab6027f629e39fa58d43",
+      "citing_title": "Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution",
+      "citing_authors": [
+        "Tarini Sai Padamanabhuni",
+        "Sanjith Kumar",
+        "A. Sahu"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Three generator families. Arm 1, vocoders: each real segment is re-synthesised by HiFi-GAN [24], the v2 checkpoint of BigVGAN [25], Vocos [26], EnCodec (6 kbps) [27] and DAC [28], so each fake has an exact real twin. Arm 2, open zero-shot TTS: XTTS-v2 [29], F5-TTS [30], Chatterbox [31], CosyVoice 2 [32] and Spark-TTS [33] clone each AMI speaker from a separate 5-8 s prompt and speak the same text as the real clip. Arm 3, commercial TTS: four ElevenLabs models [34] render the same texts in instant voice clones of the same AMI speakers, each created from about two minutes of that speaker's speech not used in any evaluation set. Here the generator decides how a filler is realised, not only how it is vocoded.",
+      "context_position": "p.3",
+      "source_url": "https://arxiv.org/pdf/2612.01053",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "METHOD_ADOPTION",
+      "citation_types": [
+        "METHOD_ADOPTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.9,
+      "decision_note": "",
+      "llm_reasoning": "后续论文将 F5-TTS 作为开放零样本 TTS 生成器之一，实际用于克隆说话人生成伪造语音，属于在实验中采用目标论文的模型。"
+    },
+    {
+      "evidence_id": "E07",
+      "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "citing_paper_id": "3fc9ccd395513c9b43bf295487611dd956cc3da0",
+      "citing_title": "The Hitchhiker’s Guide to Autonomous Research: A Survey of Scientific Agents",
+      "citing_authors": [
+        "Xin-Ming Wang",
+        "Jian Xu",
+        "Sheng Lian",
+        "Yi Chen",
+        "Hai-Yang Guo",
+        "Fei Zhu",
+        "Yuan-Qi Shao",
+        "Min-Si Ren",
+        "Hong-Zhu Yi",
+        "Aslan H. Feng",
+        "Hong-Ming Yang",
+        "Tai-Lin Wu",
+        "Han Hu",
+        "Shi-Ming Xiang",
+        "Xu-Yao Zhang",
+        "Cheng-Lin Liu"
+      ],
+      "citing_year": 2026,
+      "citation_context": "",
+      "context_position": "",
+      "source_url": "",
+      "paper_version": "",
+      "citation_type": "UNKNOWN",
+      "citation_types": [
+        "UNKNOWN"
+      ],
+      "stance": "UNCLEAR",
+      "author_honor_evidence": [],
+      "verification_status": "FULLTEXT_UNAVAILABLE",
+      "quote_verified": false,
+      "confidence": 0.0,
+      "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+      "llm_reasoning": ""
+    },
+    {
+      "evidence_id": "E08",
+      "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "citing_paper_id": "316f0de873753f84d0c8498605de8f1014c5af2f",
+      "citing_title": "PolyReal: A Benchmark for Real-World Polymer Science Workflows",
+      "citing_authors": [
+        "Wan-Hao Liu",
+        "Weida Wang",
+        "Jia-Qing Xie",
+        "Suorong Yang",
+        "Jue Wang",
+        "Ben-Teng Chen",
+        "Guang-Jian Mei",
+        "Zonglin Yang",
+        "Shu-Fei Zhang",
+        "Y. Mo",
+        "Lang Cheng",
+        "Jingbo Zeng",
+        "Houqiang Li",
+        "Wan-Li Ouyang",
+        "Yu-Qiang Li"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Early efforts, such as MMLU [16], SciEval [44], AGIEval [57], and ChemLLMBench [14], mainly focus on text-based scientific knowledge, while ScienceQA [5] and TQA [24] add multimodal inputs in largely educational settings.",
+      "context_position": "p.4, §Related Work",
+      "source_url": "https://arxiv.org/pdf/2604.02934",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.95,
+      "decision_note": "",
+      "llm_reasoning": "SciEval 仅作为早期基于文本的科学知识基准之一被列举，无实质使用或评价。"
+    },
+    {
+      "evidence_id": "E09",
+      "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "citing_paper_id": "2a6c43b02a7580f1cf3d5502a68adbd995928e85",
+      "citing_title": "K-Bench: measuring model performance on real scientific agent requests",
+      "citing_authors": [
+        "Aubrey M. Brueckner",
+        "Darshil Patel",
+        "Yu-Huan He",
+        "T. Kassis"
+      ],
+      "citing_year": 2026,
+      "citation_context": "In science specifically, SciBench targets college-level problem solving with worked numerical answers (Wang et al., 2023), SciEval builds a multi-level scientific evaluation spanning knowledge and reasoning (Sun et al., 2023), and GPQA raises the ceiling with graduate-level questions written to resist search (Rein et al., 2023).",
+      "context_position": "p.5",
+      "source_url": "https://arxiv.org/pdf/2608.21601",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.95,
+      "decision_note": "",
+      "llm_reasoning": "该引用仅将 SciEval 作为科学评测基准系列中的一项进行描述性列举，未采用其方法、未使用其数据，也未作正面或负面评价。"
+    },
+    {
+      "evidence_id": "E10",
+      "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "citing_paper_id": "b7a6778f5bf3e20a44c6ea58207638ffc76383cd",
+      "citing_title": "SCICONVBENCH: Benchmarking LLMs on Multi-Turn Clarification for Task Formulation in Computational Science",
+      "citing_authors": [
+        "Nithin Somasekharan",
+        "Y. Hassan",
+        "Shiya Lin",
+        "G. Panapitiya",
+        "Patrick Emami",
+        "Anurag Acharya",
+        "Sameera Horawalavithana",
+        "Shao-Wu Pan"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Yet most scientific benchmarks for LLMs assess these capabilities given complete problem formulation, typically assuming a clean task statement with fixed objectives, constraints, and expected outputs [64, 60, 61, 42, 14].",
+      "context_position": "p.3, §Introduction",
+      "source_url": "https://arxiv.org/pdf/2605.18630",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.55,
+      "decision_note": "",
+      "llm_reasoning": "目标论文仅作为“多数科学基准假设完整问题表述”这一背景性论断的引用之一出现在多篇并列引用中，上下文未指明其具体方法、数据集或评价，无法确认实质使用或评价。"
+    },
+    {
+      "evidence_id": "E11",
+      "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "citing_paper_id": "92098e8dff4f5db0f8185c15ee63117ba7ba7ade",
+      "citing_title": "Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists",
+      "citing_authors": [
+        "Kate Zhang",
+        "Yuan-Te Li"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Science is judged not only by its conclusions but also by how they were reached. AI scientists now reach conclusions end to end [3, 4, 23], and as these systems proliferate, their evaluation shapes what capabilities are developed. Benchmarks have expanded from scientific knowledge [24, 25] and question answering [26, 27] to data-driven analysis [21, 28], code execution [29, 30], and research replication [31, 32]. In computational biology, recent benchmarks pair real or synthetic data with verifiable answers, covering analysis decisions [33], bioinformatics and study-scale analyses [7, 18], single-cell annotation and discovery [8, 34, 22], and synthetic multi-stage genetics [9]. These designs bring evaluation closer to how research is done.",
+      "context_position": "p.4, §Related Work",
+      "source_url": "https://arxiv.org/pdf/2610.04915",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.55,
+      "decision_note": "",
+      "llm_reasoning": "目标论文很可能属于被列举的“科学知识”或“问答”基准之一，但上下文未明确指代，仅作背景性列举，无实质使用或评价。"
+    },
+    {
+      "evidence_id": "E12",
+      "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "citing_paper_id": "768b452b7675e4b315ea16e27ba4eb34a72b6c66",
+      "citing_title": "SciLENS: RL-Driven Autonomous Agents for Scientific Localized Evidence Navigation and Synthesis",
+      "citing_authors": [
+        "Le-Qi Zheng",
+        "Jin-Bo Su",
+        "Yu-Ying Li",
+        "Chao-Kun Wang",
+        "Wei-Ping Wang",
+        "Hai-Tao Li",
+        "Jia-Jun Zhang",
+        "Shan-Nan Yan",
+        "Zhao-Lu Kang",
+        "Rong Fu",
+        "Jie Wu",
+        "Fang Niu",
+        "Hang Zhang"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Evaluations across six scientific benchmarks encompassing standard QA, citation accuracy, factual reasoning, and structural synthesis demonstrate that SciLENS significantly outperforms opensource baselines and achieves performance comparable to GPT-5.2 and Gemini-3.0-pro. Our source code and data are released at https: //github.com/LQgdwind/SciLENS. 1 Introduction As scientific literature grows exponentially, researchers face mounting cognitive challenges in tracing methodological origins and synthesizing macro-level trends (Sun et al., 2024; Zhang et al., 2024). Large language models and autonomous agents are increasingly utilized to automate literature reviews and answer complex scientific inquiries (Singhal et al., 2025; Baek et al., 2025; Zhou et al., 2025; Rouzrokh et al., 2025; Zheng Figure 1: SciLENS operates as a refracting prism: chaotic scientific literature enters the system and is decomposed through four tightly integrated components into structured, multimodal synthesis reports. All processing occurs fully offline with 12M locally indexed papers.",
+      "context_position": "p.2, §Introduction",
+      "source_url": "https://arxiv.org/pdf/2609.03338",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.9,
+      "decision_note": "",
+      "llm_reasoning": "目标论文仅作为引言中关于科学文献增长与认知挑战的背景性引用之一（Sun et al., 2024），无实质使用或评价。"
+    },
+    {
+      "evidence_id": "E13",
+      "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "citing_paper_id": "59795a2845002b8d75074e3f6bdd1efcd06f5f47",
+      "citing_title": "SchemaRAG: A Schema-aware Retrieval-Augmented Generation Framework for Text-to-SQL",
+      "citing_authors": [
+        "Di Wu",
+        "Ze-Tong Tang",
+        "Yi He",
+        "Xin Luo"
+      ],
+      "citing_year": 2026,
+      "citation_context": "",
+      "context_position": "",
+      "source_url": "",
+      "paper_version": "",
+      "citation_type": "UNKNOWN",
+      "citation_types": [
+        "UNKNOWN"
+      ],
+      "stance": "UNCLEAR",
+      "author_honor_evidence": [],
+      "verification_status": "FULLTEXT_UNAVAILABLE",
+      "quote_verified": false,
+      "confidence": 0.0,
+      "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+      "llm_reasoning": ""
+    },
+    {
+      "evidence_id": "E14",
+      "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "citing_paper_id": "d731175f3a26d6cc51fb6232e0af6180d9ab2ef8",
+      "citing_title": "A systematic review of natural language interfaces for databases",
+      "citing_authors": [
+        "Meng-Yi Liu",
+        "Xie-Yang Wang",
+        "Jianqiu Xu",
+        "Wei-Jia Yi",
+        "O. Wolfson"
+      ],
+      "citing_year": 2026,
+      "citation_context": "In comparison with PLMs, which typically necessitate fine-tuning for specific tasks and structured decoding, LLMs offer greater flexibility and generalizability with minimal supervision. Prompt engineering involves designing prompts that incorporate several query-schema alignment examples to guide the LLM in reusing the linking patterns demonstrated in these examples. For instance, QDecomp [96] and ACT-SQL [25] employ few-shot learning to guide schema linking and emphasize example construction. Building upon the foundational idea, some studies have devised sophisticated pathways to further enhance performance by prompting the LLM at specific steps. PET-SQL [97] inputs schema information and several example SQL queries into the LLM in the form of a reference-enhanced prompt, achieving explicit alignment between entities in the query and schema elements (tables/columns) through a two-phase generate-and-refine process.",
+      "context_position": "p.8",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s11704-025-50592-w.pdf",
+      "paper_version": "出版社/机构开放获取版",
+      "citation_type": "BACKGROUND_MENTION",
+      "citation_types": [
+        "BACKGROUND_MENTION"
+      ],
+      "stance": "NEUTRAL",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.85,
+      "decision_note": "",
+      "llm_reasoning": "上下文仅将 ACT-SQL 作为采用 few-shot 学习引导 schema linking 并强调示例构造的示例性工作提及，未采用其方法、未做扩展，也无显式正面或负面评价。"
+    },
+    {
+      "evidence_id": "E15",
+      "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "citing_paper_id": "916c767b24f986343055d8ca82694cf222b3f4d7",
+      "citing_title": "ErrorLLM: Modeling SQL Errors for Text-to-SQL Refinement",
+      "citing_authors": [
+        "Zi-Jin Hong",
+        "Hao Chen",
+        "Zheng Yuan",
+        "Qing-Gang Zhang",
+        "Lu-Yao Zhuang",
+        "Qing Liao",
+        "Fei-Ran Huang",
+        "Yang-Qiu Song",
+        "Xiao Huang"
+      ],
+      "citing_year": 2026,
+      "citation_context": "Structure-Grounded Pretraining for Text-to-SQL. In North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT). [7] Xuemei Dong, Chao Zhang, Yuhang Ge, Yuren Mao, Yunjun Gao, Jinshu Lin, Dongfang Lou, et al. 2023. C3: Zero-shot text-to-sql with chatgpt. arXiv preprint arXiv:2307.07306 (2023).",
+      "context_position": "p.11, §Conclusion",
+      "source_url": "https://arxiv.org/pdf/2603.03742",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "UNKNOWN",
+      "citation_types": [
+        "UNKNOWN"
+      ],
+      "stance": "UNCLEAR",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": true,
+      "confidence": 0.95,
+      "decision_note": "模型判定为用途未知：给定上下文仅列出其他参考文献（Structure-Grounded Pretraining 与 C3），完全未提及目标论文 ACT-SQL，无法判断引用方式。",
+      "llm_reasoning": "给定上下文仅列出其他参考文献（Structure-Grounded Pretraining 与 C3），完全未提及目标论文 ACT-SQL，无法判断引用方式。"
+    },
+    {
+      "evidence_id": "E16",
+      "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "citing_paper_id": "426dc741dfd4d5edd7c08b9784aa267709453eb3",
+      "citing_title": "A robust natural language text-to-SQL generation framework with dynamic strategies based on LLMs",
+      "citing_authors": [
+        "Xi Su",
+        "Yanggan Gu",
+        "Peng Wang",
+        "Wei Gu",
+        "Lincheng Qi",
+        "Jingwei He"
+      ],
+      "citing_year": 2026,
+      "citation_context": "",
+      "context_position": "",
+      "source_url": "https://www.nature.com/articles/s41598-026-39128-9_reference.pdf",
+      "paper_version": "出版社/机构开放获取版",
+      "citation_type": "UNKNOWN",
+      "citation_types": [
+        "UNKNOWN"
+      ],
+      "stance": "UNCLEAR",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": false,
+      "confidence": 0.0,
+      "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+      "llm_reasoning": ""
+    },
+    {
+      "evidence_id": "E17",
+      "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "citing_paper_id": "659a1768c4f28c68ec9d5c5437093f3240b4258f",
+      "citing_title": "A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges",
+      "citing_authors": [
+        "Chien Dinh Bui",
+        "Ha Nguyen",
+        "T. Ngo",
+        "Huyen Khanh Vu-Thi",
+        "C. Nguyen",
+        "Duc Van Nguyen",
+        "S. Ngo"
+      ],
+      "citing_year": 2026,
+      "citation_context": "",
+      "context_position": "",
+      "source_url": "",
+      "paper_version": "",
+      "citation_type": "UNKNOWN",
+      "citation_types": [
+        "UNKNOWN"
+      ],
+      "stance": "UNCLEAR",
+      "author_honor_evidence": [],
+      "verification_status": "FULLTEXT_UNAVAILABLE",
+      "quote_verified": false,
+      "confidence": 0.0,
+      "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+      "llm_reasoning": ""
+    },
+    {
+      "evidence_id": "E18",
+      "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "citing_paper_id": "23500c3ae90f3dec784b7e7728b8a5234a66b0ec",
+      "citing_title": "Decomposition-Driven Multi-Table Retrieval and Reasoning for Numerical Question Answering",
+      "citing_authors": [
+        "Feng Luo",
+        "Hai Lan",
+        "Hui Luo",
+        "Zhi-Feng Bao",
+        "Xiao-Li Wang",
+        "J. Culpepper",
+        "S. Sadiq"
+      ],
+      "citing_year": 2026,
+      "citation_context": "",
+      "context_position": "",
+      "source_url": "https://arxiv.org/pdf/2603.07950",
+      "paper_version": "arXiv 预印本",
+      "citation_type": "UNKNOWN",
+      "citation_types": [
+        "UNKNOWN"
+      ],
+      "stance": "UNCLEAR",
+      "author_honor_evidence": [],
+      "verification_status": "VERIFIED_FULLTEXT",
+      "quote_verified": false,
+      "confidence": 0.0,
+      "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+      "llm_reasoning": ""
+    }
+  ],
+  "coverage": {
+    "works_selected": 3,
+    "works_with_citations": 3,
+    "candidates_found": 120,
+    "candidates_deduped": 120,
+    "candidates_selected": 18,
+    "fulltext_attempted": 18,
+    "fulltext_obtained": 15,
+    "fulltext_parsed": 15,
+    "context_located": 13,
+    "classified": 13,
+    "positive_evidence": 1,
+    "filtered_negative_or_background": 11,
+    "unknown_due_to_missing_fulltext": 3,
+    "quote_verification_failed": 2,
+    "failed_sources": {
+      "open_access": 3,
+      "unpaywall": 1
+    },
+    "notes": [
+      "时间范围内署名论文 265 篇；其中 51 篇有 arXiv 版本，全部纳入被引补全；另取 20 篇非 arXiv 论文按预筛分补全。",
+      "类型平衡规则：综述与基准/数据集类论文各最多保留 1 篇，其余名额优先给方法类论文，避免代表作全部由综述或榜单占据。",
+      "代表作排序规则：被引次数优先，其次会议/期刊层级与年份。",
+      "本次共有 3 篇候选引用因全文不可得标记为未知，未计入正向证据。",
+      "正向证据 1 条，均限定在已取得并解析全文的材料内。",
+      "Semantic Scholar 的引用列表与开放获取链接存在覆盖偏差，可能遗漏部分引用。",
+      "Acemap 当前无稳定公开 REST API，本次未将其作为引用证据来源，仅保留适配器与失败记录。"
+    ]
+  },
+  "decision_trace": [
+    {
+      "ts": "2026-12-07T21:54:12+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "START",
+      "target_id": "",
+      "action": "",
+      "trigger": "",
+      "tool": "",
+      "tool_args": {},
+      "result": "run_id=run_20261207_215412_776e6d",
+      "rationale": "接收调研输入，开始执行。",
+      "state_before": "",
+      "state_after": ""
+    },
+    {
+      "ts": "2026-12-07T21:54:12+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "RESOLVE_SCHOLAR",
+      "target_id": "",
+      "action": "USE_REGISTRY",
+      "trigger": "输入学者：俞凯",
+      "tool": "faculty_registry",
+      "tool_args": {},
+      "result": "resolved",
+      "rationale": "优先使用课程学者库；未命中时回退到 OpenAlex / Semantic Scholar 候选。",
+      "state_before": "unresolved",
+      "state_after": "resolved"
+    },
+    {
+      "ts": "2026-12-07T21:54:55+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "SELECT_WORKS",
+      "target_id": "",
+      "action": "SELECT_TOP_N",
+      "trigger": "时间范围 2015-2026",
+      "tool": "xlance_seed+semanticscholar",
+      "tool_args": {},
+      "result": "选中 3 篇代表作",
+      "rationale": "被引次数优先，结合会议层级、年份、署名位置与方向相关性进行透明筛选。",
+      "state_before": "0",
+      "state_after": "3"
+    },
+    {
+      "ts": "2026-12-07T21:54:55+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "TRACK_CITATIONS",
+      "target_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+      "action": "QUERY_CITATIONS",
+      "trigger": "目标论文：F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "tool": "semanticscholar",
+      "tool_args": {},
+      "result": "原始 40 条，去重后 40 条，选中 6 条",
+      "rationale": "按年份过滤、DOI/arXiv/标题去重，并优先选择有开放全文与知名引用者的候选。",
+      "state_before": "",
+      "state_after": ""
+    },
+    {
+      "ts": "2026-12-07T21:54:55+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "17f764874454dff7dd6c5f297ac46ba02aaadeb9",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（182 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 809 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:54:57+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "112b0b8fa91efee3f46e8db1de6c1b6e8476a21a",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（166 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 845 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:55:06+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "8cd5bda668b4354951c87b88b487ccb1dafe0c50",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（153 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 554 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:55:10+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "a8d5ae3554d96cd5039cab6027f629e39fa58d43",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（200 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 714 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:55:12+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "TRACK_CITATIONS",
+      "target_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+      "action": "QUERY_CITATIONS",
+      "trigger": "目标论文：SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "tool": "semanticscholar",
+      "tool_args": {},
+      "result": "原始 40 条，去重后 40 条，选中 6 条",
+      "rationale": "按年份过滤、DOI/arXiv/标题去重，并优先选择有开放全文与知名引用者的候选。",
+      "state_before": "",
+      "state_after": ""
+    },
+    {
+      "ts": "2026-12-07T21:55:15+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "ACQUIRE_FULLTEXT",
+      "target_id": "3fc9ccd395513c9b43bf295487611dd956cc3da0",
+      "action": "SEARCH_ALTERNATIVE_VERSION",
+      "trigger": "全文获取失败：The Hitchhiker’s Guide to Autonomous Research: A Survey of Scientific Agents",
+      "tool": "fulltext",
+      "tool_args": {
+        "attempts": [
+          "https://doi.org/10.36227/techrxiv.175459840.02185500/v1"
+        ]
+      },
+      "result": "FAILED",
+      "rationale": "已依次尝试 ACL Anthology、arXiv、开放获取与 Unpaywall；仍不可得则标记未知，不臆测用途。",
+      "state_before": "no_fulltext",
+      "state_after": "FULLTEXT_UNAVAILABLE"
+    },
+    {
+      "ts": "2026-12-07T21:55:25+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "92098e8dff4f5db0f8185c15ee63117ba7ba7ade",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（185 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 749 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:55:27+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "768b452b7675e4b315ea16e27ba4eb34a72b6c66",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（217 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 1075 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:55:33+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "TRACK_CITATIONS",
+      "target_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+      "action": "QUERY_CITATIONS",
+      "trigger": "目标论文：ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "tool": "semanticscholar",
+      "tool_args": {},
+      "result": "原始 40 条，去重后 40 条，选中 6 条",
+      "rationale": "按年份过滤、DOI/arXiv/标题去重，并优先选择有开放全文与知名引用者的候选。",
+      "state_before": "",
+      "state_after": ""
+    },
+    {
+      "ts": "2026-12-07T21:55:37+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "ACQUIRE_FULLTEXT",
+      "target_id": "59795a2845002b8d75074e3f6bdd1efcd06f5f47",
+      "action": "SEARCH_ALTERNATIVE_VERSION",
+      "trigger": "全文获取失败：SchemaRAG: A Schema-aware Retrieval-Augmented Generation Framework for Text-to-SQL",
+      "tool": "fulltext",
+      "tool_args": {
+        "attempts": [
+          "https://doi.org/10.1145/3786696",
+          "https://dl.acm.org/doi/pdf/10.1145/3786696"
+        ]
+      },
+      "result": "FAILED",
+      "rationale": "已依次尝试 ACL Anthology、arXiv、开放获取与 Unpaywall；仍不可得则标记未知，不臆测用途。",
+      "state_before": "no_fulltext",
+      "state_after": "FULLTEXT_UNAVAILABLE"
+    },
+    {
+      "ts": "2026-12-07T21:56:03+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "d731175f3a26d6cc51fb6232e0af6180d9ab2ef8",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（128 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 929 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:56:10+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "916c767b24f986343055d8ca82694cf222b3f4d7",
+      "action": "EXPAND_CONTEXT",
+      "trigger": "引用上下文过短（101 字符）",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "扩展至 346 字符",
+      "rationale": "上下文不足以判断引用性质，扩大前后文再分类。",
+      "state_before": "short_context",
+      "state_after": "expanded_context"
+    },
+    {
+      "ts": "2026-12-07T21:57:05+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "426dc741dfd4d5edd7c08b9784aa267709453eb3",
+      "action": "STOP_FOR_THIS_PAPER",
+      "trigger": "正文中未定位到目标论文的引用语境",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "context_not_found",
+      "rationale": "无法定位语境时不强行分类，标记未知。",
+      "state_before": "fulltext_ready",
+      "state_after": "UNKNOWN"
+    },
+    {
+      "ts": "2026-12-07T21:57:07+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "ACQUIRE_FULLTEXT",
+      "target_id": "659a1768c4f28c68ec9d5c5437093f3240b4258f",
+      "action": "SEARCH_ALTERNATIVE_VERSION",
+      "trigger": "全文获取失败：A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges",
+      "tool": "fulltext",
+      "tool_args": {
+        "attempts": [
+          "https://doi.org/10.7717/peerj-cs.3773"
+        ]
+      },
+      "result": "FAILED",
+      "rationale": "已依次尝试 ACL Anthology、arXiv、开放获取与 Unpaywall；仍不可得则标记未知，不臆测用途。",
+      "state_before": "no_fulltext",
+      "state_after": "FULLTEXT_UNAVAILABLE"
+    },
+    {
+      "ts": "2026-12-07T21:57:10+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "LOCATE_CONTEXT",
+      "target_id": "23500c3ae90f3dec784b7e7728b8a5234a66b0ec",
+      "action": "STOP_FOR_THIS_PAPER",
+      "trigger": "正文中未定位到目标论文的引用语境",
+      "tool": "locate",
+      "tool_args": {},
+      "result": "context_not_found",
+      "rationale": "无法定位语境时不强行分类，标记未知。",
+      "state_before": "fulltext_ready",
+      "state_after": "UNKNOWN"
+    },
+    {
+      "ts": "2026-12-07T21:57:10+08:00",
+      "run_id": "run_20261207_215412_776e6d",
+      "step": "STOP",
+      "target_id": "",
+      "action": "STOP",
+      "trigger": "预算内的代表作与候选引用已处理完毕",
+      "tool": "",
+      "tool_args": {},
+      "result": "共生成 18 条证据",
+      "rationale": "达到本次调查范围与调用预算，停止继续扩展；未发现不等于不存在。",
+      "state_before": "running",
+      "state_after": "completed"
+    }
+  ],
+  "report_url": "/api/research/run_20261207_215412_776e6d/report",
+  "error": ""
+}

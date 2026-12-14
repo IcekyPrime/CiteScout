@@ -1,0 +1,27 @@
+{
+  "id": "lu-chen",
+  "name": "陈露",
+  "english_name": "Lu Chen",
+  "institution": "Shanghai Jiao Tong University",
+  "lab": "COAI / X-LANCE",
+  "homepage": "https://coai-sjtu.github.io/",
+  "orcid": "",
+  "openalex_id": "",
+  "email": "chenlusz@sjtu.edu.cn",
+  "research_interests": [
+    "dialogue systems",
+    "large language models",
+    "agents",
+    "AI for science"
+  ],
+  "research_interests_zh": [
+    "对话系统",
+    "大语言模型",
+    "智能体",
+    "科学智能"
+  ],
+  "aliases": [
+    "Lu Chen"
+  ],
+  "seed_papers": "integration/xlance_papers.json"
+}

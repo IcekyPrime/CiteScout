@@ -1,0 +1,59 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "8cd5bda668b4354951c87b88b487ccb1dafe0c50",
+    "citing_title": "Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech",
+    "citing_authors": [
+      "Akash Paswan",
+      "S. Umesh"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Four-call WER falls by about 37% in Hindi and 34% in Tamil. This shows that the English-trained few-call correction transfers to two languages already supported by the multilingual decoder. MaskGCT [2], F5-TTS [14], IndicF5 [15], and Sooktam-2 [16] establish cross-family competitiveness, while equal-call OmniVoice pairs isolate RTD's effect. RTD-8 improves every English quality metric over both external systems at lower RTF. It also gives the highest UTMOS among the two Indic-native external systems, with competitive intelligibility and similarity.",
+    "context_position": "p.4",
+    "source_url": "https://arxiv.org/pdf/2612.05282",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.35,
+    "decision_note": "",
+    "llm_reasoning": "未配置大模型，使用关键词启发式规则，仅作占位。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "9a509cd80a08fd0abf54e3f7e8e32acfacb1a6bb",
+    "citing_title": "Beyond Known Speakers: Enhancing Spoofing Detection Generalization with VIVED",
+    "citing_authors": [
+      "Wen-Bin Wang",
+      "Zi Xing",
+      "Mukesh Prasad",
+      "J. Lipman",
+      "Sanjay Jha"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  }
+]
