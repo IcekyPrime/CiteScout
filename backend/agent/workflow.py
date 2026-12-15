@@ -89,6 +89,16 @@ def run_research(request: ResearchRequest, run_id: str | None = None) -> RunResu
     llm = LLMClient()
     registry = Registry()
 
+    acemap_status = acemap.probe()
+    trace.add(
+        "PROBE_SOURCE",
+        action="PROBE_AVAILABILITY",
+        trigger="Acemap 数据源可用性检查",
+        tool="acemap.probe",
+        result=f"available={acemap_status.get('available')}；{acemap_status.get('reason', '')}",
+        rationale="Acemap 无稳定公开 REST API；只保留可用性探测与失败记录，不将其作为引用证据来源。",
+    )
+
     notes: list[str] = []
     evidence: list[Evidence] = []
     citation_meta: list[dict] = []
@@ -339,14 +349,20 @@ def run_research(request: ResearchRequest, run_id: str | None = None) -> RunResu
     coverage.works_selected = len(works)
     coverage.works_with_citations = sum(1 for w in works if w.candidate_count > 0)
     coverage.candidates_selected = sum(w.candidate_count for w in works)
-    coverage.notes = notes
+    coverage.source_status["acemap"] = acemap_status
 
     positive_count = sum(1 for e in evidence if set(e.citation_types) & POSITIVE)
     missing = sum(1 for e in evidence if e.verification_status == "FULLTEXT_UNAVAILABLE")
     notes.append(f"本次共有 {missing} 篇候选引用因全文不可得标记为未知，未计入正向证据。")
     notes.append(f"正向证据 {positive_count} 条，均限定在已取得并解析全文的材料内。")
     notes.append("Semantic Scholar 的引用列表与开放获取链接存在覆盖偏差，可能遗漏部分引用。")
-    notes.append("Acemap 当前无稳定公开 REST API，本次未将其作为引用证据来源，仅保留适配器与失败记录。")
+    notes.append(
+        "Acemap：可用性探测结果为{}；原因：{}；未将其作为引用证据来源。".format(
+            "可用" if acemap_status.get("available") else "不可用",
+            acemap_status.get("reason") or "无稳定公开 REST API",
+        )
+    )
+    coverage.notes = notes
 
     generated_at = now_iso()
     render_reports(

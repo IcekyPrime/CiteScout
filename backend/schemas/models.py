@@ -133,6 +133,7 @@ class Coverage(BaseModel):
     unknown_due_to_missing_fulltext: int = 0
     quote_verification_failed: int = 0
     failed_sources: dict[str, int] = Field(default_factory=dict)
+    source_status: dict[str, dict] = Field(default_factory=dict)
     notes: list[str] = Field(default_factory=list)
 
 

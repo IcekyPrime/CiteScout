@@ -59,6 +59,7 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 主要接口：
 
 - `POST /api/research/run`：提交调研任务，返回 `run_id`
+- `GET /api/research`：列出当前运行与 `outputs/` 中的历史运行
 - `GET /api/research/{run_id}`：查询状态与摘要
 - `GET /api/research/{run_id}/trace`：Agent 决策记录
 - `GET /api/research/{run_id}/evidence`：证据表
@@ -67,10 +68,12 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 - `POST /api/config`：在本次进程内修改 Base URL、模型与 Key
 - `POST /api/config/test`：测试模型连接
 
+后端启动时会扫描 `outputs/run_*`，因此服务重启后历史 run 仍可通过原 `run_id` 打开；缺少 `coverage.json` 的未完成 run 不会进入历史列表。
+
 前端页面：
 
 - 开发模式：`cd frontend && npm install && npm run dev`，打开 `http://localhost:5173/`
-- 免 Node 模式：后端已挂载 `frontend/dist/`，直接打开 `http://127.0.0.1:8000/app/`
+- 免 Node 模式：仓库包含 `frontend/dist/` 时，后端会挂载 `/app/`，直接打开 `http://127.0.0.1:8000/app/`；如果 `dist/` 不存在，先执行 `cd frontend && npm install && npm run build`，或使用简版 `/demo`
 
 `/api/config` 保存的 Key 只在后端进程内存中有效，服务重启后需要重新填写；`.env` 中的配置仍然优先作为启动默认值。
 
@@ -84,12 +87,23 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 | `scholar.json` | 消歧后的学者信息 |
 | `representative_works.json` | 代表作与筛选理由 |
 | `evidence.json` / `evidence.csv` | 结构化证据表 |
-| `coverage.json` | 覆盖统计与失败来源 |
+| `coverage.json` | 覆盖统计、数据源状态与失败来源 |
 | `trace.jsonl` | 完整过程记录（含自主决策） |
 | `raw_report.md` / `raw_output.md` | 系统原始报告 |
 | `report.html` | 可视化报告 |
 
-## 5. 复现提示词
+## 5. Agent Skill
+
+`scholar-citation-audit` Skill 的说明与薄封装在：
+
+```text
+backend/agent/skills/scholar_citation_audit/SKILL.md
+backend/agent/skills/scholar_citation_audit/skill.py
+```
+
+它把本项目的完整流程封装成一个可调用 Skill：输入 `ResearchRequest`，内部调用 `backend.agent.workflow.run_research`，输出 `RunResult` 及 `outputs/<run_id>/` 下的报告、证据和 trace。详细步骤与代码对应关系见 `SKILL.md`。
+
+## 6. 复现提示词
 
 引用性质判断使用的完整提示词见：
 
@@ -97,10 +111,10 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 integration/prompts/citation_classification.txt
 ```
 
-## 6. 已知限制
+## 7. 已知限制
 
 - Semantic Scholar 未认证接口有频率限制，首次运行会较慢；HTTP 响应与 PDF 会缓存到 `cache/`，后续重跑明显加快。
 - OpenAlex 现在要求 API Key；未配置时自动使用 Semantic Scholar + Crossref。
-- Acemap 当前没有稳定公开 REST API，适配器只做可用性探测并如实记录失败，不伪造数据。
+- Acemap 当前没有稳定公开 REST API，适配器只做可用性探测并如实记录失败，不伪造数据；`coverage.json` 的 `source_status.acemap` 会记录 `available`、`reason`、`checked_at`，trace 中会保留 `PROBE_AVAILABILITY` 事件。
 - 机构名通过 `integration/institution_aliases.json` 做中英文与缩写归一化，例如“上海交通大学 / 上海交大 / 上交 / 上交大 / SJTU”都会落到同一机构；未收录的机构会先做相似度匹配，低于阈值时标记为待人工核验，而不是强行匹配。
 - 作者角色目前只记录作者位置与是否第一作者，通讯作者标记为未知；中间作者（如 7/8）仍可能因被引次数和会议层级进入候选，尚未加“核心代表作 / 参与论文”分档。C3 的方案已讨论，暂未改代码。

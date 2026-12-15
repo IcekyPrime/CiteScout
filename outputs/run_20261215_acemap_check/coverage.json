@@ -1,0 +1,36 @@
+{
+  "works_selected": 3,
+  "works_with_citations": 3,
+  "candidates_found": 240,
+  "candidates_deduped": 234,
+  "candidates_selected": 18,
+  "fulltext_attempted": 18,
+  "fulltext_obtained": 18,
+  "fulltext_parsed": 18,
+  "context_located": 17,
+  "classified": 17,
+  "positive_evidence": 0,
+  "filtered_negative_or_background": 9,
+  "unknown_due_to_missing_fulltext": 0,
+  "quote_verification_failed": 1,
+  "failed_sources": {},
+  "source_status": {
+    "acemap": {
+      "available": false,
+      "url": "",
+      "reason": "connection failed",
+      "detail": "HTTPSConnectionPool(host='acemap.info', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000237ABC86350>, 'Connection to acemap.info timed out. (connect timeout=5)'))",
+      "checked_at": "2026-12-15T15:40:20+08:00",
+      "method": "http_probe"
+    }
+  },
+  "notes": [
+    "时间范围内署名论文 265 篇；其中 51 篇有 arXiv 版本，全部纳入被引补全；另取 20 篇非 arXiv 论文按预筛分补全。",
+    "类型平衡规则：综述与基准/数据集类论文各最多保留 1 篇，其余名额优先给方法类论文，避免代表作全部由综述或榜单占据。",
+    "代表作排序规则：被引次数优先，其次会议/期刊层级与年份。",
+    "本次共有 0 篇候选引用因全文不可得标记为未知，未计入正向证据。",
+    "正向证据 0 条，均限定在已取得并解析全文的材料内。",
+    "Semantic Scholar 的引用列表与开放获取链接存在覆盖偏差，可能遗漏部分引用。",
+    "Acemap：可用性探测结果为不可用；原因：connection failed；未将其作为引用证据来源。"
+  ]
+}

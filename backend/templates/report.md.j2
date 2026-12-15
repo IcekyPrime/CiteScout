@@ -30,6 +30,11 @@
 4. 引用语境定位：先在参考文献中匹配目标论文条目，再用编号或作者-年份在正文中定位，抽取上下文；上下文过短时自动扩展。
 5. 引用性质判断：大模型仅依据给定上下文输出结构化判断，且要求逐字引文；引文无法在原文中回查时降级为 UNKNOWN。
 
+{% set acemap = coverage.source_status.get('acemap') %}
+{% if acemap %}
+- Acemap 可用性：{{ "可用" if acemap.get("available") else "不可用" }}（{{ acemap.get("reason") or "无稳定公开 REST API" }}，探测时间 {{ acemap.get("checked_at") or "未记录" }}）。本系统不将其作为引用证据来源。
+{% endif %}
+
 ## 三、代表作筛选
 
 | 编号 | 代表作 | 年份 / 发表处 | 被引 | 作者角色 | 入选理由 |

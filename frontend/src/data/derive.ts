@@ -75,6 +75,7 @@ export const VERIFICATION_EN: Record<VerificationStatus, string> = {
 /** 后端 trace.jsonl 中的 step 展示名 */
 export const STEP_LABEL: Record<string, [string, string]> = {
   START: ['启动', 'Start'],
+  PROBE_SOURCE: ['数据源探测', 'Probe data source'],
   RESOLVE_SCHOLAR: ['学者身份核验', 'Resolve scholar'],
   SELECT_WORKS: ['代表作筛选', 'Select works'],
   TRACK_CITATIONS: ['引用检索', 'Track citations'],
@@ -92,6 +93,7 @@ export function stepLabel(step: string, t: (zh: string, en: string) => string): 
 
 /** 后端 trace.jsonl 中的 action 展示名（新增动作在此登记） */
 export const ACTION_LABEL: Record<string, [string, string]> = {
+  PROBE_AVAILABILITY: ['探测数据源可用性', 'Probe source availability'],
   USE_REGISTRY: ['命中课程学者库', 'Registry hit'],
   FALLBACK_SEARCH: ['回退检索学者', 'Fallback scholar search'],
   SELECT_TOP_N: ['筛选代表作', 'Select works'],
@@ -107,6 +109,17 @@ export const ACTION_LABEL: Record<string, [string, string]> = {
 export function actionLabel(action: string, t: (zh: string, en: string) => string): string {
   const item = ACTION_LABEL[action];
   return item ? t(item[0], item[1]) : action;
+}
+
+/** coverage.source_status 中的数据源展示名 */
+const SOURCE_LABEL: Record<string, string> = {
+  acemap: 'Acemap',
+  openalex: 'OpenAlex',
+  semantic_scholar: 'Semantic Scholar',
+};
+
+export function sourceLabel(id: string): string {
+  return SOURCE_LABEL[id] ?? id;
 }
 
 export const STANCE_LABEL: Record<string, string> = {

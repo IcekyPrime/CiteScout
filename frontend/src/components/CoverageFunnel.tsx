@@ -1,8 +1,11 @@
 import { usePrefs } from '../app/prefs';
 import type { Coverage } from '../data/contract';
+import { sourceLabel } from '../data/derive';
+import { formatDate } from '../lib/format';
 
 export function CoverageFunnel({ coverage }: { coverage: Coverage }) {
   const { t } = usePrefs();
+  const sources = Object.entries(coverage.source_status ?? {});
   const stages = [
     { label: t('代表作入选', 'Works selected'), value: coverage.works_selected },
     { label: t('候选引用检索', 'Candidates found'), value: coverage.candidates_found },
@@ -43,6 +46,33 @@ export function CoverageFunnel({ coverage }: { coverage: Coverage }) {
         {t('缺全文', 'no full text')} {coverage.unknown_due_to_missing_fulltext} ·{' '}
         {t('过滤', 'filtered')} {coverage.filtered_negative_or_background}
       </div>
+      {sources.length > 0 ? (
+        <div className="source-status">
+          <div className="scope-sources">
+            <span className="scope-label">{t('数据源可用性', 'Source availability')}</span>
+            {sources.map(([id, status]) => (
+              <span key={id} className={`pill ${status.available ? 'pill-ok' : 'pill-warn'}`}>
+                {sourceLabel(id)} · {status.available ? t('可用', 'available') : t('不可用', 'unavailable')}
+              </span>
+            ))}
+          </div>
+          {sources.map(([id, status]) => {
+            const meta = [
+              status.available ? '' : status.reason,
+              status.checked_at
+                ? `${t('探测时间', 'checked at')} ${formatDate(status.checked_at)}`
+                : '',
+            ]
+              .filter(Boolean)
+              .join(' · ');
+            return meta ? (
+              <p className="muted small" key={`${id}-meta`} title={status.detail || undefined}>
+                {sourceLabel(id)}：{meta}
+              </p>
+            ) : null;
+          })}
+        </div>
+      ) : null}
     </section>
   );
 }

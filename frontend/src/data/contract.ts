@@ -88,7 +88,19 @@ export interface Coverage {
   unknown_due_to_missing_fulltext: number;
   quote_verification_failed: number;
   failed_sources: Record<string, number>;
+  /** 数据源可用性探测结果（旧运行结果没有该字段） */
+  source_status?: Record<string, SourceStatus>;
   notes: string[];
+}
+
+/** 后端 providers 的可用性探测记录，只用于说明数据源局限，不作为引用证据 */
+export interface SourceStatus {
+  available: boolean;
+  url?: string;
+  reason?: string;
+  detail?: string;
+  checked_at?: string;
+  method?: string;
 }
 
 export interface TraceEvent {

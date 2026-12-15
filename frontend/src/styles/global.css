@@ -410,6 +410,19 @@ dd {
   border-top: 1px dashed var(--line);
 }
 
+/* 数据源可用性探测结果 */
+.source-status {
+  margin-top: var(--sp-3);
+}
+
+.source-status .scope-sources {
+  margin-bottom: var(--sp-1);
+}
+
+.source-status p {
+  margin: 0;
+}
+
 /* ---------- 引用性质分布 ---------- */
 .intent-list {
   display: flex;

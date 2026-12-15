@@ -72,6 +72,11 @@ a{color:var(--accent)}
 <li>性质判断：大模型只依据给定上下文输出结构化判断，并要求逐字引文；无法回查时降级为 UNKNOWN。</li>
 </ol>
 
+{% set acemap = coverage.source_status.get('acemap') %}
+{% if acemap %}
+<p class="muted">Acemap 可用性：{{ "可用" if acemap.get("available") else "不可用" }}（{{ acemap.get("reason") or "无稳定公开 REST API" }}，探测时间 {{ acemap.get("checked_at") or "未记录" }}）。本系统不将其作为引用证据来源。</p>
+{% endif %}
+
 <h2>三、代表作筛选</h2>
 <table>
 <tr><th>编号</th><th>代表作</th><th>年份 / 发表处</th><th>被引</th><th>作者角色</th><th>入选理由</th></tr>

@@ -130,3 +130,11 @@ VERIFIED_FULLTEXT | PARTIAL_ABSTRACT_ONLY | FULLTEXT_UNAVAILABLE | NOT_CHECKED
 | `unknown_due_to_missing_fulltext` | 全文缺失导致未知 |
 | `quote_verification_failed` | 引文回查失败 |
 | `failed_sources` | 各来源失败次数 |
+| `source_status` | 数据源可用性探测记录，例如 `acemap` 的 `available`、`reason`、`checked_at` |
+
+## 6. 运行历史与持久化
+
+- `GET /api/research` 同时返回内存中的运行和 `outputs/run_*` 下的历史运行；
+- `GET /api/research/{run_id}` 在内存未命中时，从磁盘读取 `input.json`、`coverage.json`、`evidence.json`、`representative_works.json`、`scholar.json` 和 `trace.jsonl`；
+- 因此后端重启后，已有历史 run 仍可通过原 `run_id` 打开；
+- 未完成的 run（缺少 `coverage.json`）不会出现在历史列表中。

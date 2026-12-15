@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { usePrefs } from '../app/prefs';
 import type { TraceEvent } from '../data/contract';
-import { actionLabel } from '../data/derive';
+import { actionLabel, stepLabel } from '../data/derive';
 import { formatDate } from '../lib/format';
 import { EmptyState } from './common';
 
@@ -42,7 +42,9 @@ export function TraceTimeline({ events }: { events: TraceEvent[] }) {
                 <span className="ev-id" title={e.action}>
                   {actionLabel(e.action, t)}
                 </span>
-                <span className="muted small">{e.step}</span>
+                <span className="muted small" title={e.step}>
+                  {stepLabel(e.step, t)}
+                </span>
                 <span className="muted small">{formatDate(e.ts)}</span>
                 {e.tool ? <span className="chip">{e.tool}</span> : null}
               </div>
