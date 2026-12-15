@@ -21,6 +21,18 @@ const KNOWN_RUNS = [
   },
 ];
 
+const RUN_STATUS_LABEL: Record<string, [string, string]> = {
+  running: ['运行中', 'Running'],
+  completed: ['已完成', 'Completed'],
+  failed: ['失败', 'Failed'],
+};
+
+const RUN_STATUS_TONE: Record<string, string> = {
+  running: 'pill-partial',
+  completed: 'pill-ok',
+  failed: 'pill-warn',
+};
+
 export default function NewResearch() {
   const { t } = usePrefs();
   const route = useRoute();
@@ -501,9 +513,15 @@ export default function NewResearch() {
 
           <section className="card">
             <div className="card-head">
-              <h2>{t('后端内存中的运行', 'Runs in backend memory')}</h2>
+              <h2>{t('运行记录', 'Runs')}</h2>
               <span className="muted small">GET /api/research</span>
             </div>
+            <p className="muted small">
+              {t(
+                '列表由后端合并内存运行与 outputs/ 磁盘历史，服务重启后历史结果仍在这里。',
+                'The backend merges in-memory runs with outputs/ history, so past runs survive a restart.',
+              )}
+            </p>
             {listError ? (
               <Banner tone="warn">
                 {t('无法读取运行列表：', 'Cannot read run list: ')}
@@ -516,17 +534,22 @@ export default function NewResearch() {
             ) : runs === null ? (
               <p className="muted">{t('读取中…', 'Loading…')}</p>
             ) : runs.length === 0 ? (
-              <p className="muted">{t('当前没有进行中或新完成的运行。', 'No new or in-progress runs.')}</p>
+              <p className="muted">{t('后端暂无运行记录。', 'No runs recorded yet.')}</p>
             ) : (
-              <ul className="run-list">
-                {runs.map((r) => (
-                  <li key={r.run_id}>
-                    <Link to={`/run/${r.run_id}`}>
-                      <code>{r.run_id}</code>
-                      <span className={`status-dot ${r.status}`}>{r.status}</span>
-                    </Link>
-                  </li>
-                ))}
+              <ul className="run-list scroll">
+                {runs.map((r) => {
+                  const meta = RUN_STATUS_LABEL[r.status];
+                  return (
+                    <li key={r.run_id}>
+                      <Link to={`/run/${r.run_id}`}>
+                        <code>{r.run_id}</code>
+                        <span className={`pill ${RUN_STATUS_TONE[r.status] ?? 'pill-none'}`}>
+                          {meta ? t(meta[0], meta[1]) : r.status}
+                        </span>
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             )}
           </section>

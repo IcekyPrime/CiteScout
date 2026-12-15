@@ -1389,6 +1389,13 @@ dd {
   font-size: 13px;
 }
 
+/* 历史运行可能很多，限高后可滚动，避免卡片无限拉长 */
+.run-list.scroll {
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
 .run-list a {
   display: flex;
   flex-direction: column;

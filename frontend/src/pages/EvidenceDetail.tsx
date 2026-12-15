@@ -11,7 +11,7 @@ import {
   SectionTitle,
 } from '../components/common';
 import type { RunBundle, Stance } from '../data/contract';
-import { STANCE_LABEL } from '../data/derive';
+import { STANCE_LABEL, actionLabel, stepLabel } from '../data/derive';
 import { Link } from '../lib/hashRouter';
 
 const STANCE_EN: Record<Stance, string> = {
@@ -178,8 +178,8 @@ export default function EvidenceDetail({ bundle, evidenceId }: { bundle: RunBund
             ) : (
               <ul className="link-list">
                 {relatedTrace.map((item, i) => (
-                  <li key={`${item.ts}-${i}`}>
-                    {item.action} · {item.trigger || item.result || item.step}
+                  <li key={`${item.ts}-${i}`} title={`${item.step} · ${item.action}`}>
+                    {actionLabel(item.action, t)} · {item.trigger || item.result || stepLabel(item.step, t)}
                   </li>
                 ))}
               </ul>

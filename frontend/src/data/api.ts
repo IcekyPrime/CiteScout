@@ -125,7 +125,8 @@ export const api = {
   },
 
   /** 从 outputs/ 静态文件拼装一次运行的完整数据；服务重启后依然可读 */
-  async loadBundle(runId: string): Promise<RunBundle> {    const base = outputsBase(runId);
+  async loadBundle(runId: string): Promise<RunBundle> {
+    const base = outputsBase(runId);
     const [scholar, works, evidence, coverage, input, traceText] = await Promise.all([
       getJson<ScholarInfo>(`${base}/scholar.json`),
       getJson<RepresentativeWork[]>(`${base}/representative_works.json`),

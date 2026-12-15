@@ -145,10 +145,10 @@ export default function Settings() {
           </div>
 
           <div className="form-actions">
-            <button className="btn" onClick={save} disabled={saving || loading}>
+            <button type="button" className="btn" onClick={save} disabled={saving || loading}>
               {saving ? t('保存中…', 'Saving…') : t('保存配置', 'Save settings')}
             </button>
-            <button className="btn btn-ghost" onClick={test} disabled={testing || loading}>
+            <button type="button" className="btn btn-ghost" onClick={test} disabled={testing || loading}>
               {testing ? t('测试中…', 'Testing…') : t('测试连接', 'Test connection')}
             </button>
             <span className="muted small">
@@ -194,7 +194,10 @@ export default function Settings() {
           </div>
 
           <p className="muted small">
-            {t('arXiv 无需 API Key；Acemap 当前未启用。', 'arXiv needs no API key; Acemap is not enabled.')}
+            {t(
+              'arXiv 无需 API Key；Acemap 无稳定公开 REST API，后端每次运行只做可用性探测并把结果写入 coverage.json 与报告，不作为引用证据来源。',
+              'arXiv needs no API key. Acemap exposes no stable public REST API: each run only probes its availability and records the result in coverage.json and the report; it is never used as citation evidence.',
+            )}
           </p>
         </section>
       </div>

@@ -9,9 +9,21 @@
       content="著名学者引用调研智能体：逐篇核查代表作后续引用的正文语境，输出可回查的证据表、决策过程与中文调研报告。"
     />
     <title>著名学者引用调研 · 证据看板</title>
-    <script type="module" crossorigin src="./assets/index-FhSGa7AZ.js"></script>
+    <script>
+      // 首帧前应用已保存的主题，避免深色模式打开时先闪一帧浅色
+      try {
+        if (localStorage.getItem('sca_theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', '#0f1318');
+        }
+      } catch (e) {
+        /* 隐私模式下 localStorage 不可用时忽略 */
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-BsSv5mVj.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/react-SIwY82C9.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-moX0vuC_.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-hrUom8fc.css">
   </head>
   <body>
     <div id="root"></div>

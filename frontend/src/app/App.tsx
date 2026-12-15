@@ -57,7 +57,7 @@ function ErrorPage({ message, path, onRetry }: { message: string; path?: string;
       </p>
       <pre className="cmd">python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000</pre>
       <div className="form-actions">
-        <button className="btn" onClick={onRetry}>
+        <button className="btn" type="button" onClick={onRetry}>
           {t('重新加载', 'Reload')}
         </button>
         <Link to="/" className="btn btn-ghost">
