@@ -6,9 +6,10 @@ import { Link } from '../lib/hashRouter';
 import { CitationTags, EvidencePills } from './common';
 
 export function EvidenceCard({ evidence, runId }: { evidence: EvidenceRecord; runId: string }) {
-  const { t } = usePrefs();
+  const { t, lang } = usePrefs();
   const e = evidence;
   const group = evidenceGroup(e);
+  const authorSep = lang === 'en' ? ', ' : '、';
 
   return (
     <article className={`ev-card group-${group}`}>
@@ -52,7 +53,8 @@ export function EvidenceCard({ evidence, runId }: { evidence: EvidenceRecord; ru
 
       {e.decision_note ? (
         <div className="override">
-          {t('规则说明', 'Rule note')}：{e.decision_note}
+          {t('规则说明：', 'Rule note: ')}
+          {e.decision_note}
         </div>
       ) : null}
 
@@ -60,13 +62,16 @@ export function EvidenceCard({ evidence, runId }: { evidence: EvidenceRecord; ru
 
       <footer className="ev-foot">
         <span>
-          {t('位置', 'Position')}：{e.context_position || t('未定位', 'Not located')}
+          {t('位置：', 'Position: ')}
+          {e.context_position || t('未定位', 'Not located')}
         </span>
         <span>
-          {t('所读版本', 'Version read')}：{e.paper_version || t('未记录', 'Not recorded')}
+          {t('所读版本：', 'Version read: ')}
+          {e.paper_version || t('未记录', 'Not recorded')}
         </span>
         <span>
-          {t('引用者', 'Citing authors')}：{e.citing_authors.slice(0, 3).join('、') || t('未记录', 'Not recorded')}
+          {t('引用者：', 'Citing authors: ')}
+          {e.citing_authors.slice(0, 3).join(authorSep) || t('未记录', 'Not recorded')}
           {e.citing_authors.length > 3 ? t(' 等', ' et al.') : ''}
         </span>
       </footer>

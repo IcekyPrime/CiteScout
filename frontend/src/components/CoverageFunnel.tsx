@@ -67,7 +67,9 @@ export function CoverageFunnel({ coverage }: { coverage: Coverage }) {
               .join(' · ');
             return meta ? (
               <p className="muted small" key={`${id}-meta`} title={status.detail || undefined}>
-                {sourceLabel(id)}：{meta}
+                {sourceLabel(id)}
+                {t('：', ': ')}
+                {meta}
               </p>
             ) : null;
           })}

@@ -28,13 +28,16 @@ export function ContextViewer({ evidence }: { evidence: EvidenceRecord }) {
     <div className="source-viewer">
       <div className="source-meta">
         <span>
-          {t('位置', 'Position')}：{evidence.context_position || t('未定位', 'Not located')}
+          {t('位置：', 'Position: ')}
+          {evidence.context_position || t('未定位', 'Not located')}
         </span>
         <span>
-          {t('所读版本', 'Version read')}：{evidence.paper_version || t('未记录', 'Not recorded')}
+          {t('所读版本：', 'Version read: ')}
+          {evidence.paper_version || t('未记录', 'Not recorded')}
         </span>
         <span>
-          {t('引文回查', 'Quote check')}：{evidence.quote_verified ? t('通过', 'Passed') : t('未通过', 'Failed')}
+          {t('引文回查：', 'Quote check: ')}
+          {evidence.quote_verified ? t('通过', 'Passed') : t('未通过', 'Failed')}
         </span>
       </div>
       <div className="source-text">{evidence.citation_context}</div>

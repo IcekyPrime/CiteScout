@@ -268,7 +268,11 @@ export function GraphCanvas({
       className="graph-canvas"
       ref={elRef}
       role="img"
-      aria-label={`引用关系图：${bundle.works.length} 篇代表作、${bundle.evidence.length} 条被引文献。单击节点可在右侧查看详情，完整列表见总览页的代表作卡片。`}
+      aria-label={
+        lang === 'en'
+          ? `Citation graph: ${bundle.works.length} works and ${bundle.evidence.length} citing papers. Click a node for details; the full list is on the overview page.`
+          : `引用关系图：${bundle.works.length} 篇代表作、${bundle.evidence.length} 条被引文献。单击节点可在右侧查看详情，完整列表见总览页的代表作卡片。`
+      }
     />
   );
 }

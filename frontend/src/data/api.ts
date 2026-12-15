@@ -1,4 +1,4 @@
-import type {
+﻿import type {
   ApiConfig,
   ApiConfigInput,
   ApiTestResult,
@@ -12,6 +12,7 @@ import type {
   ScholarInfo,
   TraceEvent,
 } from './contract';
+import { isEnglish } from '../lib/format';
 
 const RAW_BASE = (import.meta.env as Record<string, string | undefined>).VITE_API_BASE;
 
@@ -36,16 +37,20 @@ export class ApiError extends Error {
   }
 }
 
+/** 错误信息跟随界面语言（网络层拿不到 t，读 localStorage 偏好） */
 async function request(path: string, init?: RequestInit): Promise<Response> {
   let res: Response;
   try {
     res = await fetch(path, { cache: 'no-store', ...init });
   } catch (err) {
-    throw new ApiError(`无法连接后端：${(err as Error).message}`, path);
+    throw new ApiError(
+      isEnglish() ? `Backend unreachable: ${(err as Error).message}` : `无法连接后端：${(err as Error).message}`,
+      path,
+    );
   }
   if (!res.ok) {
     const detail = await res.text().catch(() => '');
-    const msg = detail ? `HTTP ${res.status}：${detail.slice(0, 160)}` : `HTTP ${res.status}`;
+    const msg = detail ? `HTTP ${res.status}: ${detail.slice(0, 160)}` : `HTTP ${res.status}`;
     throw new ApiError(msg, path, res.status);
   }
   return res;
@@ -56,7 +61,11 @@ async function getJson<T>(path: string): Promise<T> {
   try {
     return (await res.json()) as T;
   } catch (err) {
-    throw new ApiError(`响应不是合法 JSON：${(err as Error).message}`, path, res.status);
+    throw new ApiError(
+      isEnglish() ? `Response is not valid JSON: ${(err as Error).message}` : `响应不是合法 JSON：${(err as Error).message}`,
+      path,
+      res.status,
+    );
   }
 }
 
@@ -69,7 +78,11 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
   try {
     return (await res.json()) as T;
   } catch (err) {
-    throw new ApiError(`响应不是合法 JSON：${(err as Error).message}`, path, res.status);
+    throw new ApiError(
+      isEnglish() ? `Response is not valid JSON: ${(err as Error).message}` : `响应不是合法 JSON：${(err as Error).message}`,
+      path,
+      res.status,
+    );
   }
 }
 

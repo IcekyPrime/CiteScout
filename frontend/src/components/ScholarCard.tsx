@@ -3,7 +3,11 @@ import type { ScholarInfo } from '../data/contract';
 import { ExternalLink, KV } from './common';
 
 export function ScholarCard({ scholar }: { scholar: ScholarInfo }) {
-  const { t } = usePrefs();
+  const { t, lang } = usePrefs();
+  const interests =
+    lang === 'en'
+      ? (scholar.research_interests?.length ? scholar.research_interests : scholar.research_interests_zh ?? [])
+      : (scholar.research_interests_zh?.length ? scholar.research_interests_zh : scholar.research_interests ?? []);
   return (
     <section className="card">
       <div className="card-head">
@@ -41,10 +45,8 @@ export function ScholarCard({ scholar }: { scholar: ScholarInfo }) {
           )}
         </KV>
         <KV label={t('研究方向', 'Research areas')}>
-          {scholar.research_interests_zh?.length ? (
-            scholar.research_interests_zh.join('、')
-          ) : scholar.research_interests?.length ? (
-            scholar.research_interests.join(', ')
+          {interests.length ? (
+            interests.join(lang === 'en' ? ', ' : '、')
           ) : (
             <span className="muted">{t('未记录', 'Not recorded')}</span>
           )}

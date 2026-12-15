@@ -72,7 +72,7 @@ export default function PaperDetail({ bundle, paperId }: { bundle: RunBundle; pa
           </span>
         </div>
         <h2 className="detail-title">{work.title}</h2>
-        <p className="muted">{work.authors.join('、') || t('作者未记录', 'Authors not recorded')}</p>
+        <p className="muted">{work.authors.join(lang === 'en' ? ', ' : '、') || t('作者未记录', 'Authors not recorded')}</p>
 
         <div className="signal-row">
           {work.selection_reasons.map((r) => (

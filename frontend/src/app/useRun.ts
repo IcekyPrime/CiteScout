@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { api } from '../data/api';
 import type { RunBundle, RunStatusResponse, TraceEvent } from '../data/contract';
+import { isEnglish } from '../lib/format';
 
 export type RunPhase = 'loading' | 'running' | 'completed' | 'failed' | 'error';
 
@@ -39,7 +40,7 @@ export function useRun(runId: string | undefined) {
         bundle: null,
         status: null,
         trace: [],
-        error: { message: '缺少 run_id' },
+        error: { message: isEnglish() ? 'Missing run_id' : '缺少 run_id' },
         requestedAt: Date.now(),
       });
       return;
@@ -72,7 +73,11 @@ export function useRun(runId: string | undefined) {
             bundle: null,
             status,
             trace: [],
-            error: { message: status.error || '运行失败，后端未给出原因' },
+            error: {
+              message:
+                status.error ||
+                (isEnglish() ? 'Run failed without a reason from the backend' : '运行失败，后端未给出原因'),
+            },
             requestedAt: Date.now(),
           });
           return;

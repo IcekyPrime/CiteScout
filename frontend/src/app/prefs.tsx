@@ -41,6 +41,8 @@ export function PrefsProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.title =
+      lang === 'en' ? 'Scholar Citation Audit · Evidence Board' : '著名学者引用调研 · 证据看板';
     try {
       localStorage.setItem(LANG_KEY, lang);
     } catch {

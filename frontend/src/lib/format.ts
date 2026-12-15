@@ -8,7 +8,7 @@ const DATE_TIME = new Intl.DateTimeFormat(undefined, {
 });
 
 export function formatDate(iso: string): string {
-  if (!iso) return '未记录';
+  if (!iso) return '—';
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
   return DATE_TIME.format(d);
@@ -17,4 +17,13 @@ export function formatDate(iso: string): string {
 export function truncate(s: string, n: number): string {
   if (!s) return '';
   return s.length > n ? `${s.slice(0, n)}…` : s;
+}
+
+/** 当前界面语言是否为英文（网络层与 hooks 中无法直接拿到 t 时使用） */
+export function isEnglish(): boolean {
+  try {
+    return localStorage.getItem('sca_lang') === 'en';
+  } catch {
+    return false;
+  }
 }

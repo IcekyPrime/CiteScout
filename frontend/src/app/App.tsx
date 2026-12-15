@@ -49,8 +49,16 @@ function ErrorPage({ message, path, onRetry }: { message: string; path?: string;
   return (
     <div className="state-page">
       <h2>{t('未能加载运行结果', 'Failed to load the run')}</h2>
-      <p className="muted">{t('后端地址', 'Backend')}：{API_BASE}</p>
-      {path ? <p className="muted small">{t('请求', 'Request')}：{path}</p> : null}
+      <p className="muted">
+        {t('后端地址：', 'Backend: ')}
+        {API_BASE}
+      </p>
+      {path ? (
+        <p className="muted small">
+          {t('请求：', 'Request: ')}
+          {path}
+        </p>
+      ) : null}
       <p className="error-msg">{message}</p>
       <p className="muted small">
         {t('请确认后端已启动，并存在该 run 的 outputs/ 目录。', 'Make sure the backend is running and the run folder exists under outputs/.')}
@@ -73,7 +81,10 @@ function FailedPage({ message, runId }: { message: string; runId: string }) {
   return (
     <div className="state-page">
       <h2>{t('运行失败', 'Run failed')}</h2>
-      <p className="muted">run：{runId}</p>
+      <p className="muted">
+        {t('运行：', 'Run: ')}
+        {runId}
+      </p>
       <p className="error-msg">{message || t('后端未返回失败原因', 'No failure reason returned')}</p>
       <p className="muted small">
         {t(

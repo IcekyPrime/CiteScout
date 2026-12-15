@@ -99,7 +99,8 @@ export default function EvidenceDetail({ bundle, evidenceId }: { bundle: RunBund
                 {e.quote_verified ? t('引文可回查', 'Quote re-checkable') : t('引文未回查', 'Quote not re-checked')}
               </span>
               <span className="chip">
-                {t('立场', 'Stance')}：{stanceText}
+                {t('立场：', 'Stance: ')}
+                {stanceText}
               </span>
               <span className="chip">
                 {t('置信度', 'Confidence')} {e.confidence.toFixed(2)}
@@ -115,7 +116,8 @@ export default function EvidenceDetail({ bundle, evidenceId }: { bundle: RunBund
             <p className="conclusion">{e.llm_reasoning || t('模型未给出判断依据。', 'The model gave no rationale.')}</p>
             {e.decision_note ? (
               <div className="override">
-                {t('规则说明（来自后端）', 'Rule note (from backend)')}：{e.decision_note}
+                {t('规则说明（来自后端）：', 'Rule note (from backend): ')}
+                {e.decision_note}
               </div>
             ) : null}
             {e.author_honor_evidence.length ? (
