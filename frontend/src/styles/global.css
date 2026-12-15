@@ -1682,123 +1682,6 @@ dd {
   }
 }
 
-/* ========== 一键演示脚本页 ========== */
-.demo-layout {
-  display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
-  gap: var(--sp-5);
-  align-items: start;
-}
-
-.demo-steps ol {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.demo-steps button {
-  width: 100%;
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  text-align: left;
-  background: var(--surface-soft);
-  border: 1px solid var(--line);
-  border-radius: var(--r-2);
-  padding: 8px 10px;
-  font: inherit;
-  font-size: 13px;
-  color: var(--ink);
-  cursor: pointer;
-  line-height: 1.45;
-}
-
-.demo-steps button:hover {
-  border-color: var(--accent);
-}
-
-.demo-steps button.active {
-  border-color: var(--accent);
-  background: var(--accent-weak);
-}
-
-.demo-idx {
-  flex: none;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-num);
-  font-size: 11px;
-  color: var(--muted);
-}
-
-.demo-steps button.active .demo-idx {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--cta-ink);
-}
-
-.demo-steps em {
-  display: block;
-  font-style: normal;
-  color: var(--muted);
-  font-size: 11px;
-  margin-top: 2px;
-}
-
-.demo-progress {
-  font-family: var(--font-num);
-  font-size: 12px;
-  color: var(--muted);
-  margin-bottom: 8px;
-}
-
-.demo-main h2 {
-  font-family: var(--font-serif);
-  font-size: 20px;
-  margin-bottom: var(--sp-3);
-}
-
-.demo-points {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2);
-  padding-left: 18px;
-  font-size: 14px;
-  line-height: 1.75;
-}
-
-.demo-target {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--sp-3);
-  margin-top: var(--sp-4);
-  padding: var(--sp-3);
-  background: var(--surface-soft);
-  border: 1px dashed var(--line);
-  border-radius: var(--r-2);
-}
-
-.demo-target code {
-  font-family: var(--font-num);
-  font-size: 12px;
-  color: var(--muted);
-  word-break: break-all;
-}
-
-@media (max-width: 1080px) {
-  .demo-layout {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
 /* ================= 应用外壳 / 左侧导航 ================= */
 .app-shell {
   display: flex;
@@ -2567,7 +2450,6 @@ a:active {
 }
 
 .hero p,
-.demo-points li,
 .conclusion,
 .ev-note,
 .banner,
@@ -2586,7 +2468,6 @@ a:active {
 .ev-id,
 .copy-id,
 .source-meta,
-.demo-progress,
 .filter-summary,
 .act-state,
 .state-flow {
