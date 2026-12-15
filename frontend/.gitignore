@@ -1,5 +1,5 @@
 node_modules/
-dist/
+# dist/ 已纳入仓库：构建产物随源码提交，接收方无需安装 Node 即可访问 /app/
 .build-tmp/
 *.log
 .DS_Store
