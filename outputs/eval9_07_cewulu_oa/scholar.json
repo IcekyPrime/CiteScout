@@ -1,0 +1,180 @@
+{
+  "name": "卢策吾",
+  "english_name": "卢策吾",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "openalex",
+  "identity_evidence": [
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "候选数：18",
+    "首选：Cewu Lu（openalex），机构 ['Shanghai Jiao Tong University', 'Shanghai Innovation Institute']，机构匹配分 1.00",
+    "已确认唯一符合输入线索的候选。"
+  ],
+  "identity_candidates": [
+    {
+      "source": "openalex",
+      "author_id": "A5010726528",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "orcid": "0000-0003-1533-8576",
+      "works_count": 378,
+      "cited_by_count": 35559
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5163521112",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Qi Zhi Institute"
+      ],
+      "works_count": 2,
+      "cited_by_count": 40
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5163683841",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 1,
+      "cited_by_count": 16
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5101470275",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "orcid": "0000-0003-1533-8576",
+      "works_count": 4,
+      "cited_by_count": 15
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5158908826",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 1,
+      "cited_by_count": 5
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5133363731",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 1,
+      "cited_by_count": 4
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5158739998",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 3,
+      "cited_by_count": 3
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5159348140",
+      "name": "Cewu Lu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 1,
+      "cited_by_count": 3
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2281998765",
+      "name": "Ce-Wu Lu",
+      "works_count": 45,
+      "cited_by_count": 8237
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2293350006",
+      "name": "Ce-Wu Lu",
+      "works_count": 35,
+      "cited_by_count": 4252
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2336035383",
+      "name": "Cewu Lu",
+      "works_count": 31,
+      "cited_by_count": 1372
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2336035422",
+      "name": "Cewu Lu",
+      "works_count": 8,
+      "cited_by_count": 1358
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2248210647",
+      "name": "Cewu Lu",
+      "works_count": 37,
+      "cited_by_count": 829
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2336035408",
+      "name": "Cewu Lu",
+      "works_count": 3,
+      "cited_by_count": 456
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2336035406",
+      "name": "Cewu Lu",
+      "works_count": 3,
+      "cited_by_count": 130
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5162107998",
+      "name": "卢策吾",
+      "works_count": 1,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "104129348",
+      "name": "卢策吾",
+      "works_count": 2,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2105435807",
+      "name": "Lu Cewu",
+      "works_count": 2,
+      "cited_by_count": 0
+    }
+  ]
+}

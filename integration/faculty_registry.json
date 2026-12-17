@@ -6,16 +6,16 @@
     "institution": "Shanghai Jiao Tong University",
     "lab": "X-LANCE",
     "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/index_zh.html",
-    "orcid": "",
-    "openalex_id": "",
+    "orcid": "0000-0002-7102-9826",
+    "openalex_id": "A5043098653",
     "email": "kai.yu@sjtu.edu.cn",
     "research_interests": [
+      "speech and audio processing",
+      "natural language processing and conversational agents",
+      "multimodal large language models and interaction",
       "speech recognition",
       "speech synthesis",
-      "spoken dialogue systems",
-      "conversational agents",
-      "multimodal large language models",
-      "speech and audio processing"
+      "spoken dialogue systems"
     ],
     "research_interests_zh": [
       "语音及音频信息处理",
@@ -39,13 +39,13 @@
       "dialogue systems",
       "large language models",
       "agents",
-      "AI for science"
+      "AI for science",
+      "natural language processing"
     ],
     "research_interests_zh": [
-      "对话系统",
-      "大语言模型",
+      "自然语言处理：对话系统、大语言模型",
       "智能体",
-      "科学智能"
+      "科学智能：材料科学智能、生命科学智能"
     ],
     "aliases": ["Lu Chen"],
     "seed_papers": "integration/xlance_papers.json"
@@ -55,20 +55,175 @@
     "name": "王瑞",
     "english_name": "Rui Wang",
     "institution": "Shanghai Jiao Tong University",
-    "lab": "",
-    "homepage": "",
+    "lab": "Language Intelligence Lab",
+    "homepage": "https://wangruinlp.github.io/",
+    "faculty_profile_url": "https://www.cs.sjtu.edu.cn/jiaoshiml/wangrui.html",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "wangrui12@sjtu.edu.cn",
+    "research_interests": [
+      "language modeling",
+      "computational linguistics",
+      "machine translation"
+    ],
+    "research_interests_zh": [
+      "语言建模",
+      "计算语言学",
+      "机器翻译"
+    ],
+    "aliases": ["Rui Wang"],
+    "seed_papers": "integration/rui_wang_papers.json"
+  },
+  {
+    "id": "liping-shen",
+    "name": "申丽萍",
+    "english_name": "Liping Shen",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE / e-Learning Lab",
+    "homepage": "https://www.cs.sjtu.edu.cn/jiaoshiml/shenliping.html",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "lpshen@sjtu.edu.cn",
+    "research_interests": [
+      "AI in Education (AIED)",
+      "adaptive learning technologies",
+      "affective computing",
+      "learning analytics"
+    ],
+    "research_interests_zh": [
+      "智慧教育（AIED）",
+      "自适应学习技术",
+      "情感计算",
+      "学习数据分析"
+    ],
+    "aliases": ["Liping Shen"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "mengyue-wu",
+    "name": "吴梦玥",
+    "english_name": "Mengyue Wu",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://myw19.github.io/",
+    "orcid": "0000-0002-5599-8707",
+    "openalex_id": "A5081865665",
+    "email": "mengyuewu@sjtu.edu.cn",
+    "research_interests": [
+      "environment sound",
+      "human speech: medical application",
+      "digital mental health: text and dialogue",
+      "open-sourced data and models"
+    ],
+    "research_interests_zh": [
+      "环境声音",
+      "人类语音：医疗应用",
+      "数字心理健康：文本与对话",
+      "开源数据与模型"
+    ],
+    "aliases": ["Mengyue Wu"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "xie-chen",
+    "name": "陈谐",
+    "english_name": "Xie Chen",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://chenxie95.github.io/",
+    "orcid": "0000-0001-7423-617X",
+    "openalex_id": "A5100329117",
+    "email": "chenxie95@sjtu.edu.cn",
+    "research_interests": [
+      "audio foundation models",
+      "audio understanding and generation",
+      "speech recognition, synthesis, and translation",
+      "self-supervised learning for audio signals",
+      "agent-driven voice interaction systems",
+      "audio-driven talking-face generation"
+    ],
+    "research_interests_zh": [
+      "音频基础模型",
+      "音频（包括语音、声音和音乐）理解与生成",
+      "语音识别、合成与翻译",
+      "音频信号自监督学习",
+      "智能体驱动的语音交互系统",
+      "音频驱动的数字人生成"
+    ],
+    "aliases": ["Xie Chen"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "xiaobao-wu",
+    "name": "吴小宝",
+    "english_name": "Xiaobao Wu",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://bobxwu.github.io/",
+    "orcid": "0000-0003-0076-3924",
+    "openalex_id": "A5011376608",
+    "email": "xiaobaowu@sjtu.edu.cn",
+    "research_interests": [
+      "natural language processing",
+      "artificial intelligence",
+      "large language models"
+    ],
+    "research_interests_zh": [
+      "自然语言处理",
+      "人工智能",
+      "大语言模型"
+    ],
+    "aliases": ["Xiaobao Wu"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "yiqiong-mao",
+    "name": "茅懿琼",
+    "english_name": "Yiqiong Mao",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://x-lance.sjtu.edu.cn/profile/yiqiong-mao",
+    "orcid": "",
+    "openalex_id": "",
+    "email": "yiqiong.mao@sjtu.edu.cn",
+    "research_interests": [
+      "research finance",
+      "personnel management",
+      "project applications",
+      "patent management",
+      "lab operations"
+    ],
+    "research_interests_zh": [
+      "科研财务",
+      "人员管理",
+      "项目申报",
+      "专利管理",
+      "实验室运营"
+    ],
+    "aliases": ["Yiqiong Mao"],
+    "seed_papers": "integration/xlance_papers.json"
+  },
+  {
+    "id": "jiayi-wei",
+    "name": "Jiayi Wei",
+    "english_name": "Jiayi Wei",
+    "institution": "Shanghai Jiao Tong University",
+    "lab": "X-LANCE",
+    "homepage": "https://x-lance.sjtu.edu.cn/profile/jiayi-wei",
     "orcid": "",
     "openalex_id": "",
     "email": "",
     "research_interests": [
-      "speech processing",
-      "large language models"
+      "research finance",
+      "personnel management",
+      "lab operations"
     ],
     "research_interests_zh": [
-      "语音处理",
-      "大语言模型"
+      "科研财务",
+      "人员管理",
+      "实验室运营"
     ],
-    "aliases": ["Rui Wang"],
+    "aliases": ["Jiayi Wei"],
     "seed_papers": "integration/xlance_papers.json"
   }
 ]

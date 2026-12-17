@@ -1,0 +1,138 @@
+[
+  {
+    "paper_id": "W4385763767",
+    "title": "Transformers in Time Series: A Survey",
+    "authors": [
+      "Qingsong Wen",
+      "Tian Zhou",
+      "Chaoli Zhang",
+      "Weiqi Chen",
+      "Ziqing Ma",
+      "Junchi Yan",
+      "Liang Sun"
+    ],
+    "year": 2023,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "doi": "10.24963/ijcai.2023/759",
+    "arxiv_id": "2202.07125",
+    "acl_id": "",
+    "citation_count": 2395,
+    "abstract": "Transformers have achieved superior performances in many tasks in natural language processing and computer vision, which also triggered great interest in the time series community. Among multiple advantages of Transformers, the ability to capture long-range dependencies and interactions is especially attractive for time series modeling, leading to exciting progress in various time series applications. In this paper, we systematically review Transformer schemes for time series modeling by highlighting their strengths as well as limitations. In particular, we examine the development of time series Transformers in two perspectives. From the perspective of network structure, we summarize the adaptations and modifications that have been made to Transformers in order to accommodate the challenges in time series analysis. From the perspective of applications, we categorize time series Transformers based on common tasks including forecasting, anomaly detection, and classification. Empirically, we perform robust analysis, model size analysis, and seasonal-trend decomposition analysis to study how Transformers perform in time series. Finally, we discuss and suggest future directions to provide useful research guidance.",
+    "open_access_pdf": "https://www.ijcai.org/proceedings/2023/0759.pdf",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 2395 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "W3174873843",
+    "title": "R3Det: Refined Single-Stage Detector with Feature Refinement for Rotating Object",
+    "authors": [
+      "Xue Yang",
+      "Junchi Yan",
+      "Zi‐Ming Feng",
+      "Tao He"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "doi": "10.1609/aaai.v35i4.16426",
+    "arxiv_id": "1908.05612",
+    "acl_id": "",
+    "citation_count": 1629,
+    "abstract": "Rotation detection is a challenging task due to the difficulties of locating the multi-angle objects and separating them effectively from the background. Though considerable progress has been made, for practical settings, there still exist challenges for rotating objects with large aspect ratio, dense distribution and category extremely imbalance. In this paper, we propose an end-to-end refined single-stage rotation detector for fast and accurate object detection by using a progressive regression approach from coarse to fine granularity. Considering the shortcoming of feature misalignment in existing refined single-stage detector, we design a feature refinement module to improve detection performance by getting more accurate features. The key idea of feature refinement module is to re-encode the position information of the current refined bounding box to the corresponding feature points through pixel-wise feature interpolation to realize feature reconstruction and alignment. For more accurate rotation estimation, an approximate SkewIoU loss is proposed to solve the problem that the calculation of SkewIoU is not derivable. Experiments on three popular remote sensing public datasets DOTA, HRSC2016, UCAS-AOD as well as one scene text dataset ICDAR2015 show the effectiveness of our approach. The source code is available at https://github.com/Thinklab-SJTU/R3Det_Tensorflow and is also integrated in our open source rotation detection benchmark: https://github.com/yangxue0827/RotationDetection.",
+    "open_access_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/16426/16233",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 1629 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "W2991359031",
+    "title": "SCRDet: Towards More Robust Detection for Small, Cluttered and Rotated Objects",
+    "authors": [
+      "Xue Yang",
+      "Jirui Yang",
+      "Junchi Yan",
+      "Yue Zhang",
+      "Tengfei Zhang",
+      "Zhi Miao Guo",
+      "Xian Sun",
+      "Kun Fu"
+    ],
+    "year": 2019,
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "doi": "10.1109/iccv.2019.00832",
+    "arxiv_id": "1811.07126",
+    "acl_id": "",
+    "citation_count": 1301,
+    "abstract": "Object detection has been a building block in computer vision. Though considerable progress has been made, there still exist challenges for objects with small size, arbitrary direction, and dense distribution. Apart from natural images, such issues are especially pronounced for aerial images of great importance. This paper presents a novel multi-category rotation detector for small, cluttered and rotated objects, namely SCRDet. Specifically, a sampling fusion network is devised which fuses multi-layer feature with effective anchor sampling, to improve the sensitivity to small objects. Meanwhile, the supervised pixel attention network and the channel attention network are jointly explored for small and cluttered object detection by suppressing the noise and highlighting the objects feature. For more accurate rotation estimation, the IoU constant factor is added to the smooth L1 loss to address the boundary problem for the rotating bounding box. Extensive experiments on two remote sensing public datasets DOTA, NWPU VHR-10 as well as natural image datasets COCO, VOC2007 and scene text data ICDAR2015 show the state-of-the-art performance of our detector. The code and models will be available at https://github.com/DetectionTeamUCAS.",
+    "open_access_pdf": "https://arxiv.org/pdf/1811.07126",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 1301 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "model_calls": 9,
+  "works_selected": 3,
+  "works_with_citations": 3,
+  "candidates_found": 240,
+  "candidates_deduped": 236,
+  "candidates_selected": 9,
+  "fulltext_attempted": 9,
+  "fulltext_obtained": 9,
+  "fulltext_parsed": 9,
+  "context_located": 9,
+  "classified": 9,
+  "positive_evidence": 0,
+  "filtered_negative_or_background": 3,
+  "unknown_due_to_missing_fulltext": 0,
+  "not_checked_due_to_budget": 0,
+  "quote_verification_failed": 0,
+  "failed_sources": {},
+  "source_status": {},
+  "notes": [
+    "仅检索已确认的 OpenAlex 作者记录。",
+    "本次共有 0 篇候选引用因全文不可得标记为未知，未计入正向证据。",
+    "正向证据 0 条，按主分类统计，且限定在已核查全文、定位到语境并引文回查通过的材料内。",
+    "Semantic Scholar 的引用列表与开放获取链接存在覆盖偏差，可能遗漏部分引用。"
+  ]
+}

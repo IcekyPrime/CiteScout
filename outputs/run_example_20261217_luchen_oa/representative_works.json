@@ -1,0 +1,663 @@
+[
+  {
+    "paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "authors": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhennan Shen",
+      "Baocai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "year": 2024,
+    "venue": "AAAI",
+    "doi": "10.48550/arXiv.2308.13149",
+    "arxiv_id": "2308.13149",
+    "acl_id": "",
+    "citation_count": 190,
+    "abstract": "Recently, there has been growing interest in using Large Language Models (LLMs) for scientific research. Numerous benchmarks have been proposed to evaluate the ability of LLMs for scientific research. However, current benchmarks are mostly based on pre-collected objective questions. This design suffers from data leakage problem and lacks the evaluation of subjective Q/A ability. In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues. Based on Bloom's taxonomy, SciEval covers four dimensions to systematically evaluate scientific research ability. In particular, we design a \"dynamic\" subset based on scientific principles to prevent evaluation from potential data leakage. Both objective and subjective questions are included in SciEval. These characteristics make SciEval a more effective benchmark for scientific research ability evaluation of LLMs. Comprehensive experiments on most advanced LLMs show that, although GPT-4 achieves SOTA performance compared to other LLMs, there is still substantial room for improvement, especially for dynamic questions. The codes and data are publicly available on https://github.com/OpenDFM/SciEval.",
+    "open_access_pdf": "https://arxiv.org/pdf/2308.13149",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 7,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 7 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 190 次",
+      "发表于 AAAI 2024",
+      "类型：基准/数据集（最多各保留 1 篇）",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.2,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "matched",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T11:05:04.473882+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"2308.13149\" in:readme stars:>=100 fork:true",
+        "\"SciEval A Multi Level Large Language Model Evaluation Benchmark for Scientific Research\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 2,
+      "repositories": [
+        {
+          "full_name": "HICAI-ZJU/Scientific-LLM-Survey",
+          "url": "https://github.com/HICAI-ZJU/Scientific-LLM-Survey",
+          "readme_url": "https://github.com/HICAI-ZJU/Scientific-LLM-Survey#readme",
+          "stars": 364,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "- [SciEval](https://github.com/OpenDFM/SciEval), `2023.08`. SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research, [arXiv](https://arxiv.org/abs/2308.13149)"
+        }
+      ]
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T11:05:06.863212+00:00",
+      "huggingface": {
+        "status": "matched",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:05:06.863466+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:filter=arxiv:2308.13149",
+          "datasets:filter=arxiv:2308.13149",
+          "models:search=SciEval",
+          "datasets:search=SciEval",
+          "spaces:search=SciEval"
+        ],
+        "readmes_checked": 5,
+        "readme_errors": 1,
+        "assets_total": 1,
+        "assets": [
+          {
+            "kind": "datasets",
+            "id": "OpenDFM/SciEval",
+            "url": "https://huggingface.co/datasets/OpenDFM/SciEval",
+            "author": "OpenDFM",
+            "downloads": 1840,
+            "likes": 8,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2308.13149"
+          }
+        ],
+        "summary": {
+          "models": 0,
+          "datasets": 1,
+          "spaces": 0,
+          "downloads": 1840,
+          "likes": 8,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:05:10.318961+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"2308.13149\"",
+          "hn:comment:\"2308.13149\"",
+          "hn:story:\"SciEval\"",
+          "hn:comment:\"SciEval\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T11:05:13.456922+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W4393161039",
+        "citing_total": 198,
+        "citing_checked": 198,
+        "company_papers": 44,
+        "company_share": 0.2222,
+        "companies": [
+          {
+            "name": "Alibaba Group (China)",
+            "papers": 5
+          },
+          {
+            "name": "Microsoft (United States)",
+            "papers": 5
+          },
+          {
+            "name": "Ant Group (China)",
+            "papers": 4
+          },
+          {
+            "name": "Huawei Technologies (China)",
+            "papers": 4
+          },
+          {
+            "name": "IFlyTek (China)",
+            "papers": 3
+          },
+          {
+            "name": "Tencent (China)",
+            "papers": 3
+          },
+          {
+            "name": "Amazon (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Intel (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Salesforce (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Autodesk (United States)",
+            "papers": 1
+          },
+          {
+            "name": "Baidu (China)",
+            "papers": 1
+          },
+          {
+            "name": "ByteDance (China)",
+            "papers": 1
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W4387356472",
+            "title": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+            "year": 2024,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W4387356472"
+          },
+          {
+            "paper_id": "W7133217858",
+            "title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+            "year": 2023,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W7133217858"
+          },
+          {
+            "paper_id": "W4414320956",
+            "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+            "year": 2025,
+            "companies": [
+              "Amazon (United States)"
+            ],
+            "url": "https://openalex.org/W4414320956"
+          },
+          {
+            "paper_id": "W4410521503",
+            "title": "A framework for evaluating the chemical knowledge and reasoning abilities of large language models against the expertise of chemists",
+            "year": 2025,
+            "companies": [
+              "Intel (United States)"
+            ],
+            "url": "https://openalex.org/W4410521503"
+          },
+          {
+            "paper_id": "W4415025609",
+            "title": "A Survey on Test-Time Scaling in Large Language Models: What, How, Where, and How Well?",
+            "year": 2025,
+            "companies": [
+              "Salesforce (United States)"
+            ],
+            "url": "https://openalex.org/W4415025609"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+    "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+    "authors": [
+      "Lu Chen",
+      "Boer Lv",
+      "Chi Wang",
+      "Su Zhu",
+      "Bowen Tan",
+      "Kai Yu"
+    ],
+    "year": 2020,
+    "venue": "AAAI",
+    "doi": "10.1609/AAAI.V34I05.6250",
+    "arxiv_id": "",
+    "acl_id": "",
+    "citation_count": 148,
+    "abstract": "Dialogue state tracking (DST) aims at estimating the current dialogue state given all the preceding conversation. For multi-domain DST, the data sparsity problem is also a major obstacle due to the increased number of state candidates. Existing approaches generally predict the value for each slot independently and do not consider slot relations, which may aggravate the data sparsity problem. In this paper, we propose a Schema-guided multi-domain dialogue State Tracker with graph attention networks (SST) that predicts dialogue states from dialogue utterances and schema graphs which contain slot relations in edges. We also introduce a graph attention matching network to fuse information from utterances and graphs, and a recurrent graph attention network to control state updating. Experiment results show that our approach obtains new state-of-the-art performance on both MultiWOZ 2.0 and MultiWOZ 2.1 benchmarks.",
+    "open_access_pdf": "https://doi.org/10.1609/aaai.v34i05.6250",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 1,
+      "total_authors": 6,
+      "is_first_author": true,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "core_first",
+      "author_role_evidence": "作者列表第 1 位，共 6 位；来源：X-LANCE 官方论文数据。第一作者，角色分档为核心代表作（第一作者）。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 148 次",
+      "发表于 AAAI 2020",
+      "官方种子作者列表首位；保留一席第一作者代表作"
+    ],
+    "direction_relevance": 0.2,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "no_match",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T11:05:24.280210+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"10.1609/AAAI.V34I05.6250\" in:readme stars:>=100 fork:true",
+        "\"Schema Guided Multi Domain Dialogue State Tracking with Graph Attention Neural Networks\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 2,
+      "repositories": []
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T11:05:26.286606+00:00",
+      "huggingface": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:05:26.286645+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:search=Schema Guided Multi Domain Dialogue State Tracking with",
+          "datasets:search=Schema Guided Multi Domain Dialogue State Tracking with",
+          "spaces:search=Schema Guided Multi Domain Dialogue State Tracking with"
+        ],
+        "readmes_checked": 0,
+        "readme_errors": 0,
+        "assets_total": 0,
+        "assets": [],
+        "summary": {
+          "models": 0,
+          "datasets": 0,
+          "spaces": 0,
+          "downloads": 0,
+          "likes": 0,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:05:27.372321+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"Schema Guided Multi Domain Dialogue State Tracking with\"",
+          "hn:comment:\"Schema Guided Multi Domain Dialogue State Tracking with\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T11:05:29.369333+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W2998228050",
+        "citing_total": 167,
+        "citing_checked": 167,
+        "company_papers": 45,
+        "company_share": 0.2695,
+        "companies": [
+          {
+            "name": "Jingdong (China)",
+            "papers": 8
+          },
+          {
+            "name": "Amazon (United States)",
+            "papers": 5
+          },
+          {
+            "name": "China Telecom (China)",
+            "papers": 5
+          },
+          {
+            "name": "Amazon (United Kingdom)",
+            "papers": 3
+          },
+          {
+            "name": "Baidu (China)",
+            "papers": 3
+          },
+          {
+            "name": "Meta (United States)",
+            "papers": 3
+          },
+          {
+            "name": "Microsoft (United States)",
+            "papers": 3
+          },
+          {
+            "name": "Salesforce (United States)",
+            "papers": 3
+          },
+          {
+            "name": "Alibaba Group (China)",
+            "papers": 2
+          },
+          {
+            "name": "ByteDance (China)",
+            "papers": 2
+          },
+          {
+            "name": "Google (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Meituan (China)",
+            "papers": 2
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W3021016503",
+            "title": "A Simple Language Model for Task-Oriented Dialogue",
+            "year": 2020,
+            "companies": [
+              "Salesforce (United States)"
+            ],
+            "url": "https://openalex.org/W3021016503"
+          },
+          {
+            "paper_id": "W4317931697",
+            "title": "Graph Neural Networks for Natural Language Processing: A Survey",
+            "year": 2023,
+            "companies": [
+              "Jingdong (China)"
+            ],
+            "url": "https://openalex.org/W4317931697"
+          },
+          {
+            "paper_id": "W3156697766",
+            "title": "S oloist : BuildingTask Bots at Scale with Transfer Learning and Machine Teaching",
+            "year": 2021,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W3156697766"
+          },
+          {
+            "paper_id": "W2979318799",
+            "title": "Find or Classify? Dual Strategy for Slot-Value Predictions on Multi-Domain Dialog State Tracking",
+            "year": 2019,
+            "companies": [
+              "Salesforce (United States)"
+            ],
+            "url": "https://openalex.org/W2979318799"
+          },
+          {
+            "paper_id": "W3200895474",
+            "title": "Dialogue State Tracking with a Language Model using Schema-Driven Prompting",
+            "year": 2021,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W3200895474"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+    "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "authors": [
+      "Hanchong Zhang",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Hongshen Xu",
+      "Kai Yu"
+    ],
+    "year": 2023,
+    "venue": "EMNLP",
+    "doi": "10.48550/arXiv.2310.17342",
+    "arxiv_id": "2310.17342",
+    "acl_id": "",
+    "citation_count": 137,
+    "abstract": "Recently Large Language Models (LLMs) have been proven to have strong abilities in various domains and tasks. We study the problem of prompt designing in the text-to-SQL task and attempt to improve the LLMs' reasoning ability when generating SQL queries. Besides the trivial few-shot in-context learning setting, we design our chain-of-thought (CoT) prompt with a similar method to schema linking. We provide a method named ACT-SQL to automatically generate auto-CoT exemplars and thus the whole process doesn't need manual labeling. Our approach is cost-saving since we only use the LLMs' API call once when generating one SQL query. Furthermore, we extend our in-context learning method to the multi-turn text-to-SQL task. The experiment results show that the LLMs' performance can benefit from our ACT-SQL approach. Our approach achieves SOTA performance on the Spider dev set among existing in-context learning approaches.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 3,
+      "total_authors": 5,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 3 位，共 5 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 137 次",
+      "发表于 EMNLP 2023"
+    ],
+    "direction_relevance": 0.2,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "matched",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T11:05:43.000911+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"2310.17342\" in:readme stars:>=100 fork:true",
+        "\"ACT SQL In Context Learning for Text to SQL with Automatically Generated Chain of Thought\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 2,
+      "repositories": [
+        {
+          "full_name": "HKUSTDial/NL2SQL_Handbook",
+          "url": "https://github.com/HKUSTDial/NL2SQL_Handbook",
+          "readme_url": "https://github.com/HKUSTDial/NL2SQL_Handbook#readme",
+          "stars": 1646,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "<img src=\"https://img.shields.io/badge/EMNLP'2023-orange\"> [<img src=\"https://img.shields.io/badge/Paper-grey\">](https://arxiv.org/abs/2310.17342) [<img src=\"https://img.shields.io/badge/Code-grey\">](https://github.com/X-LANCE/text2sql-GPT)"
+        }
+      ]
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T11:05:45.079077+00:00",
+      "huggingface": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:05:45.079129+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:filter=arxiv:2310.17342",
+          "datasets:filter=arxiv:2310.17342",
+          "models:search=ACT-SQL",
+          "datasets:search=ACT-SQL",
+          "spaces:search=ACT-SQL"
+        ],
+        "readmes_checked": 0,
+        "readme_errors": 0,
+        "assets_total": 0,
+        "assets": [],
+        "summary": {
+          "models": 0,
+          "datasets": 0,
+          "spaces": 0,
+          "downloads": 0,
+          "likes": 0,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:05:46.975088+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"2310.17342\"",
+          "hn:comment:\"2310.17342\"",
+          "hn:story:\"ACT-SQL\"",
+          "hn:comment:\"ACT-SQL\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T11:05:49.528239+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W4389519829",
+        "citing_total": 145,
+        "citing_checked": 145,
+        "company_papers": 37,
+        "company_share": 0.2552,
+        "companies": [
+          {
+            "name": "Tencent (China)",
+            "papers": 4
+          },
+          {
+            "name": "Amazon (United States)",
+            "papers": 3
+          },
+          {
+            "name": "Ant Group (China)",
+            "papers": 3
+          },
+          {
+            "name": "Alibaba Group (China)",
+            "papers": 2
+          },
+          {
+            "name": "ByteDance (China)",
+            "papers": 2
+          },
+          {
+            "name": "Google DeepMind (United Kingdom)",
+            "papers": 2
+          },
+          {
+            "name": "Guangdong Power Grid Company (China)",
+            "papers": 2
+          },
+          {
+            "name": "IBM (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Salesforce (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Sensetime (China)",
+            "papers": 2
+          },
+          {
+            "name": "Snowflake Inc. (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Adobe Systems (United States)",
+            "papers": 1
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W4404406411",
+            "title": "Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows",
+            "year": 2025,
+            "companies": [
+              "Google (United States)",
+              "Google DeepMind (United Kingdom)",
+              "Salesforce (United States)"
+            ],
+            "url": "https://openalex.org/W4404406411"
+          },
+          {
+            "paper_id": "W4406072772",
+            "title": "A Survey on Employing Large Language Models for Text-to-SQL Tasks",
+            "year": 2025,
+            "companies": [
+              "ByteDance (China)"
+            ],
+            "url": "https://openalex.org/W4406072772"
+          },
+          {
+            "paper_id": "W4402671560",
+            "title": "Synthesizing Text-to-SQL Data from Weak and Strong LLMs",
+            "year": 2024,
+            "companies": [
+              "Alibaba Group (China)"
+            ],
+            "url": "https://openalex.org/W4402671560"
+          },
+          {
+            "paper_id": "W4417222331",
+            "title": "Reasoning-SQL: Reinforcement Learning with SQL Tailored Partial Rewards for Reasoning-Enhanced Text-to-SQL",
+            "year": 2025,
+            "companies": [
+              "Google DeepMind (United Kingdom)"
+            ],
+            "url": "https://openalex.org/W4417222331"
+          },
+          {
+            "paper_id": "W4407123926",
+            "title": "ReFoRCE: A Text-to-SQL Agent with Self-Refinement, Consensus Enforcement, and Column Exploration",
+            "year": 2025,
+            "companies": [
+              "Snowflake Inc. (United States)"
+            ],
+            "url": "https://openalex.org/W4407123926"
+          }
+        ]
+      }
+    }
+  }
+]

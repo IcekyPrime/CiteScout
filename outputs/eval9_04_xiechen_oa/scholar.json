@@ -1,0 +1,47 @@
+{
+  "id": "xie-chen",
+  "name": "陈谐",
+  "english_name": "Xie Chen",
+  "institution": "Shanghai Jiao Tong University",
+  "lab": "X-LANCE",
+  "homepage": "https://chenxie95.github.io/",
+  "orcid": "0000-0001-7423-617X",
+  "openalex_id": "A5100329117",
+  "email": "chenxie95@sjtu.edu.cn",
+  "research_interests": [
+    "audio foundation models",
+    "audio understanding and generation",
+    "speech recognition, synthesis, and translation",
+    "self-supervised learning for audio signals",
+    "agent-driven voice interaction systems",
+    "audio-driven talking-face generation"
+  ],
+  "research_interests_zh": [
+    "音频基础模型",
+    "音频（包括语音、声音和音乐）理解与生成",
+    "语音识别、合成与翻译",
+    "音频信号自监督学习",
+    "智能体驱动的语音交互系统",
+    "音频驱动的数字人生成"
+  ],
+  "aliases": [
+    "Xie Chen"
+  ],
+  "seed_papers": "integration/xlance_papers.json",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "faculty_registry",
+  "identity_evidence": [
+    "姓名/别名命中：陈谐 / Xie Chen（xie-chen）",
+    "机构匹配：上海交通大学 -> Shanghai Jiao Tong University（alias，1.0）",
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "机构：Shanghai Jiao Tong University",
+    "主页：https://chenxie95.github.io/"
+  ]
+}

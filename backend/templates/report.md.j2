@@ -12,15 +12,23 @@
 
 上述结论严格限定于本次实际核查的材料；未取得全文的文献不纳入正向统计，也不据此推断其不存在正向引用。
 
+### 本次关注重点
+
+优先展示：{{ focus_labels|join('、') or '未指定' }}。匹配关注项的结论排在前面，同组保留代表作与证据顺序；摘要最多五条，完整条目与总计不删减。
+{% if focus_labels and not focus_matches %}当前关注方向没有可核实的结论。{% endif %}
+{% for label, title, text in highlights %}
+- **{{ title }}**：{{ text }}
+{% else %}没有可回查的结论。{% endfor %}
+
 ## 一、调研对象与范围
 
 - 学者：{{ scholar.name }} / {{ scholar.english_name }}
 - 机构：{{ scholar.institution }}{% if scholar.lab %}（{{ scholar.lab }}）{% endif %}
 - 主页：{{ scholar.homepage or "未提供" }}
 - 时间范围：{{ request.scope.year_from }}–{{ request.scope.year_to }}
-- 代表作上限：{{ request.scope.max_representative_works }} 篇
-- 单篇代表作核查引用上限：{{ request.scope.max_citing_per_work }} 篇
-- 关注方向：{{ focus | tojson }}
+{% for key, value in scope_record.items() -%}
+- {{ key }}：{% if value is mapping %}{{ (value|tojson) if value else '无记录' }}{% elif value is sequence and value is not string %}{{ value|join('；') or '无记录' }}{% else %}{{ value }}{% endif %}
+{% endfor %}
 
 ## 二、数据源与方法
 
@@ -30,20 +38,16 @@
 4. 引用语境定位：先在参考文献中匹配目标论文条目，再用编号或作者-年份在正文中定位，抽取上下文；上下文过短时自动扩展。
 5. 引用性质判断：大模型仅依据给定上下文输出结构化判断，且要求逐字引文；引文无法在原文中回查时降级为 UNKNOWN。
 
-{% set acemap = coverage.source_status.get('acemap') %}
-{% if acemap %}
-- Acemap 可用性：{{ "可用" if acemap.get("available") else "不可用" }}（{{ acemap.get("reason") or "无稳定公开 REST API" }}，探测时间 {{ acemap.get("checked_at") or "未记录" }}）。本系统不将其作为引用证据来源。
-{% endif %}
 
 ## 三、代表作筛选
 
 | 编号 | 代表作 | 年份 / 发表处 | 被引 | 作者角色 | 入选理由 |
 |---|---|---|---|---|---|
 {% for w in work_rows -%}
-| W{{ "%02d"|format(loop.index) }} | {{ w.work.title }} | {{ w.work.year or "?" }} / {{ w.work.venue or "未知" }} | {{ w.work.citation_count if w.work.citation_count is not none else "未取得" }} | 第 {{ w.work.teacher_role.author_position or "?" }} / {{ w.work.teacher_role.total_authors or "?" }} 位 | {{ w.work.selection_reasons | join("；") }} |
+| W{{ "%02d"|format(loop.index) }} | {{ w.work.title }} | {{ w.work.year or "?" }} / {{ w.work.venue or "未知" }} | {{ w.work.citation_count if w.work.citation_count is not none else "未取得" }} | 第 {{ w.work.teacher_role.author_position or "?" }} / {{ w.work.teacher_role.total_authors or "?" }} 位；{{ w.work.teacher_role.role_tier | role_label }}；通讯作者：{{ w.work.teacher_role.is_corresponding_author | corresponding_label }} | {{ w.work.selection_reasons | join("；") }} |
 {% endfor %}
 
-筛选规则：按 Semantic Scholar 被引次数优先排序，其次参考会议/期刊层级与发表年份；预筛阶段综合考虑目标学者的署名位置与研究方向相关性。未取得被引数据的论文不直接排除，但在排序中处于劣势。
+代表作排序依据：{{ scope_record['代表作排序'] }}。
 
 ## 四、逐篇引用影响力分析
 
@@ -53,8 +57,50 @@
 - 作者：{{ w.work.authors | join(", ") }}
 - 发表：{{ w.work.venue or "未知" }} {{ w.work.year or "" }}
 - 被引：{{ w.work.citation_count if w.work.citation_count is not none else "未取得" }}
-- 作者角色：{{ w.work.teacher_role.author_role_evidence }}
+- 作者角色：第 {{ w.work.teacher_role.author_position or "?" }} / {{ w.work.teacher_role.total_authors or "?" }} 位；{{ w.work.teacher_role.role_tier | role_label }}；通讯作者：{{ w.work.teacher_role.is_corresponding_author | corresponding_label }}；{{ w.work.teacher_role.author_role_evidence }}
 - 核查统计：候选 {{ w.work.candidate_count }} 篇；取得全文 {{ w.fulltext_obtained }} 篇；正向证据 {{ w.positive|length }} 条；过滤 {{ w.filtered|length }} 条；未确认 {{ w.unknown|length }} 条。
+
+**贡献、后续用途与适用条件**
+
+{% if w.contribution %}代表作作者在摘要中声明的贡献：“{{ w.contribution }}”{% else %}本次归档摘要没有可直接摘录的贡献声明，不从标题推断。{% endif %} [{{ w.abstract_ref }}]
+{% for label, text in w.findings if label != '署名身份' %}
+- {{ text }}
+{% endfor %}
+{% if not w.has_contribution %}后续论文原文依据不足，不推断其采用、扩展或评价。[{{ w.evidence_refs }}]{% endif %}
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+{% for text, url in w.honors %}
+- {{ text }} 头衔来源：{{ url }}
+{% else %}没有可验证的署名者头衔，不据此推定个人评价。{% endfor %}
+
+**GitHub 调查**
+{% set gh = w.work.github_impact %}{% if gh %}
+状态：{{ gh.status }} · 调查时间：{{ gh.checked_at or '未记录' }} · 星数阈值：{{ gh.min_stars }} · 检查 README：{{ gh.readmes_checked }}。{{ gh.reason or '' }} {{ gh.note or '' }}
+
+检索式：{{ gh.queries|join('；') }}
+{% for repo in gh.repositories %}
+- {{ repo.full_name }} · {{ repo.stars }} stars · fork：{{ repo.fork }} · 关系：{{ repo.relationship }} · 匹配：{{ repo.matched_by }}；仓库：{{ repo.url|safe_url }}；README：{{ repo.readme_url|safe_url }}；摘录：“{{ repo.quote or '无摘录' }}”
+{% endfor %}
+{% else %}没有调查记录，不推定有或没有复现。{% endif %}
+
+**开源模型、技术社区与产业界引用线索**
+{% set ext = w.work.external_impact %}{% if ext %}
+- Hugging Face：状态 {{ ext.huggingface.status }}；端点 {{ ext.huggingface.endpoint or '未记录' }}；匹配模型 {{ ext.huggingface.summary.models }}、数据集 {{ ext.huggingface.summary.datasets }}、演示空间 {{ ext.huggingface.summary.spaces }}；下载统计合计 {{ ext.huggingface.summary.downloads }}，点赞 {{ ext.huggingface.summary.likes }}，派生资产 {{ ext.huggingface.summary.derivatives }}。{{ ext.huggingface.note }}
+{% for a in ext.huggingface.assets %}- {{ a.kind }} {{ a.id }} · 下载 {{ a.downloads if a.downloads is not none else '未提供' }} · 点赞 {{ a.likes if a.likes is not none else '未提供' }} · 关系 {{ a.relation }} · 匹配 {{ a.matched_by }}；{{ a.url }}；摘录：{{ a.quote }}
+{% endfor %}
+- 技术社区（Hacker News）：状态 {{ ext.community.status }}；匹配帖子 {{ ext.community.summary.stories }} 条、评论 {{ ext.community.summary.comments }} 条；帖子点数合计 {{ ext.community.summary.points }}。{{ ext.community.note }}
+{% for s in ext.community.stories %}- 帖子《{{ s.title }}》· {{ s.points }} points · {{ s.num_comments }} comments · {{ s.created_at }} · {{ s.hn_url }}；摘录：{{ s.quote }}
+{% endfor %}
+{% for c in ext.community.comments %}- 评论（{{ c.story_title }}）· {{ c.created_at }} · {{ c.hn_url }}；摘录：{{ c.quote }}
+{% endfor %}
+- 产业界机构署名引用线索：状态 {{ ext.industry.status }}；OpenAlex 报告被引 {{ ext.industry.citing_total }} 篇，本次检查 {{ ext.industry.citing_checked }} 篇，其中含 company 机构署名的引用论文 {{ ext.industry.company_papers }} 篇（{{ "%.1f"|format(ext.industry.company_share * 100) }}%）。{{ ext.industry.note }}
+{% for c in ext.industry.companies %}- 企业机构 {{ c.name }}：{{ c.papers }} 篇
+{% endfor %}
+{% for e in ext.industry.examples %}- 例：{{ e.title }}（{{ e.year or '?' }}，{{ e.companies|join('、') }}）
+{% endfor %}
+{% else %}本次运行未记录外部影响调查，不推定有或没有相关影响。{% endif %}
 
 {% if w.positive %}
 **正向实质引用证据**
@@ -104,6 +150,7 @@
 | 正向证据 | {{ coverage.positive_evidence }} |
 | 过滤（数据复用/背景/负向） | {{ coverage.filtered_negative_or_background }} |
 | 全文缺失导致未知 | {{ coverage.unknown_due_to_missing_fulltext }} |
+| 超出全文预算未核查 | {{ coverage.not_checked_due_to_budget }} |
 | 引文回查失败 | {{ coverage.quote_verification_failed }} |
 
 失败来源统计：{{ coverage.failed_sources | tojson }}

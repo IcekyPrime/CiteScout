@@ -20,6 +20,7 @@ export type VerificationStatus =
 
 export type Stance = 'POSITIVE' | 'NEUTRAL' | 'NEGATIVE' | 'UNCLEAR';
 export type RunStatus = 'running' | 'completed' | 'failed';
+export type RoleTier = 'core_first' | 'corresponding' | 'participant' | 'unverified';
 
 export interface AuthorRole {
   author_position: number | null;
@@ -27,10 +28,108 @@ export interface AuthorRole {
   is_first_author: boolean;
   is_corresponding_author: boolean | null;
   is_co_first_author: boolean | null;
+  /** 角色分档；旧运行结果没有该字段 */
+  role_tier?: RoleTier;
   author_role_evidence: string;
 }
 
+export interface GitHubImpact {
+  status: string;
+  checked_at: string | null;
+  min_stars: number;
+  repositories: {
+    full_name: string;
+    url: string;
+    readme_url: string;
+    stars: number;
+    relationship: string;
+    quote: string;
+  }[];
+}
+
+export interface HFAsset {
+  kind: string;
+  id: string;
+  url: string;
+  author: string;
+  downloads: number | null;
+  likes: number | null;
+  relation: string;
+  matched_by: string;
+  base_models: string[];
+  quote: string;
+}
+
+export interface HuggingFaceImpact {
+  status: string;
+  reason?: string;
+  checked_at?: string | null;
+  endpoint?: string;
+  note?: string;
+  queries?: string[];
+  assets: HFAsset[];
+  summary: {
+    models: number;
+    datasets: number;
+    spaces: number;
+    downloads: number;
+    likes: number;
+    derivatives: number;
+  };
+}
+
+export interface CommunityImpact {
+  status: string;
+  reason?: string;
+  checked_at?: string | null;
+  note?: string;
+  stories: {
+    id: string;
+    title: string;
+    url: string;
+    hn_url: string;
+    points: number;
+    num_comments: number;
+    created_at: string;
+    matched_by: string;
+    quote: string;
+  }[];
+  comments: {
+    id: string;
+    story_title: string;
+    story_id: string;
+    hn_url: string;
+    created_at: string;
+    matched_by: string;
+    quote: string;
+  }[];
+  summary: { stories: number; comments: number; points: number; story_comments: number };
+}
+
+export interface IndustryImpact {
+  status: string;
+  reason?: string;
+  checked_at?: string | null;
+  note?: string;
+  citing_total: number;
+  citing_checked: number;
+  company_papers: number;
+  company_share: number;
+  companies: { name: string; papers: number }[];
+  examples: { paper_id: string; title: string; year: number | null; companies: string[]; url: string }[];
+}
+
+export interface ExternalImpact {
+  enabled: boolean;
+  checked_at: string;
+  huggingface: HuggingFaceImpact;
+  community: CommunityImpact;
+  industry: IndustryImpact;
+}
+
 export interface RepresentativeWork {
+  github_impact?: GitHubImpact | null;
+  external_impact?: ExternalImpact | null;
   paper_id: string;
   title: string;
   authors: string[];
@@ -49,7 +148,19 @@ export interface RepresentativeWork {
   candidate_count: number;
 }
 
+export interface HonorCheck {
+  name: string;
+  status: 'verified' | 'candidate' | 'unverified';
+  title: string;
+  source_url: string;
+  identity_url?: string;
+  reason?: string;
+}
+
 export interface EvidenceRecord {
+  honor_checks?: HonorCheck[];
+  honor_records?: HonorCheck[];
+  verified_quote?: string;
   evidence_id: string;
   target_paper_id: string;
   target_title: string;
@@ -86,6 +197,8 @@ export interface Coverage {
   positive_evidence: number;
   filtered_negative_or_background: number;
   unknown_due_to_missing_fulltext: number;
+  /** 超出单篇全文预算未核查（旧运行结果没有该字段） */
+  not_checked_due_to_budget?: number;
   quote_verification_failed: number;
   failed_sources: Record<string, number>;
   /** 数据源可用性探测结果（旧运行结果没有该字段） */
@@ -160,6 +273,11 @@ export interface ResearchRequest {
     max_representative_works: number;
     max_citing_per_work: number;
     max_fulltext_per_work: number;
+    investigate_github?: boolean;
+    github_min_stars?: number;
+    investigate_external?: boolean;
+    max_model_calls?: number;
+    use_openalex_citations?: boolean;
   };
   focus: {
     method_adoption: boolean;

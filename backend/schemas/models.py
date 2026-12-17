@@ -1,8 +1,8 @@
 from __future__ import annotations
 
-from typing import Literal
+from typing import Annotated, Literal, Self
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints, model_validator
 
 CitationType = Literal[
     "METHOD_ADOPTION",
@@ -23,11 +23,13 @@ VerificationStatus = Literal[
 
 Stance = Literal["POSITIVE", "NEUTRAL", "NEGATIVE", "UNCLEAR"]
 
+RoleTier = Literal["core_first", "corresponding", "participant", "unverified"]
+
 POSITIVE_CITATION_TYPES = {"METHOD_ADOPTION", "METHOD_EXTENSION", "POSITIVE_ASSESSMENT"}
 
 
 class ScholarInput(BaseModel):
-    name: str
+    name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
     institution: str = ""
     homepage: str = ""
     orcid: str = ""
@@ -38,9 +40,20 @@ class ScholarInput(BaseModel):
 class Scope(BaseModel):
     year_from: int = 2015
     year_to: int = 2026
-    max_representative_works: int = 5
-    max_citing_per_work: int = 8
-    max_fulltext_per_work: int = 8
+    max_representative_works: int = Field(default=5, ge=1)
+    max_citing_per_work: int = Field(default=8, ge=0)
+    max_fulltext_per_work: int = Field(default=8, ge=0)
+    max_model_calls: int = Field(default=40, ge=0)
+    investigate_github: bool = True
+    github_min_stars: int = Field(default=100, ge=1)
+    investigate_external: bool = True
+    use_openalex_citations: bool = True
+
+    @model_validator(mode="after")
+    def check_year_order(self) -> Self:
+        if self.year_from > self.year_to:
+            raise ValueError("起始年份不能晚于结束年份")
+        return self
 
 
 class Focus(BaseModel):
@@ -62,6 +75,7 @@ class AuthorRole(BaseModel):
     is_first_author: bool = False
     is_corresponding_author: bool | None = None
     is_co_first_author: bool | None = None
+    role_tier: RoleTier = "unverified"
     author_role_evidence: str = ""
 
 
@@ -85,9 +99,12 @@ class RepresentativeWork(Paper):
     selection_reasons: list[str] = Field(default_factory=list)
     direction_relevance: float = 0.0
     candidate_count: int = 0
+    github_impact: dict = Field(default_factory=dict)
+    external_impact: dict = Field(default_factory=dict)
 
 
 class CitationCandidate(Paper):
+    author_identities: list[dict] = Field(default_factory=list)
     target_work_id: str
     citing_year: int | None = None
     notable_authors: list[str] = Field(default_factory=list)
@@ -110,6 +127,8 @@ class Evidence(BaseModel):
     citation_types: list[CitationType] = Field(default_factory=list)
     stance: Stance = "UNCLEAR"
     author_honor_evidence: list[str] = Field(default_factory=list)
+    honor_checks: list[dict] = Field(default_factory=list)
+    verified_quote: str = ""
     verification_status: VerificationStatus = "NOT_CHECKED"
     quote_verified: bool = False
     confidence: float = 0.0
@@ -118,6 +137,7 @@ class Evidence(BaseModel):
 
 
 class Coverage(BaseModel):
+    model_calls: int = 0
     works_selected: int = 0
     works_with_citations: int = 0
     candidates_found: int = 0
@@ -131,6 +151,7 @@ class Coverage(BaseModel):
     positive_evidence: int = 0
     filtered_negative_or_background: int = 0
     unknown_due_to_missing_fulltext: int = 0
+    not_checked_due_to_budget: int = 0
     quote_verification_failed: int = 0
     failed_sources: dict[str, int] = Field(default_factory=dict)
     source_status: dict[str, dict] = Field(default_factory=dict)

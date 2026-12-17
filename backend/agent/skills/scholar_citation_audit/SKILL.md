@@ -89,9 +89,10 @@ Skill 运行时会根据中间证据触发以下动作，并写入 `trace.jsonl`
 
 | 动作 | 触发条件 | 作用 |
 |---|---|---|
-| `PROBE_AVAILABILITY` | 每次运行开始时 | 记录 Acemap 可用性，说明数据源局限 |
+| `STOP_FOR_IDENTITY_REVIEW` | 学者身份匹配状态为 `needs_review` 或 `unresolved` | 保留候选并停止论文采集，等待人工核验 |
 | `EXPAND_CONTEXT` | 引用上下文少于 220 字符 | 扩大前后文，避免断章取义 |
 | `SEARCH_ALTERNATIVE_VERSION` | 全文获取失败 | 依次尝试 ACL、arXiv、开放获取、Unpaywall |
+| `SKIP_DUE_TO_BUDGET` | 达到 `max_fulltext_per_work` | 剩余候选标记 `NOT_CHECKED`，不视为全文缺失，不计正向 |
 | `RECLASSIFY` | 模型初判与原文证据冲突 | 按规则修正引用性质 |
 | `STOP_FOR_THIS_PAPER` | 正文中定位不到引用语境 | 不强行分类，标记未知 |
 | `STOP` | 预算内代表作和候选引用处理完毕 | 停止扩展，并在报告中声明“未发现不等于不存在” |
@@ -123,8 +124,8 @@ POST /api/research/run
 
 ## 7. 边界与局限
 
-- **Acemap**：当前无稳定公开 REST API，只做可用性探测并记录失败原因，不作为引用证据来源。
 - **覆盖**：按预算抽样核查引用，不覆盖全部被引文献；`coverage.json` 会明确写出“未发现不等于不存在”。
-- **全文**：未取得或无法解析的全文标记为 `FULLTEXT_UNAVAILABLE`，不纳入正向证据。
-- **作者角色**：当前记录作者位置和是否第一作者；通讯作者标记依赖元数据，缺失时为 `null`，不强行推断。
+- **全文**：未取得或无法解析的全文标记为 `FULLTEXT_UNAVAILABLE`；超出单篇全文核查预算的候选标记 `NOT_CHECKED`；两者都不纳入正向证据。
+- **计数口径**：统计按主分类 `citation_type` 唯一归类；计入正向还要求正文已核查、定位到语境且 `quote_verified=true`，多标签 `citation_types` 不重复计数。
+- **作者角色**：记录署名位次、是否第一作者与 `role_tier` 分档（`core_first` / `corresponding` / `participant` / `unverified`）；通讯作者仅在论文数据或正式版本明确标注时为 `true`，缺少依据时为 `null` 并显示“未核实”，不凭末位或倒数第二位署名推断。
 - **引用性质**：大模型判断可能出错；系统通过逐字引文回查和规则修正降低误判，但仍需人工复核。

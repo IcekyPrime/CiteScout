@@ -1,0 +1,145 @@
+[
+  {
+    "paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "authors": [
+      "Yushen Chen",
+      "Zhikang Niu",
+      "Ziyang Ma",
+      "Keqi Deng",
+      "Chunhui Wang",
+      "Jian Zhao",
+      "Kai Yu",
+      "Xie Chen"
+    ],
+    "year": 2025,
+    "venue": "ACL",
+    "doi": "10.48550/arXiv.2410.06885",
+    "arxiv_id": "2410.06885",
+    "acl_id": "",
+    "citation_count": 745,
+    "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model's performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 8,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 8 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。 该文为末位作者；末位署名本身不能证明通讯作者或课题主导身份，需以正式版本标注为准。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 745 次",
+      "发表于 ACL 2025",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.059,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "59e2330f60fc8e64351d10ddb724e67e81d67da6",
+    "title": "emotion2vec: Self-supervised pre-training for speech emotion representation",
+    "authors": [
+      "Ziyang Ma",
+      "Zhisheng Zheng",
+      "Jiaxin Ye",
+      "Jinchao Li",
+      "Zhifu Gao",
+      "Shiliang Zhang",
+      "Xie Chen"
+    ],
+    "year": 2024,
+    "venue": "ACL",
+    "doi": "10.48550/arXiv.2312.15185",
+    "arxiv_id": "2312.15185",
+    "acl_id": "",
+    "citation_count": 525,
+    "abstract": "We propose emotion2vec, a universal speech emotion representation model. emotion2vec is pre-trained on open-source unlabeled emotion data through self-supervised online distillation, combining utterance-level loss and frame-level loss during pre-training. emotion2vec outperforms state-of-the-art pre-trained universal models and emotion specialist models by only training linear layers for the speech emotion recognition task on the mainstream IEMOCAP dataset. In addition, emotion2vec shows consistent improvements among 10 different languages of speech emotion recognition datasets. emotion2vec also shows excellent results on other emotion tasks, such as song emotion recognition, emotion prediction in conversation, and sentiment analysis. Comparison experiments, ablation experiments, and visualization comprehensively demonstrate the universal capability of the proposed emotion2vec. To the best of our knowledge, emotion2vec is the first universal representation model in various emotion-related tasks, filling a gap in the field.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 7,
+      "total_authors": 7,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 7 位，共 7 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。 该文为末位作者；末位署名本身不能证明通讯作者或课题主导身份，需以正式版本标注为准。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 525 次",
+      "发表于 ACL 2024",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.176,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "a9e80d352ec6e7e7f1da8802dc65d3ccc39018a7",
+    "title": "Front-End Adapter: Adapting Front-End Input of Speech based Self-Supervised Learning for Speech Recognition",
+    "authors": [
+      "Xie Chen",
+      "Ziyang Ma",
+      "Changli Tang",
+      "Yujin Wang",
+      "Zhisheng Zheng"
+    ],
+    "year": 2023,
+    "venue": "ICASSP",
+    "doi": "10.1109/ICASSP49357.2023.10095130",
+    "arxiv_id": "2302.09331",
+    "acl_id": "",
+    "citation_count": 6,
+    "abstract": "Recent years have witnessed a boom in self-supervised learning (SSL) in various areas including speech processing. Speech based SSL models present promising performance in a range of speech related tasks. However, the training of SSL models is computationally expensive and a common practice is to fine-tune a released SSL model on the specific task. It is essential to use consistent front-end input during pre-training and fine-tuning. This consistency may introduce potential issues when the optimal front-end is not the same as that used in pre-training. In this paper, we propose a simple but effective front-end adapter to address this front-end discrepancy. By minimizing the distance between the outputs of different front-ends, the filterbank feature (Fbank) can be compatible with SSL models which are pre-trained with waveform. The experiment results demonstrate the effectiveness of our proposed front-end adapter on several popular SSL models for the speech recognition task.",
+    "open_access_pdf": "https://arxiv.org/pdf/2302.09331",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 1,
+      "total_authors": 5,
+      "is_first_author": true,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "core_first",
+      "author_role_evidence": "作者列表第 1 位，共 5 位；来源：X-LANCE 官方论文数据。第一作者，角色分档为核心代表作（第一作者）。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 6 次",
+      "发表于 ICASSP 2023",
+      "官方种子作者列表首位；保留一席第一作者代表作"
+    ],
+    "direction_relevance": 0.235,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  }
+]

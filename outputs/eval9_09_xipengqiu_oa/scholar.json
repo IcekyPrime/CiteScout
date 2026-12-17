@@ -1,0 +1,213 @@
+{
+  "name": "邱锡鹏",
+  "english_name": "邱锡鹏",
+  "institution_resolution": {
+    "input": "复旦大学",
+    "canonical": "Fudan University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "openalex",
+  "identity_evidence": [
+    "机构输入：复旦大学；归一化：Fudan University（alias，1.0）",
+    "候选数：21",
+    "首选：Xipeng Qiu（openalex），机构 ['Fudan University', 'Shanghai Artificial Intelligence Laboratory', 'Shanghai Innovation Institute']，机构匹配分 1.00",
+    "已确认唯一符合输入线索的候选。"
+  ],
+  "identity_candidates": [
+    {
+      "source": "openalex",
+      "author_id": "A5044665993",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University",
+        "Shanghai Artificial Intelligence Laboratory",
+        "Shanghai Innovation Institute"
+      ],
+      "orcid": "0000-0001-7163-5247",
+      "works_count": 383,
+      "cited_by_count": 45114
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "1767521",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University"
+      ],
+      "orcid": "0000-0001-7163-5247",
+      "works_count": 256,
+      "cited_by_count": 29412
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5121611134",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Fudan University",
+        "Shanghai Artificial Intelligence Laboratory",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 10,
+      "cited_by_count": 296
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5139804213",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 10,
+      "cited_by_count": 259
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5122855326",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 12,
+      "cited_by_count": 239
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5019571252",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University",
+        "Shanghai Innovation Institute"
+      ],
+      "orcid": "0009-0004-9578-9696",
+      "works_count": 8,
+      "cited_by_count": 206
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5126953575",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University",
+        "Midea Group (China)"
+      ],
+      "works_count": 4,
+      "cited_by_count": 191
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5000302538",
+      "name": "Xipeng QIu",
+      "institutions": [
+        "Fudan University",
+        "ByteDance (China)",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 11,
+      "cited_by_count": 143
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5165948632",
+      "name": "Xipeng Qiu",
+      "institutions": [
+        "Fudan University"
+      ],
+      "works_count": 3,
+      "cited_by_count": 117
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5077955100",
+      "name": "Sun Yat-sen",
+      "institutions": [
+        "Guangdong University of Technology",
+        "Sun Yat-sen Memorial Hospital"
+      ],
+      "works_count": 851,
+      "cited_by_count": 178
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2294872225",
+      "name": "Xipeng Qiu",
+      "works_count": 16,
+      "cited_by_count": 346
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2406448189",
+      "name": "Xipeng Qiu",
+      "works_count": 5,
+      "cited_by_count": 133
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2273725403",
+      "name": "Xipeng Qiu",
+      "works_count": 2,
+      "cited_by_count": 92
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2361484236",
+      "name": "Xi-Peng Qiu",
+      "works_count": 7,
+      "cited_by_count": 83
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2330150371",
+      "name": "Xipeng Qiu",
+      "works_count": 5,
+      "cited_by_count": 68
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5097926561",
+      "name": "锡鹏 邱",
+      "works_count": 1,
+      "cited_by_count": 67
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2353776665",
+      "name": "Xipeng Qiu",
+      "works_count": 4,
+      "cited_by_count": 31
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2126013471",
+      "name": "X. Qiu 邱",
+      "works_count": 4,
+      "cited_by_count": 17
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "73030400",
+      "name": "邱锡鹏",
+      "works_count": 2,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2400919878",
+      "name": "XinPeng 锡鹏 Qiu 邱",
+      "works_count": 1,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2163595236",
+      "name": "Xipeng Qiu",
+      "works_count": 1,
+      "cited_by_count": 0
+    }
+  ]
+}

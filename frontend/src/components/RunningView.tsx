@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { usePrefs } from '../app/prefs';
 import type { RunStatusResponse, TraceEvent } from '../data/contract';
-import { stepLabel } from '../data/derive';
 import { ActivityStream, liveMetrics, type LiveMetrics } from './ActivityStream';
 import { Banner } from './common';
 
@@ -48,7 +47,7 @@ export function RunningView({
       <div className="live-stats">
         <div className="live-stat">
           <span>{t('当前阶段', 'Stage')}</span>
-          <b>{m.stage ? stepLabel(m.stage, t) : '—'}</b>
+          <b>{m.stage || '—'}</b>
         </div>
         <div className="live-stat">
           <span>{t('当前工具', 'Tool')}</span>

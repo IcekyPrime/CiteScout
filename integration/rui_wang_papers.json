@@ -1,0 +1,89 @@
+{
+  "source": "Selected publications listed on Rui Wang’s Shanghai Jiao Tong University faculty profile; verified against each linked ACL Anthology record.",
+  "faculty_profile_url": "https://www.cs.sjtu.edu.cn/jiaoshiml/wangrui.html",
+  "homepage": "https://wangruinlp.github.io/",
+  "count": 8,
+  "papers": [
+    {
+      "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+      "authors": ["Zhiwei He", "Tian Liang", "Wenxiang Jiao", "Zhuosheng Zhang", "Yujiu Yang", "Rui Wang", "Zhaopeng Tu", "Shuming Shi", "Xing Wang"],
+      "year": 2024,
+      "venue": "TACL",
+      "type": "journal",
+      "arxiv_id": "2305.04118",
+      "acl_id": "2024.tacl-1.13",
+      "doi": "10.1162/tacl_a_00642",
+      "source_url": "https://aclanthology.org/2024.tacl-1.13/"
+    },
+    {
+      "title": "SJTU System Description for the WMT24 Low-Resource Languages of Spain Task",
+      "authors": ["Tianxiang Hu", "Haoxiang Sun", "Ruize Gao", "Jialong Tang", "Pei Zhang", "Baosong Yang", "Rui Wang"],
+      "year": 2024,
+      "venue": "WMT",
+      "type": "conference",
+      "acl_id": "2024.wmt-1.92",
+      "doi": "10.18653/v1/2024.wmt-1.92",
+      "source_url": "https://aclanthology.org/2024.wmt-1.92/"
+    },
+    {
+      "title": "SJTU-MTLAB’s Submission to the WMT23 Word-Level Auto Completion Task",
+      "authors": ["Xingyu Chen", "Rui Wang"],
+      "year": 2023,
+      "venue": "WMT",
+      "type": "conference",
+      "acl_id": "2023.wmt-1.77",
+      "doi": "10.18653/v1/2023.wmt-1.77",
+      "source_url": "https://aclanthology.org/2023.wmt-1.77/"
+    },
+    {
+      "title": "Tencent AI Lab - Shanghai Jiao Tong University Low-Resource Translation System for the WMT22 Translation Task",
+      "authors": ["Zhiwei He", "Xing Wang", "Zhaopeng Tu", "Shuming Shi", "Rui Wang"],
+      "year": 2022,
+      "venue": "WMT",
+      "type": "conference",
+      "acl_id": "2022.wmt-1.18",
+      "doi": "10.18653/v1/2022.wmt-1.18",
+      "source_url": "https://aclanthology.org/2022.wmt-1.18/"
+    },
+    {
+      "title": "The AISP-SJTU Simultaneous Translation System for IWSLT 2022",
+      "authors": ["Qinpei Zhu", "Renshou Wu", "Guangfeng Liu", "Xinyu Zhu", "Xingyu Chen", "Yang Zhou", "Qingliang Miao", "Rui Wang", "Kai Yu"],
+      "year": 2022,
+      "venue": "IWSLT",
+      "type": "conference",
+      "acl_id": "2022.iwslt-1.16",
+      "doi": "10.18653/v1/2022.iwslt-1.16",
+      "source_url": "https://aclanthology.org/2022.iwslt-1.16/"
+    },
+    {
+      "title": "Advances and Challenges in Unsupervised Neural Machine Translation",
+      "authors": ["Rui Wang", "Hai Zhao"],
+      "year": 2021,
+      "venue": "EACL (Tutorial Abstracts)",
+      "type": "tutorial",
+      "acl_id": "2021.eacl-tutorials.5",
+      "doi": "10.18653/v1/2021.eacl-tutorials.5",
+      "source_url": "https://aclanthology.org/2021.eacl-tutorials.5/"
+    },
+    {
+      "title": "SJTU-NICT’s Supervised and Unsupervised Neural Machine Translation Systems for the WMT20 News Translation Task",
+      "authors": ["Zuchao Li", "Hai Zhao", "Rui Wang", "Kehai Chen", "Masao Utiyama", "Eiichiro Sumita"],
+      "year": 2020,
+      "venue": "WMT",
+      "type": "conference",
+      "acl_id": "2020.wmt-1.22",
+      "doi": "10.18653/v1/2020.wmt-1.22",
+      "source_url": "https://aclanthology.org/2020.wmt-1.22/"
+    },
+    {
+      "title": "NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task",
+      "authors": ["Benjamin Marie", "Haipeng Sun", "Rui Wang", "Kehai Chen", "Atsushi Fujita", "Masao Utiyama", "Eiichiro Sumita"],
+      "year": 2019,
+      "venue": "WMT",
+      "type": "conference",
+      "acl_id": "W19-5330",
+      "doi": "10.18653/v1/W19-5330",
+      "source_url": "https://aclanthology.org/W19-5330/"
+    }
+  ]
+}

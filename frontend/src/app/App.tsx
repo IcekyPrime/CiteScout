@@ -18,18 +18,6 @@ import { SettingsDialog } from '../components/SettingsDialog';
 import { useSettingsModal } from './settingsModal';
 import { useRun } from './useRun';
 
-function Footer() {
-  const { t } = usePrefs();
-  return (
-    <footer className="footer container">
-      {t(
-        '数据来自后端 outputs/ 导出文件，可在证据页回查原文语境与位置。',
-        'Data comes from backend outputs/; every claim can be traced in the evidence pages.',
-      )}
-    </footer>
-  );
-}
-
 function LoadingPage() {
   return (
     <div className="skeleton-page">
@@ -49,16 +37,8 @@ function ErrorPage({ message, path, onRetry }: { message: string; path?: string;
   return (
     <div className="state-page">
       <h2>{t('未能加载运行结果', 'Failed to load the run')}</h2>
-      <p className="muted">
-        {t('后端地址：', 'Backend: ')}
-        {API_BASE}
-      </p>
-      {path ? (
-        <p className="muted small">
-          {t('请求：', 'Request: ')}
-          {path}
-        </p>
-      ) : null}
+      <p className="muted">{t('后端地址', 'Backend')}：{API_BASE}</p>
+      {path ? <p className="muted small">{t('请求', 'Request')}：{path}</p> : null}
       <p className="error-msg">{message}</p>
       <p className="muted small">
         {t('请确认后端已启动，并存在该 run 的 outputs/ 目录。', 'Make sure the backend is running and the run folder exists under outputs/.')}
@@ -81,10 +61,7 @@ function FailedPage({ message, runId }: { message: string; runId: string }) {
   return (
     <div className="state-page">
       <h2>{t('运行失败', 'Run failed')}</h2>
-      <p className="muted">
-        {t('运行：', 'Run: ')}
-        {runId}
-      </p>
+      <p className="muted">run：{runId}</p>
       <p className="error-msg">{message || t('后端未返回失败原因', 'No failure reason returned')}</p>
       <p className="muted small">
         {t(
@@ -168,7 +145,6 @@ function RunShell({ runId, route }: { runId: string; route: Route }) {
       <main className="container" id="main" tabIndex={-1}>
         {body}
       </main>
-      <Footer />
     </Shell>
   );
 }
@@ -229,7 +205,6 @@ export default function App() {
         <main className="container" id="main" tabIndex={-1}>
           {body}
         </main>
-        <Footer />
       </Shell>
     );
   }
@@ -244,7 +219,6 @@ export default function App() {
       <main className="container" id="main" tabIndex={-1}>
         <NotFound />
       </main>
-      <Footer />
     </Shell>
   );
 }

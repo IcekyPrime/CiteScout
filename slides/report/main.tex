@@ -1,0 +1,262 @@
+\documentclass[a4paper]{article}
+\usepackage[UTF8,fontset=fandol]{ctex}
+
+% 基础宏包
+\usepackage{graphicx}
+\usepackage{amssymb,amsmath,bm}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage[textfont=it,tableposition=top]{caption}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+
+
+% ========== 【修复字体：newtx 替代旧 ptm，Times 风格，兼容 TU 编码】 ==========
+\usepackage{newtxtext,newtxmath}
+
+% 页面边距
+\usepackage{geometry}
+\geometry{
+  a4paper,
+  left=25mm,
+  right=25mm,
+  top=30mm,
+  bottom=30mm
+}
+
+% 自定义向量、矩阵命令
+\def\vec#1{\ensuremath{\bm{{#1}}}}
+\def\mat#1{\vec{#1}}
+
+% 标题、姓名、学号命令
+\makeatletter
+\def\title#1{\gdef\@title{\Large\bfseries #1}}
+\def\name#1{\gdef\@name{#1}}
+\def\studentid#1{\gdef\@studentid{#1}}
+\gdef\@title{{题目}}
+\gdef\@name{{\em 作者}}
+\gdef\@studentid{学号}
+
+\def\maketitle{%
+  \par
+  \begingroup
+  \centering
+  {\Large \bfseries \@title \par}
+  \vskip 12pt
+  {\large \itshape \@name\par}
+  \vskip 2pt
+  {\large \itshape \@studentid\par}
+  \vskip 8pt
+  \par
+  \endgroup
+  \thispagestyle{empty}
+}
+\makeatother
+
+% ========== 章节字号加大 + 间距 ==========
+\makeatletter
+\renewcommand{\section}{\@startsection
+  {section}{1}{0mm}
+  {-1.2\baselineskip}
+  {0.6\baselineskip}
+  {\bfseries\Large\centering}}
+
+\renewcommand{\subsection}{\@startsection
+  {subsection}{2}{0mm}
+  {-1.0\baselineskip}
+  {0.5\baselineskip}
+  {\bfseries\large}}
+
+\renewcommand{\subsubsection}{\@startsection
+  {subsubsection}{3}{0mm}
+  {-0.8\baselineskip}
+  {0.4\baselineskip}
+  {\itshape\normalsize}}
+\makeatother
+
+% 代码高亮样式
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mycodestyle}{
+    backgroundcolor=\color{backcolour},
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2
+}
+\lstset{style=mycodestyle}
+
+% ========== 正文设置：字号放大 + 行距 ==========
+\normalsize
+\onehalfspacing
+
+% ===================== 正文开始 =====================
+\title{\LARGE CiteScout：著名学者引用智能体}
+\name{谢昊天* \ 张风浩* \ 张嘉麟*}
+\studentid{*Group 28, SEIEE \  (Equal Contribution)}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\archivefile}[3]{\special{pdf:fstream @data#1 (#3)}\special{pdf:put @data#1 << /Type /EmbeddedFile >>}\special{pdf:obj @entry#1 << /Type /Filespec /F (#2) /EF << /F @data#1 >> >>}}
+\begin{document}
+\archivefile{a}{coverage.json}{../../outputs/eval9_01_yukai_oa/coverage.json}
+\archivefile{b}{evidence.json}{../../outputs/eval9_01_yukai_oa/evidence.json}
+\archivefile{c}{input.json}{../../outputs/eval9_01_yukai_oa/input.json}
+\archivefile{d}{manual-review.md}{../../../主案例人工核验表.md}
+\archivefile{e}{report.html}{../../outputs/eval9_01_yukai_oa/report.html}
+\archivefile{f}{trace.jsonl}{../../outputs/eval9_01_yukai_oa/trace.jsonl}
+\archivefile{g}{evaluation.json}{../../../evaluation_main/comparison.json}
+\archivefile{h}{nine-runs-summary.json}{../../../evaluation_main/nine_runs_summary.json}
+\archivefile{i}{external-impact.json}{../../../evaluation_main/external_impact.json}
+\archivefile{j}{generic-agent.json}{../../../evaluation_generic_agent/generic_agent_result.json}
+\archivefile{k}{generic-comparison.json}{../../../evaluation_generic_agent/comparison.json}
+\special{pdf:put @names << /EmbeddedFiles << /Names [(coverage.json) @entrya (evaluation.json) @entryg (evidence.json) @entryb (external-impact.json) @entryi (generic-agent.json) @entryj (generic-comparison.json) @entryk (input.json) @entryc (manual-review.md) @entryd (nine-runs-summary.json) @entryh (report.html) @entrye (trace.jsonl) @entryf] >> >>}
+\maketitle
+\section{项目介绍}
+引用次数能帮助筛选值得追查的论文，但仅凭次数无法判断后续作者是否使用了目标方法。我们关心两个具体问题：哪些学者参与了引用论文，以及论文正文是否给出了方法采用、扩展或正面评价的证据。逐篇人工查找耗时，检索引擎通常只提供书目信息，大模型单轮问答也可能给出无法在原文中找到的引句。因此我们开发了学者引用调研智能体 \textbf{CiteScout}，从学者的发表记录中筛选代表作，再回到后续引用论文的正文核查用途。
+
+用户输入学者姓名，可补充机构、主页或作者标识，并设定调查年份、代表作数量、每篇代表作的候选及全文尝试上限，以及整次调查的模型调用预算。系统输出中文调研报告，保存对应的证据表、覆盖统计和决策记录。
+
+\begin{figure}[h]
+\centering
+\includegraphics[height=7.0cm]{figs/home.png}
+\caption{CiteScout 可执行程序首页：新建调查与查看示例的入口}
+\label{fig:home}
+\end{figure}
+
+\section{项目设计}
+\subsection{后端设计}
+
+\begin{center}
+\begin{tikzpicture}[node distance=7mm and 5mm,box/.style={draw,rounded corners=2pt,align=center,text width=3.75cm,minimum height=10mm,fill=black!3,font=\small},arr/.style={-{Stealth},semithick}]
+\node[box](a){姓名、机构与主页\\核对学者身份};\node[box,right=of a](b){筛选代表作\\检索后续引用论文};\node[box,right=of b](c){合并不同版本\\获取并解析全文};
+\node[box,below=of c](d){核对参考条目\\定位正文引标};\node[box,left=of d](e){判断用途、回查短引\\必要时扩大阅读范围};\node[box,left=of e](f){保存证据与决策\\汇总已查和待核记录};
+\draw[arr](a)--(b);\draw[arr](b)--(c);\draw[arr](c)--(d);\draw[arr](d)--(e);\draw[arr](e)--(f);
+\end{tikzpicture}\captionof{figure}{由学者身份到逐条证据的处理流程}\label{fig:flow}\end{center}
+
+后端按图~\ref{fig:flow} 的步骤调用检索、全文解析和分类工具。运行目录保存输入、来源链接、所读版本、证据表、决策记录和调研报告，下载的 PDF 另存于缓存。模型只参与引用语境分类；学者消歧、选篇和预算控制由程序负责。
+
+\paragraph{学者消歧与代表作选择}
+系统可在课程学者库核对姓名、别名、机构、主页和标识符。对有种子论文记录的学者，先 \textbf{按年份和署名筛选，用发表处、署名位置和年份预筛}，补全带 arXiv 标识的论文及至多 20 篇非 arXiv 论文的被引信息。若短名单未涵盖范围内已有的第一作者论文，再补入一篇。\textbf{短名单按被引数、发表处层级和年份降序排列，先为排名最高的第一作者论文保留一席，再依序补足；综述与基准或数据集论文各至多一篇}。\newline 系统同样支持用户输入的任意学者。对库外学者，系统要求同一候选满足姓名及所给标识；机构不符、依据冲突或前两名依据并列时，停止采集并提示人工确认。若确认的是有作者 ID 的 Semantic Scholar 或 OpenAlex 候选，则在返回的至多 200 条作者论文中按年份筛选、按被引数取前若干篇。这条路径没有第一作者保留名额或论文类型配额。
+
+\paragraph{后续论文的选择与定位}
+系统从 Semantic Scholar 检索引用代表作的论文；开启引用补充并配置密钥时，也向 OpenAlex 检索。系统过滤已知年份不符的记录，优先按 DOI 或 arXiv 编号合并版本，再用题名、年份和作者姓氏匹配。决定哪些候选优先核查时，有开放全文线索加 4 分，候选论文自身的被引数每 100 次加 1 分、最多 3 分；若用户关注知名学者引用，每条已核实的引用者头衔记录再加 3 分。按总分取前若干条后，每篇代表作分别消耗全文尝试名额。下载失败也占一次，超预算未尝试的记录单独标记。\newline 全文来源包括 ACL Anthology、arXiv、开放获取链接及 Unpaywall；只有初始地址列表为空时才查 Crossref。PyMuPDF 按页提取文字。定位器尝试从参考文献匹配目标条目，再找正文编号引标；未能凭编号定位时，也可按作者和年份、题名等线索查找。
+
+\paragraph{引用之外的影响线索}
+对每篇代表作，系统还可按开关检查公开模型与数据集、技术社区提及和产业界机构署名引用线索：Hugging Face 以 arXiv 标签、base\_model 标签和模型卡匹配并记录下载、点赞与派生关系；Hacker News 按论文标识或题名匹配帖子与评论；OpenAlex 按后续引用论文作者机构的 company 类型统计企业署名比例。三者为有界观测，只作补充线索，不计入论文引用正向证据。
+
+\paragraph{证据判定}
+模型根据给定语境在七类用途中选择主分类：\textbf{方法采用、方法扩展、明确正面评价、仅数据复用、背景提及、负向或局限、未知}。引标附近的窗口不足 220 个字符且扩展窗口更长时，程序采用较宽的语境。模型须给出原文短引；系统统一字符编码形式和空白后，在两个窗口中匹配至少 15 个字符的连续原文，并检查词边界。首次回查失败会要求重新摘录一次，仍不通过则降为未知。模型预算按实际请求次数计算，重试也计入。未配置模型密钥时使用关键词给出占位标签，回查标记为假，不计入正向；已配置模型但请求或输出校验最终失败时，保留未知。若上下文只提到数据集而未见方法线索，规则会把方法采用修正为仅数据复用。计入正向证据须同时具备已解析全文、定位到语境位置、通过回查的短引，且主分类属于方法采用、方法扩展或明确正面评价。缺全文的记录标为全文不可得，已取得全文但未定位或用途不明的记录保留为未知，均不计入正向。
+
+\subsection{前端设计}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[height=7.0cm]{figs/graph.png}
+\caption{前端展示双来源调查的关系图谱：三篇代表作及其后续引用论文}
+\label{fig:graph}
+\end{figure}
+
+桌面程序在本机启动 FastAPI，通过 pywebview 展示 React 页面。页面经 HTTP 接口发起调查、查询进度和读取归档结果。用户可以从首页新建调查或查看示例（图~\ref{fig:home}），也可以从代表作进入后续论文列表。关系图按目标学者、代表作、后续论文和已核验引用者组织节点（图~\ref{fig:graph}）。单击节点可看详情；双击引用了代表作的后续论文节点，可打开其证据页。页面展示来源、版本和定位结果，有可核实的页链接时可直接跳到 PDF 对应页，否则保留普通来源链接。代表作详情页还展示引用之外的开源模型、社区提及与产业界机构署名引用线索。
+
+\section{运行结果}
+\subsection{九位学者的两种引用检索配置}
+为检验系统对不同学者的适用范围，我们选用九位学者：课程学者库中的俞凯、陈露、王瑞、陈谐，以及通过作者标识补充输入的上海交通大学学者王贺升、严骏驰、卢策吾、陈海波和复旦大学学者邱锡鹏。每位学者各运行两次：一次只用 Semantic Scholar 检索引用论文，另一次增加 OpenAlex 补充引用候选，共 18 次运行。除 OpenAlex 开关外，两次运行的范围相同：发表年份区间为 2015 至 2026 年，代表作上限 3 篇，每篇代表作最多选入 3 条后续论文并尝试获取全文，模型调用预算 40 次，不启用 GitHub 仓库调查。
+
+表~\ref{tab:runs} 按学者列出两种配置的结果（S2 指 Semantic Scholar），单元格依次为选入、取得全文、定位语境和系统计入正向的条数。九位学者均完成身份核验并选出 3 篇代表作。4 位学者库中的学者各保留 1 篇第一作者论文：俞凯的 TASLP 2020 论文、陈露的 AAAI 文章、王瑞的 EACL 教程摘要、陈谐的 ICASSP 文章；5 位库外学者经 OpenAlex 作者标识确认后按被引数取前 3 篇，设计上没有第一作者席位，也未核实通讯作者身份。
+
+\begin{center}\captionof{table}{九位学者在两种引用检索配置下的结果}\label{tab:runs}\small\begin{tabular}{llccc}\toprule 学者 & 身份来源 & 仅 S2 & 双来源 & 一作席位\\\midrule 俞凯 & 学者库 & 9/7/7/0 & 9/8/8/0 & 有\\ 陈露 & 学者库 & 9/7/6/1 & 9/9/9/0 & 有\\ 王瑞 & 学者库 & 9/7/7/0 & 9/8/8/1 & 有\\ 陈谐 & 学者库 & 9/5/4/2 & 9/9/9/3 & 有\\ 王贺升 & OpenAlex & 9/5/4/0 & 9/8/8/0 & 无\\ 严骏驰 & OpenAlex & 9/5/3/0 & 9/9/8/0 & 无\\ 卢策吾 & OpenAlex & 9/8/5/1 & 9/9/8/0 & 无\\ 陈海波 & OpenAlex & 9/6/6/0 & 9/9/9/0 & 无\\ 邱锡鹏 & OpenAlex & 9/8/8/1 & 9/8/8/1 & 无\\ \midrule 合计 & & 81/58/50/5 & 81/77/75/5 & 4 位\\\bottomrule\end{tabular}\end{center}
+
+从合计看，仅 S2 的 9 次运行共检索 964 条候选，运行内去重后 937 条，选入 81 条；取得全文 58 条（71.6\%），定位语境 50 条（61.7\%）。增加 OpenAlex 后原始候选 1936 条，去重后 1813 条，选入仍为 81 条；取得全文 77 条（95.1\%），定位 75 条（92.6\%）。选入数由每篇代表作 3 条的固定上限决定，两组相同；双来源配置的候选池接近翻倍，取得全文与定位语境分别多出 19 条和 25 条，缺全文由 23 条降到 4 条。九位学者的研究对象覆盖语音、自然语言处理、对话系统、机器翻译、机器人、计算机视觉与计算机系统等方向；库外五位学者经 OpenAlex 标识确认后全部完成代表作选择与引用核查，说明 \textbf{系统不依赖课程学者库也能开展调查}。
+
+\subsection{引用之外的开源、社区与产业界线索}
+系统还可对主案例三篇代表作调查引用之外的公开影响线索，结果单独归档在附件。开源仓库方面，GitHub 匹配到 F5-TTS 的 3 个高星仓库（最高为 SWivid/F5-TTS，15\,771 星）、SciEval 的 1 个综述仓库（364 星），神经网络语言模型压缩论文未命中。Hugging Face 经镜像端点检索到 F5-TTS 相关模型 36 个、数据集 8 个、演示空间 1 个，平台 downloads 统计合计 1\,404\,077、点赞 5\,100，其中派生或微调资产 23 个，主模型 SWivid/F5-TTS 为 1\,037\,348 次下载和 1\,232 个点赞；SciEval 有 1 个数据集（1\,840 次下载、8 个点赞）；压缩论文未命中。Hacker News 匹配 F5-TTS 相关帖子 5 条（合计 279 点、190 条评论，最高为 Voice-Pro 的 271 点）和评论 9 条，其余两篇未命中。OpenAlex 的引用论文中，F5-TTS 被检查的 200 篇（按被引数取前 200，总计 729 篇）有 76 篇含企业机构署名（38.0\%，主要有腾讯 16 篇、阿里巴巴 10 篇、字节跳动 10 篇、微软 10 篇），SciEval 全部 198 篇中有 44 篇（22.2\%），压缩论文 18 篇中有 3 篇（16.7\%）。
+
+\subsection{通用大模型智能体对照}
+为检验引用核查环节，我们让通用大模型智能体对同一三篇代表作独立完成一次调查：固定 2015--2026 年、每篇至多 3 条后续引用和同一七类口径，只使用公开网络与通用工具（OpenAlex 检索被引、网页搜索核验头衔、下载开放 PDF 并提取文本定位短引），不读取本项目代码、归档或核验表。该对照不包含学者消歧与代表作筛选。通用智能体的 9 条短引与参考文献对应关系经按页复核一致；其主标签按同一口径复核，E1 微调归入方法采用、E2 强基线描述归入正面评价存在口径边界，但都属正向。对照结果见表~\ref{tab:agent}。
+
+\begin{center}\setlength{\tabcolsep}{4pt}\captionof{table}{CiteScout 主案例与通用大模型智能体的引用核查对照}\label{tab:agent}\small\begin{tabular}{lp{0.30\linewidth}p{0.30\linewidth}}\toprule 指标 & CiteScout 主案例 & 通用大模型智能体\\\midrule 选入引用 / 证据条数 & 9 条 & 9 条\\ 取得全文 / 定位语境 & 8 / 8 & 9 / 9\\ 短引回查通过 & 8 & 9（本次按页复核 9）\\ 方法采用 / 方法扩展 / 正面评价 & 0 / 0 / 0 & 2 / 0 / 1\\ 仅数据复用 / 背景 / 负向 / 未知 & 系统 1 / 3 / 2 / 3；人工 2 / 4 / 2 / 0 & 2 / 3 / 1 / 0\\ 计入正向 & 0（人工 0） & 3\\ 含已核实头衔的记录 & 3 条（Jie Tang、Bo An） & 3 条（Fei-Fei Li 等、Helen Meng）\\ 头衔与正向交集 & 0 & 0\\ 与另一系统重合的引用论文 & \multicolumn{2}{l}{1 条：双方均判背景提及}\\\bottomrule\end{tabular}\end{center}
+
+两套结果只有 1 条引用论文重合（Mixed Precision Low-Bit Quantization of Neural Network Language Models for Speech Recognition，双方均判背景提及）。差异主要来自候选抽样：CiteScout 按被引数、头衔加权和开放全文线索取前 3 条，主案例选入 Qwen 技术报告和与头衔相关的 SciEval 论文，正向为 0；通用智能体对 F5-TTS 按年份倒序抽取，找到乌兹别克语微调采用、L2 发音评分采用和 DiSTAR 正面评价，但其中两条为 2026 年预印本，且只查 OpenAlex 有界列表。通用智能体的 3 条头衔记录落在 s1 的仅数据复用（Fei-Fei Li、Emmanuel Candès、Luke Zettlemoyer 为共同作者）和 Helen Meng 的两条背景引用上；CiteScout 的 3 条头衔记录落在仅数据复用、背景和未知，两者都没有同一条证据同时满足已核实头衔与实质正向。CiteScout 的过程记录可复跑并保留 79 条轨迹事件和 8 次模型调用，通用智能体记录 13 个步骤，后者的主要提示是当前按被引和头衔加权的排序会漏掉低被引但已采用目标方法的后续工作。总而言之，\textbf{CiteScout 主案例按被引数、头衔加权和开放全文线索取前 3 条，偏向高被引技术报告；通用智能体按年份倒序抽样，找到了低被引但实际采用目标方法的近年工作。}
+
+\section{案例分析}
+\textbf{我们选择俞凯老师为本次大作业的核心案例}。主案例开启 OpenAlex 补充，运行号为 \nolinkurl{eval9_01_yukai_oa}；配对单源运行 \nolinkurl{eval9_01_yukai_s2} 只用 Semantic Scholar。
+
+\subsection{主案例：系统选篇与覆盖情况}
+主案例限定发表年份区间为 2015 至 2026 年，代表作上限 3 篇，每篇代表作最多核查 3 条后续引用，模型调用预算 40 次。表~\ref{tab:works} 列出选入的三篇代表作。F5-TTS 与 SciEval 按被引数、发表处层级与年份入选；神经网络语言模型压缩论文被引 11 次，因系统为第一作者论文保留一席而入选，俞凯在该文署名第 1 位（共 4 位），另两篇分别署名第 7/8 位和第 8/8 位。
+
+\begin{center}\captionof{table}{主案例选入的代表作及其被引快照}\label{tab:works}\begin{tabular}{llrr}\toprule 代表作及主要内容 & 发表处 & 被引数 & 署名位置\\\midrule F5-TTS：流匹配零样本语音合成 & ACL 2025 &745 &7/8\\ SciEval：多层级科学评测基准 & AAAI 2024 &190 &8/8\\ 神经网络语言模型压缩 & TASLP 2020 &11 &1/4\\\bottomrule\end{tabular}\end{center}
+
+双来源共检索 189 条候选，运行内去重后 171 条，选入 9 条。8 条取得全文，8 条定位到语境；系统标签为背景提及 3 条、负向或局限 2 条、仅数据复用 1 条，其余 3 条为未知（含 1 条缺全文），正向 0 条；模型实际调用 8 次。配对单源运行检索 91 条候选，选入 9 条，取得全文 7 条，定位 7 条，标注背景提及 5 条、未知 4 条（含 2 条缺全文），正向 0 条。两次运行选入的代表作相同。原始报告见附录图~\ref{fig:original}。主案例中，E04、E06 的引用作者包含 Jie Tang，E05 包含 Bo An，系统核为 AAAI Fellow。系统将引用者头衔核验与原文正向判定分开：头衔只提高候选排序权重并作为署名信息保留，不自动推断个人评价；这三条已核实头衔记录分别落在仅数据复用（E04）、背景提及（E06）和用途未知（E05），均未计入正向。18 次运行共 10 条系统正向、10 条含已核实头衔的记录，两组没有交集，因此本次样本不能给出同一条既含知名学者署名又获原文支持实质正向的记录。
+
+\subsection{从原文判断引用用途}
+以下 E 编号属于主案例，页码为对照所读 PDF 记录的实际页码。证据页保留原始界面，见附录图~\ref{fig:audit}。
+\paragraph{F5-TTS：对比表中的基线}
+F5-TTS 组三条都来自零样本语音生成对比表。Qwen3-Omni（E02）第 13 页表 13 与 Qwen3.5-Omni（E03）第 13 页表 8 中，F5-TTS 的词错误率为 1.56 与 1.83，Qwen 两款模型分别为 1.07、1.39 和 0.99、1.26；同页正文称优化后在 test-en 取得最好成绩，人工判为负向或局限，仅指相应实验条件下的基线比较。Qwen2.5-Omni（E01）第 13 页表 9、表 10 也列入 F5-TTS，但指标互有高低，正文只称具竞争力，人工判为背景提及。系统对这三条的标签与人工一致。
+\paragraph{SciEval：评测集使用与背景列举}
+E04（ReST-MCTS*）第 9 页说明在 SciEval 等基准上做实验，附录第 26 页表 8 报告准确率，人工判为仅数据复用。E05 第 3 页只在列举评测基准的群组引用中包含 SciEval 对应的 [35]，第 10 页参考文献确认 [35] 为 SciEval，人工判为背景提及；系统定位到该句并留存短引，但分类时未能确认群组中 [35] 与目标论文的对应关系，弃判为未知。E06（SciInstruct）第 1 页引言群组引用 [6; 7; 8; 9] 中包含 SciEval，但第 7 页把 SciEval 列为评测数据集，第 8 页报告训练后在相关基准上的提升，主用途判为仅数据复用；系统只看到第 1 页的引言语境，判为背景。
+\paragraph{神经网络语言模型压缩：低比特量化相关工作}
+E08 第 2 页把目标论文所在的文献组列为语言建模低比特量化的有限先前研究，第 14 页参考文献 [58] 对应目标论文，人工判为背景提及，系统判对。E09 第 2 页提到 LSTM-RNN 语言模型的低比特量化工作 [23]，第 5 页参考文献 [23] 对应 K. Yu 等 2020 年的目标论文，人工判为背景提及；系统定位到该句且短引通过回查，但分类时未能确认 [23] 与目标论文的对应关系，判为未知。E07 未取得全文，保留缺全文。
+
+\subsection{分类与短引的独立复核}
+以主案例运行号和证据编号配对冻结记录与人工标签。9 条中 E07 缺全文，不参加分类计分；可判 8 条，其中仅数据复用 2 条（E04、E06）、负向或局限 2 条（E02、E03）、背景提及 4 条（E01、E05、E08、E09），正向 0 条。主标签须完全相符；对可判材料弃判记错。表~\ref{tab:eval} 给出原系统与两条简单规则在同一批冻结语境上的对照，两条规则不联网、不调用模型，遇到空语境均弃判。
+\begin{center}\captionof{table}{同一批人工可判材料上的分类结果}\label{tab:eval}\begin{tabular}{lcl}\toprule 判定方式 & 判对/可判 & 主要观察\\\midrule 原系统 & 5/8 & E05、E09 弃判；E06 误判为背景\\ 默认判为背景 & 4/8 & 仅数据复用与负向或局限均判错\\ 增加评测词线索 & 5/8 & 仅 E04 改判数据复用\\\bottomrule\end{tabular}\end{center}
+原系统对 E01、E02、E03、E04、E08 判对 5 条；E05、E09 弃判为未知；E06 将 SciInstruct 的主用途判为背景，人工按评测数据集计为仅数据复用。加入的线索为 benchmark、evaluate on 或 evaluation on；规则只在 E04 上因 benchmark 改判为数据复用，仍未识别 E02、E03 的实验比较和 E06 的评测集使用。样本只有 8 条可判记录，不能据此推断其他学者；人工标签中没有正向类别，无法估计正向类别的召回率。
+
+8 条取得全文的记录均留存短引并通过机器逐字回查。逐条核对后，8 条的定位语境都指向目标论文所在的文献：E01 至 E03 对应 F5-TTS，E04 至 E06 对应 SciEval，E08、E09 对应神经网络语言模型压缩论文。系统错误集中在分类时未能确认引标编号与目标论文的对应关系（E05、E09 弃判）和主用途判定（E06）；E05 的群组引用 [35] 与 E09 的单独引用 [23] 均已定位，短引也通过回查，问题在编号映射没有充分传递给分类环节，语境本身已经定位。
+
+\section{项目总结}
+本项目完成了\textbf{端到端的学者引用调研智能体}：用户给定学者姓名、机构与调查范围后，系统通过课程学者库或公开作者标识确认身份，分别按学者库与库外规则筛选代表作并公开筛选规则与预算；随后检索后续引用论文，合并不同版本，获取并解析全文，核对参考文献条目与正文引用语境，判断引用用途并逐字回查短引。系统重点核查\textbf{知名学者署名}、\textbf{方法采用}、\textbf{方法扩展}与\textbf{明确正面评价}，过滤仅数据复用、背景提及和负向比较；语境不足时扩展阅读范围，有其他公开地址时继续尝试获取，没有可用版本或材料不足时停止并保留未知，最终输出中文调研报告、证据表、覆盖统计与过程记录，结论可回查到证据编号、原文短引和所读版本。除逐篇引用核查外，我们还实现了\textbf{引用者头衔核验与开源模型、技术社区及产业界引用线索调查}、\textbf{桌面交互界面与关系图谱}、\textbf{证据溯源和决策轨迹展示}，并\textbf{开展了人工核验材料上的分类评测、规则对照与通用大模型智能体对照}，在九位学者和两种引用检索配置上检验跨学者运行与检索覆盖；原始输出、误判与局限均单独保留，人工修正另行标注。
+
+本项目的主要局限在于全文覆盖、引用定位、候选排序与评测范围。Semantic Scholar 与 OpenAlex 的候选集合不同；仅使用 Semantic Scholar 的 81 条选入记录中有 23 条未取得全文，58 条取得全文的记录中有 8 条未定位到语境。文献接口限流与部分出版版本无法下载都会使全文获取失败。E05 的群组引用 [35] 与 E09 的单独引用 [23] 虽已定位且短引通过回查，但分类时未获得编号与目标论文的对应关系而弃判；部分引用用途分布在正文不同页，例如 E06 的引言语境与评测集使用分处第 1、7、8 页，需要通读全文后才能判定主用途。人工核验只覆盖俞凯主案例的 8 条可判记录，且没有正向类别；其余 17 次运行只有系统标签，不能当作准确率；10 条系统正向与 10 条含已核实头衔的记录没有交集，不能据此宣称存在同一条知名学者正向引用。通用大模型智能体对照按统一口径复核了 9 条短引和标签，但未做双人独立标注。外部学者路径按被引数选篇，没有第一作者席位与论文类型配额，也没有核实通讯作者身份，选篇偏向综述和高被引工作；引用外调查中的平台下载、星标、社区帖子和企业机构署名都只是有界观测，不能等同于采用或产业落地。
+
+后续我们准备从四处改进：一是把参考文献编号与目标论文的对应关系随语境一并传递给分类环节，减少 E05、E09 一类弃判；二是为外部学者路径补充作者署名位置核验与论文类型配额，使两条选篇路径口径一致；三是参考智能体对照结果，在候选排序中加入近年或应用类抽样线索，避免仅按被引数、头衔与开放全文线索加权时漏掉已采用目标方法的后续工作；四是扩大人工核验范围，补充不同领域的正向案例，请两名核验者独立标注并记录分歧，再分别评估全文覆盖、定位和分类。
+
+\textbf{感谢课程老师在本学期自然语言处理课程中的讲授与指导}。
+
+\vspace{10em}
+
+\vspace{-0.6\baselineskip}
+\section*{成员分工}
+\begin{center}\begin{tabular}{lp{0.73\linewidth}}\toprule 成员 & 主要工作\\\midrule 张风浩 & 后端检索、全文核查、决策记录与归档接口。\\ 张嘉麟 & 交互前端、证据和关系图展示、汇报材料初稿。\\ 谢昊天 & 学者库与判定规则、案例复核、前后端集成测试与优化、撰写报告。\\\bottomrule\end{tabular}\end{center}
+\vspace{-0.8\baselineskip}
+\section*{AI使用说明}
+本项目使用 TRAE 与 DeepSeek 等 AI 工具辅助代码编写、前端实现、主案例核验底稿与通用大模型智能体对照实验整理，人工标签沿用已确认的主用途口径。
+\clearpage
+\appendix
+\section{系统报告与证据}\label{app:evidence}
+以下截图、证据和人工核验表均对应主案例 \nolinkurl{eval9_01_yukai_oa}。图~\ref{fig:original} 为系统生成的原始报告（局部）；调查输入、完整 HTML、证据表、覆盖统计、决策轨迹、人工核验表、离线评测结果、九位学者的运行汇总表、引用外影响调查、通用大模型智能体结果与对照共 11 个附件随本 PDF 附送，已逐字节校验可导出。
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=10cm,keepaspectratio]{figs/original.png}
+\caption{主案例的原始系统调研报告（局部）}
+\label{fig:original}
+\end{figure}
+\begin{center}\captionof{table}{主案例三篇代表作的人工核验汇总（每篇各三条）}\begin{tabular}{lrrrr}\toprule 代表作 & 数据复用 & 背景 & 负向或局限 & 缺全文\\\midrule F5-TTS &0&1&2&0\\ SciEval &2&1&0&0\\ 神经网络语言模型压缩 &0&2&0&1\\\midrule 合计 &2&4&2&1\\\bottomrule\end{tabular}\end{center}
+\clearpage
+\subsection*{引用影响力核查记录}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=10cm,keepaspectratio]{figs/audit.png}
+\caption{主案例：E06 的网页证据与版本信息}
+\label{fig:audit}
+\end{figure}
+E06 对应 SciInstruct 对 SciEval 的引用。系统页面标注第 1 页，短引可逐字回查，判别为背景提及。核验表记录第 7 页将 SciEval 列为评测数据集，第 8 页报告训练后在 SciEval 等基准上的提升，人工主标签据此定为仅数据复用。原始页面和证据表保留系统标签与定位，便于与人工结论对照。
+
+复查其他记录时，可在附件 \nolinkurl{evidence.json} 中按编号查找来源版本和系统标签，再查人工核验表的对应行。\nolinkurl{trace.jsonl} 保存运行中的动作，\nolinkurl{coverage.json} 保存各阶段的计数，\nolinkurl{evaluation.json} 保存离线评测的逐条对照，\nolinkurl{nine-runs-summary.json} 保存九位学者 18 次运行的统计与标签分布，\nolinkurl{external-impact.json} 保存三篇代表作的 GitHub、Hugging Face、Hacker News 与 OpenAlex 产业界机构署名线索，\nolinkurl{generic-agent.json} 与 \nolinkurl{generic-comparison.json} 保存通用大模型智能体的原始结果和对照统计。E 编号会在不同运行中重复，引用时应同时注明运行号。附件中的调查输入、报告、证据、覆盖统计和轨迹属于主案例 \nolinkurl{eval9_01_yukai_oa}。
+\end{document}

@@ -32,10 +32,10 @@ python -m backend.cli --scholar 俞凯 --works 3 --citations 6
 ```bash
 python -m backend.cli --scholar 俞凯 --institution 上海交通大学 --works 3 --citations 6
 python -m backend.cli --scholar 陈露 --institution 上交 --works 3 --citations 6
-python -m backend.cli --scholar 王瑞 --institution SJTU --works 1 --citations 3
+python -m backend.cli --scholar 王瑞 --institution SJTU --works 3 --citations 3
 ```
 
-王瑞在官方种子数据中只有 1 篇署名论文，报告中会如实标注“样本不足”，不要为了凑数放宽筛选。
+王瑞使用独立的署名论文目录，收录 8 篇经上海交大教师页与 ACL Anthology 核对的论文，并非完整发表清单。默认年份范围内，网页选 3 篇，命令行不传 `--works` 时选 5 篇。
 
 参数：
 
@@ -115,6 +115,6 @@ integration/prompts/citation_classification.txt
 
 - Semantic Scholar 未认证接口有频率限制，首次运行会较慢；HTTP 响应与 PDF 会缓存到 `cache/`，后续重跑明显加快。
 - OpenAlex 现在要求 API Key；未配置时自动使用 Semantic Scholar + Crossref。
-- Acemap 当前没有稳定公开 REST API，适配器只做可用性探测并如实记录失败，不伪造数据；`coverage.json` 的 `source_status.acemap` 会记录 `available`、`reason`、`checked_at`，trace 中会保留 `PROBE_AVAILABILITY` 事件。
+- 历史运行的界面仅展示当前支持的数据源；手动打开或下载的原始报告、trace 和 JSON 保留运行时的记录。
 - 机构名通过 `integration/institution_aliases.json` 做中英文与缩写归一化，例如“上海交通大学 / 上海交大 / 上交 / 上交大 / SJTU”都会落到同一机构；未收录的机构会先做相似度匹配，低于阈值时标记为待人工核验，而不是强行匹配。
-- 作者角色目前只记录作者位置与是否第一作者，通讯作者标记为未知；中间作者（如 7/8）仍可能因被引次数和会议层级进入候选，尚未加“核心代表作 / 参与论文”分档。C3 的方案已讨论，暂未改代码。
+- 作者角色已按规范增加 `role_tier` 分档（`core_first` / `corresponding` / `participant` / `unverified`）；缺少正式版本通讯作者标注时 `is_corresponding_author=null` 并显示“未核实”。中间作者仍可能因被引次数和会议层级进入候选，报告与前端会标明“参与论文”角色；通讯作者的真实页码/脚注证据需在人工核验阶段补齐。

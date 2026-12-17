@@ -1,11 +1,11 @@
 import { usePrefs } from '../app/prefs';
 import type { Coverage } from '../data/contract';
-import { sourceLabel } from '../data/derive';
+import { isSupportedSource, sourceLabel } from '../data/derive';
 import { formatDate } from '../lib/format';
 
 export function CoverageFunnel({ coverage }: { coverage: Coverage }) {
   const { t } = usePrefs();
-  const sources = Object.entries(coverage.source_status ?? {});
+  const sources = Object.entries(coverage.source_status ?? {}).filter(([id]) => isSupportedSource(id));
   const stages = [
     { label: t('代表作入选', 'Works selected'), value: coverage.works_selected },
     { label: t('候选引用检索', 'Candidates found'), value: coverage.candidates_found },
@@ -67,9 +67,7 @@ export function CoverageFunnel({ coverage }: { coverage: Coverage }) {
               .join(' · ');
             return meta ? (
               <p className="muted small" key={`${id}-meta`} title={status.detail || undefined}>
-                {sourceLabel(id)}
-                {t('：', ': ')}
-                {meta}
+                {sourceLabel(id)}：{meta}
               </p>
             ) : null;
           })}

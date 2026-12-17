@@ -1,0 +1,607 @@
+[
+  {
+    "paper_id": "9702aa281204e7a692fb3ecc83981198426ff70d",
+    "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+    "authors": [
+      "Zhiwei He",
+      "Tian Liang",
+      "Wenxiang Jiao",
+      "Zhuosheng Zhang",
+      "Yujiu Yang",
+      "Rui Wang",
+      "Zhaopeng Tu",
+      "Shuming Shi",
+      "Xing Wang"
+    ],
+    "year": 2024,
+    "venue": "TACL",
+    "doi": "10.1162/tacl_a_00642",
+    "arxiv_id": "2305.04118",
+    "acl_id": "2024.tacl-1.13",
+    "citation_count": 128,
+    "abstract": "Large language models (LLMs) have demonstrated impressive capabilities in general scenarios, exhibiting a level of aptitude that approaches, in some aspects even surpasses, human-level intelligence. Among their numerous skills, the translation abilities of LLMs have received considerable attention. Compared to typical machine translation that focuses solely on source-to-target mapping, LLM-based translation can potentially mimic the human translation process, which might take preparatory steps to ensure high-quality translation. This work explores this possibility by proposing the MAPS framework, which stands for Multi-Aspect Prompting and Selection. Specifically, we enable LLMs first to analyze the given source sentence and induce three aspects of translation-related knowledge (keywords, topics, and relevant demonstrations) to guide the final translation process. Moreover, we employ a selection mechanism based on quality estimation to filter out noisy and unhelpful knowledge. Both automatic (3 LLMs × 11 directions × 2 automatic metrics) and human evaluation (preference study and MQM) demonstrate the effectiveness of MAPS. Further analysis shows that by mimicking the human translation process, MAPS reduces various translation errors such as hallucination, ambiguity, mistranslation, awkward style, untranslated text, and omission. Source code is available at https://github.com/zwhe99/MAPS-mt.",
+    "open_access_pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00642/2346100/tacl_a_00642.pdf",
+    "source": "https://aclanthology.org/2024.tacl-1.13/",
+    "teacher_role": {
+      "author_position": 6,
+      "total_authors": 9,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 6 位，共 9 位；来源：https://aclanthology.org/2024.tacl-1.13/。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 128 次",
+      "发表于 TACL 2024",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.4,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "matched",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T11:01:50.969200+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"2305.04118\" in:readme stars:>=100 fork:true",
+        "\"Exploring Human Like Translation Strategy with Large Language Models\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 2,
+      "repositories": [
+        {
+          "full_name": "Timothyxxx/Chain-of-ThoughtsPapers",
+          "url": "https://github.com/Timothyxxx/Chain-of-ThoughtsPapers",
+          "readme_url": "https://github.com/Timothyxxx/Chain-of-ThoughtsPapers#readme",
+          "stars": 2103,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "*Zhiwei He, Tian Liang, Wenxiang Jiao, Zhuosheng Zhang, Yujiu Yang, Rui Wang, Zhaopeng Tu, Shuming Shi, Xing Wang* [[pdf](https://arxiv.org/abs/2305.04118)], [[code](https://github.com/zwhe99/MAPS-mt)] 2023.05"
+        },
+        {
+          "full_name": "zwhe99/MAPS-mt",
+          "url": "https://github.com/zwhe99/MAPS-mt",
+          "readme_url": "https://github.com/zwhe99/MAPS-mt#readme",
+          "stars": 148,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "**Implementaion of our [paper](https://arxiv.org/abs/2305.04118):**"
+        }
+      ]
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T11:01:52.951510+00:00",
+      "huggingface": {
+        "status": "matched",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:01:52.951546+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:filter=arxiv:2305.04118",
+          "datasets:filter=arxiv:2305.04118",
+          "models:search=Exploring Human Like Translation Strategy with Large Language",
+          "datasets:search=Exploring Human Like Translation Strategy with Large Language",
+          "spaces:search=Exploring Human Like Translation Strategy with Large Language"
+        ],
+        "readmes_checked": 0,
+        "readme_errors": 0,
+        "assets_total": 8,
+        "assets": [
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-CoT",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-CoT",
+            "author": "almanach",
+            "downloads": 69,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-Decomp",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-Decomp",
+            "author": "almanach",
+            "downloads": 62,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-MAPS",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-MAPS",
+            "author": "almanach",
+            "downloads": 52,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-TEaR",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-TEaR",
+            "author": "almanach",
+            "downloads": 39,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-BoA",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-BoA",
+            "author": "almanach",
+            "downloads": 29,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-CompTra",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-CompTra",
+            "author": "almanach",
+            "downloads": 27,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-SBYS",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-SBYS",
+            "author": "almanach",
+            "downloads": 23,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          },
+          {
+            "kind": "datasets",
+            "id": "almanach/topxgen-llama-4-scout-REFINE",
+            "url": "https://huggingface.co/datasets/almanach/topxgen-llama-4-scout-REFINE",
+            "author": "almanach",
+            "downloads": 18,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2305.04118"
+          }
+        ],
+        "summary": {
+          "models": 0,
+          "datasets": 8,
+          "spaces": 0,
+          "downloads": 319,
+          "likes": 0,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:01:56.663095+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"2305.04118\"",
+          "hn:comment:\"2305.04118\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "bounded_top_by_citations",
+        "checked_at": "2026-12-17T11:02:01.919065+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W4392616472",
+        "citing_total": 284,
+        "citing_checked": 200,
+        "company_papers": 38,
+        "company_share": 0.19,
+        "companies": [
+          {
+            "name": "Tencent (China)",
+            "papers": 13
+          },
+          {
+            "name": "Alibaba Group (China)",
+            "papers": 5
+          },
+          {
+            "name": "Huawei Technologies (China)",
+            "papers": 5
+          },
+          {
+            "name": "Amazon (United States)",
+            "papers": 3
+          },
+          {
+            "name": "Ant Group (China)",
+            "papers": 2
+          },
+          {
+            "name": "Baidu (China)",
+            "papers": 2
+          },
+          {
+            "name": "ByteDance (China)",
+            "papers": 2
+          },
+          {
+            "name": "Charles River Analytics (United States)",
+            "papers": 1
+          },
+          {
+            "name": "Cisco Systems (United States)",
+            "papers": 1
+          },
+          {
+            "name": "GE HealthCare (Japan)",
+            "papers": 1
+          },
+          {
+            "name": "Google DeepMind (United Kingdom)",
+            "papers": 1
+          },
+          {
+            "name": "Meituan (China)",
+            "papers": 1
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W4404782209",
+            "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+            "year": 2024,
+            "companies": [
+              "Tencent (China)"
+            ],
+            "url": "https://openalex.org/W4404782209"
+          },
+          {
+            "paper_id": "W4399597451",
+            "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+            "year": 2024,
+            "companies": [
+              "Microsoft (United States)",
+              "OpenAI (United States)"
+            ],
+            "url": "https://openalex.org/W4399597451"
+          },
+          {
+            "paper_id": "W4406241919",
+            "title": "A survey of multilingual large language models",
+            "year": 2025,
+            "companies": [
+              "ByteDance (China)"
+            ],
+            "url": "https://openalex.org/W4406241919"
+          },
+          {
+            "paper_id": "W4402671875",
+            "title": "Navigate through Enigmatic Labyrinth A Survey of Chain of Thought Reasoning: Advances, Frontiers and Future",
+            "year": 2024,
+            "companies": [
+              "Huawei Technologies (China)"
+            ],
+            "url": "https://openalex.org/W4402671875"
+          },
+          {
+            "paper_id": "W4387355871",
+            "title": "Large Language Models as Analogical Reasoners",
+            "year": 2024,
+            "companies": [
+              "Google DeepMind (United Kingdom)"
+            ],
+            "url": "https://openalex.org/W4387355871"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "paper_id": "d802623e75b44b227acf33aec26a1607da2898b6",
+    "title": "NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task",
+    "authors": [
+      "Benjamin Marie",
+      "Haipeng Sun",
+      "Rui Wang",
+      "Kehai Chen",
+      "Atsushi Fujita",
+      "Masao Utiyama",
+      "Eiichiro Sumita"
+    ],
+    "year": 2019,
+    "venue": "WMT",
+    "doi": "10.18653/v1/W19-5330",
+    "arxiv_id": "",
+    "acl_id": "W19-5330",
+    "citation_count": 22,
+    "abstract": "This paper presents the NICT’s participation in the WMT19 unsupervised news translation task. We participated in the unsupervised translation direction: German-Czech. Our primary submission to the task is the result of a simple combination of our unsupervised neural and statistical machine translation systems. Our system is ranked first for the German-to-Czech translation task, using only the data provided by the organizers (“constraint’”), according to both BLEU-cased and human evaluation. We also performed contrastive experiments with other language pairs, namely, English-Gujarati and English-Kazakh, to better assess the effectiveness of unsupervised machine translation in for distant language pairs and in truly low-resource conditions.",
+    "open_access_pdf": "https://www.aclweb.org/anthology/W19-5330.pdf",
+    "source": "https://aclanthology.org/W19-5330/",
+    "teacher_role": {
+      "author_position": 3,
+      "total_authors": 7,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 3 位，共 7 位；来源：https://aclanthology.org/W19-5330/。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 22 次",
+      "发表于 WMT 2019"
+    ],
+    "direction_relevance": 0.4,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "no_match",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T11:02:15.301291+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"10.18653/v1/W19-5330\" in:readme stars:>=100 fork:true",
+        "\"NICT s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 0,
+      "repositories": []
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T11:02:16.288884+00:00",
+      "huggingface": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:02:16.288921+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:search=NICT s Unsupervised Neural and Statistical Machine Translation",
+          "datasets:search=NICT s Unsupervised Neural and Statistical Machine Translation",
+          "spaces:search=NICT s Unsupervised Neural and Statistical Machine Translation"
+        ],
+        "readmes_checked": 0,
+        "readme_errors": 0,
+        "assets_total": 0,
+        "assets": [],
+        "summary": {
+          "models": 0,
+          "datasets": 0,
+          "spaces": 0,
+          "downloads": 0,
+          "likes": 0,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:02:19.438951+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"NICT s Unsupervised Neural and Statistical Machine Translation\"",
+          "hn:comment:\"NICT s Unsupervised Neural and Statistical Machine Translation\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T11:02:23.400124+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W2971254483",
+        "citing_total": 25,
+        "citing_checked": 25,
+        "company_papers": 4,
+        "company_share": 0.16,
+        "companies": [
+          {
+            "name": "Microsoft (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Google (United States)",
+            "papers": 1
+          },
+          {
+            "name": "Google DeepMind (United Kingdom)",
+            "papers": 1
+          },
+          {
+            "name": "Microsoft Research Asia (China)",
+            "papers": 1
+          },
+          {
+            "name": "NTT (Japan)",
+            "papers": 1
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W2970279348",
+            "title": "Findings of the 2019 Conference on Machine Translation (WMT19)",
+            "year": 2019,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W2970279348"
+          },
+          {
+            "paper_id": "W3120929527",
+            "title": "Findings of the 2020 Conference on Machine Translation (WMT20)",
+            "year": 2020,
+            "companies": [
+              "Microsoft (United States)",
+              "NTT (Japan)"
+            ],
+            "url": "https://openalex.org/W3120929527"
+          },
+          {
+            "paper_id": "W3021240322",
+            "title": "A Call for More Rigor in Unsupervised Cross-lingual Learning",
+            "year": 2020,
+            "companies": [
+              "Google (United States)",
+              "Google DeepMind (United Kingdom)"
+            ],
+            "url": "https://openalex.org/W3021240322"
+          },
+          {
+            "paper_id": "W3193077216",
+            "title": "A Survey on Low-Resource Neural Machine Translation",
+            "year": 2021,
+            "companies": [
+              "Microsoft Research Asia (China)"
+            ],
+            "url": "https://openalex.org/W3193077216"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "paper_id": "a42381c915aa4230b727d2402907ad922ea4dd37",
+    "title": "Advances and Challenges in Unsupervised Neural Machine Translation",
+    "authors": [
+      "Rui Wang",
+      "Hai Zhao"
+    ],
+    "year": 2021,
+    "venue": "EACL (Tutorial Abstracts)",
+    "doi": "10.18653/v1/2021.eacl-tutorials.5",
+    "arxiv_id": "",
+    "acl_id": "2021.eacl-tutorials.5",
+    "citation_count": 5,
+    "abstract": "Unsupervised cross-lingual language representation initialization methods, together with mechanisms such as denoising and back-translation, have advanced unsupervised neural machine translation (UNMT), which has achieved impressive results. Meanwhile, there are still several challenges for UNMT. This tutorial first introduces the background and the latest progress of UNMT. We then examine a number of challenges to UNMT and give empirical results on how well the technology currently holds up.",
+    "open_access_pdf": "https://aclanthology.org/2021.eacl-tutorials.5.pdf",
+    "source": "https://aclanthology.org/2021.eacl-tutorials.5/",
+    "teacher_role": {
+      "author_position": 1,
+      "total_authors": 2,
+      "is_first_author": true,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "core_first",
+      "author_role_evidence": "作者列表第 1 位，共 2 位；来源：https://aclanthology.org/2021.eacl-tutorials.5/。第一作者，角色分档为核心代表作（第一作者）。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 5 次",
+      "发表于 EACL (Tutorial Abstracts) 2021",
+      "官方种子作者列表首位；保留一席第一作者代表作"
+    ],
+    "direction_relevance": 0.4,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "no_match",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T11:02:35.680967+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"10.18653/v1/2021.eacl-tutorials.5\" in:readme stars:>=100 fork:true",
+        "\"Advances and Challenges in Unsupervised Neural Machine Translation\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 0,
+      "repositories": []
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T11:02:36.679046+00:00",
+      "huggingface": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:02:36.679071+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:search=Advances and Challenges in Unsupervised Neural Machine Translation",
+          "datasets:search=Advances and Challenges in Unsupervised Neural Machine Translation",
+          "spaces:search=Advances and Challenges in Unsupervised Neural Machine Translation"
+        ],
+        "readmes_checked": 0,
+        "readme_errors": 0,
+        "assets_total": 0,
+        "assets": [],
+        "summary": {
+          "models": 0,
+          "datasets": 0,
+          "spaces": 0,
+          "downloads": 0,
+          "likes": 0,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T11:02:38.794379+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"Advances and Challenges in Unsupervised Neural Machine Translation\"",
+          "hn:comment:\"Advances and Challenges in Unsupervised Neural Machine Translation\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "no_match",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T11:02:40.428816+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W3153530512",
+        "citing_total": 4,
+        "citing_checked": 4,
+        "company_papers": 0,
+        "company_share": 0.0,
+        "companies": [],
+        "examples": []
+      }
+    }
+  }
+]

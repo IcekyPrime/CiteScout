@@ -1,0 +1,735 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W2986519585",
+    "target_title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "citing_paper_id": "W3034239841",
+    "citing_title": "PointASNL: Robust Point Clouds Processing Using Nonlocal Neural Networks With Adaptive Sampling",
+    "citing_authors": [
+      "Xu Yan",
+      "Chaoda Zheng",
+      "Zhen Li",
+      "Sheng Wang",
+      "Shuguang Robert Cui"
+    ],
+    "citing_year": 2020,
+    "citation_context": "Considering point clouds as the fundamental representative of 3D data, the understanding of point clouds has attracted extensive attention for various applications, e.g., autonomous driving [29], robotics [37], and place recognition [23].",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2003.00492",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Chaoda Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5015757467",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhen Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5107914677",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sheng Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100371324",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shuguang Robert Cui",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5009164482",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Considering point clouds as the fundamental representative of 3D data, the understanding of point clouds has attracted extensive attention for various applications, e.g., autonomous driving [29], robotics [37], and place recognition [23].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为地点识别这一应用场景的背景性引用（[23]），上下文未涉及对其方法、模型或数据集的采用与评价。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W2986519585",
+    "target_title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "citing_paper_id": "W3135162481",
+    "citing_title": "Patch-NetVLAD: Multi-Scale Fusion of Locally-Global Descriptors for Place Recognition",
+    "citing_authors": [
+      "Stephen Hausler",
+      "Sourav Garg",
+      "Ming Xu",
+      "Michael John Milford",
+      "Tobias Fischer"
+    ],
+    "citing_year": 2021,
+    "citation_context": "Furthermore, by introducing an integral feature space, we are able to derive a multi-scale approach that fuses multiple patch sizes. This is in contrast with the original NetVLAD paper, which performs an appearance only aggregation of the whole feature space into a single global descriptor. search in both the computer vision [3, 19, 32, 40, 76, 78, 79] and robotics [10, 11, 12, 25, 36, 42] communities. VPR is typically framed as an image retrieval task [42, 56, 73], where, given a query image, the most similar database image (alongside associated metadata such as the camera pose) is retrieved. There are two common ways to represent the query and reference images: using global descriptors which describe the whole image [3, 76, 25, 56, 10, 55, 79], or using local descriptors that describe areas of interest [20, 49, 18, 23, 14].",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2103.01486",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Stephen Hausler",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5017083048",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sourav Garg",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5089947531",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ming Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5038877322",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Michael John Milford",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5078340555",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tobias Fischer",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5071424922",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "There are two common ways to represent the query and reference images: using global descriptors which describe the whole image [3, 76, 25, 56, 10, 55, 79], or using local descriptors that describe areas of interest [20, 49, 18, 23, 14].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.88,
+    "decision_note": "模型判定为用途未知：给定上下文未出现目标论文标题、作者或可明确对应的引用编号，仅罗列多个引用编号，无法判断目标论文在何处被引用及引用性质。",
+    "llm_reasoning": "给定上下文未出现目标论文标题、作者或可明确对应的引用编号，仅罗列多个引用编号，无法判断目标论文在何处被引用及引用性质。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W2986519585",
+    "target_title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "citing_paper_id": "W3031288689",
+    "citing_title": "Review: Deep Learning on 3D Point Clouds",
+    "citing_authors": [
+      "Saifullahi Aminu Bello",
+      "Shangshu Yu",
+      "Cheng Wang",
+      "Jibril Muhammad Adam",
+      "Jonathan Li"
+    ],
+    "citing_year": 2020,
+    "citation_context": "Most current object detection relies on 2D detection for region proposal, few works are available on detecting objects directly on point cloud. Scaling to larger scene also remain largely unexploited as most of the current works relies on cutting large scenes into smaller pieces. As at the time of this review, only few works [120, 121] explored deep learning on large scale 3D scene.",
+    "context_position": "p.13",
+    "source_url": "https://arxiv.org/pdf/2001.06280",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Saifullahi Aminu Bello",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5008579903",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shangshu Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5083422622",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Cheng Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100416961",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jibril Muhammad Adam",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5090988318",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jonathan Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100613889",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "As at the time of this review, only few works [120, 121] explored deep learning on large scale 3D scene.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.45,
+    "decision_note": "",
+    "llm_reasoning": "该文只在汇总式提及中与另一篇工作一起被列为探索大规模3D场景深度学习的少数工作之一，没有实质描述，也未说明是否采用了其方法或对其作出评价；同时上下文未标明目标论文对应[120]还是[121]，因此只能置信度较低地判断为背景性提及。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W2525973954",
+    "target_title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "citing_paper_id": "W3204719635",
+    "citing_title": "Model-Based Control of Soft Robots: A Survey of the State of the Art and Open Challenges",
+    "citing_authors": [
+      "Cosimo Della Santina",
+      "Christian Duriez",
+      "Daniela L. Rus"
+    ],
+    "citing_year": 2023,
+    "citation_context": "Classic results in adaptive PD [199] and PD+ [200] control can be potentially applied to the soft robotic case, by leveraging the equivalence exemplified by (16). Yet, the transfer is less direct than for the non adaptive case. An adaptive visual servoing scheme is proposed in [201], by relying on a kinematic PCC approximation. Linear adaptive control is used in [202] to control a single bending actuator. A similar strategy is applied to the control of a soft hand exoskeleton 30 in [203], [204], where also the parameters of the human fingers are learned.",
+    "context_position": "p.30",
+    "source_url": "https://arxiv.org/pdf/2110.01358",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Cosimo Della Santina",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5050239145",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Christian Duriez",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5050114678",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Daniela L. Rus",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5066830185",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "An adaptive visual servoing scheme is proposed in [201], by relying on a kinematic PCC approximation.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅以一句话概述[201]提出基于PCC运动学近似的自适应视觉伺服方案，未表明采用、扩展或评价该方法，属于相关工作背景性提及。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W2525973954",
+    "target_title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "citing_paper_id": "W4285149089",
+    "citing_title": "Soft Pneumatic Actuators: A Review of Design, Fabrication, Modeling, Sensing, Control and Applications",
+    "citing_authors": [
+      "Matheus S. Xavier",
+      "Charbel Tawk",
+      "Ali Zolfagharian",
+      "Joshua Pinskier",
+      "David Howard",
+      "Taylor R. Young",
+      "Jiewen Lai",
+      "Simon M. Harrison",
+      "Yuen Kuan Yong",
+      "Mahdi Bodaghi",
+      "Andrew J. Fleming"
+    ],
+    "citing_year": 2022,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Matheus S. Xavier",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5049247898",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Charbel Tawk",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5023644371",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ali Zolfagharian",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5072793982",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Joshua Pinskier",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5051213704",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "David Howard",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5068183098",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Taylor R. Young",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5067768568",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiewen Lai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5031063640",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Simon M. Harrison",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5071712855",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuen Kuan Yong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5022476782",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mahdi Bodaghi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5043306953",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Andrew J. Fleming",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5055319905",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W2525973954",
+    "target_title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "citing_paper_id": "W3037426978",
+    "citing_title": "Challenges of continuum robots in clinical context: a review",
+    "citing_authors": [
+      "Tomás da Veiga",
+      "James Henry Chandler",
+      "Peter Lloyd",
+      "Giovanni Pittiglio",
+      "Nathan J. Wilkinson",
+      "Ali Kafash Hoshiar",
+      "Russell A. Harris",
+      "Pietro Valdastri"
+    ],
+    "citing_year": 2020,
+    "citation_context": "In particular, the approach in [253] describes the robot's pose as a Fourier series expansion and a recursive least square approach is applied to update the parameters. More satisfactory results were found by applying a locally weighted projection regression, by approximating the model with a collection of linear models and adaptation performed by means of a stochastic gradient descent approach [254]. A different approach has been recently presented in [252], with the application of a model-free adaptive controller based on visual servoing. Another approach considers the adaptive observer of a Kalman filter [251], designed to estimate the Jacobian matrix of the manipulator. However, the model of state evolution is relatively simple and does not consider the mathematical properties of the Jacobian matrix.",
+    "context_position": "p.19",
+    "source_url": "https://iopscience.iop.org/article/10.1088/2516-1091/ab9f41/pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Tomás da Veiga",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5010685767",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "James Henry Chandler",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5018926020",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peter Lloyd",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5053415083",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Giovanni Pittiglio",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5049921916",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Nathan J. Wilkinson",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5009840775",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ali Kafash Hoshiar",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5038414088",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Russell A. Harris",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102074802",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Pietro Valdastri",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5035357710",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "A different approach has been recently presented in [252], with the application of a model-free adaptive controller based on visual servoing.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.82,
+    "decision_note": "",
+    "llm_reasoning": "该句仅在综述中把[252]作为基于视觉伺服的自适应控制器相关工作简要提及，未采用、扩展或明确评价目标论文方法。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W4402727597",
+    "target_title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "citing_paper_id": "W4302011281",
+    "citing_title": "Neural Radiance Fields in 3D Vision: A Comprehensive Review",
+    "citing_authors": [
+      "Kyle Gao",
+      "Yina Gao",
+      "Hongjie He",
+      "Dening Lu",
+      "Linlin Xu",
+      "Jonathan Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "To ensure cross-agent consistency, CP-SLAM employs a two-stage distributed-to-centralized training scheme: initial decoders are trained separately for each agent, then fused and fine-tuned jointly. The system integrates odometry, loop detection, sub-map fusion, and global refinement into a unified framework. SNI-SLAM (November 2023) [253] is a dense NeRFbased RGB-D SLAM system designed for accurate real-time 3D semantic mapping. It addresses two core challenges in semantic SLAM: (1) the interdependence of appearance, geometry, and semantics, and (2) the mutual inconsistency of multi-view appearance and semantic optimization. To tackle these, SNI-SLAM introduces a hierarchical semantic encoding and cross-attention mechanism that enables mutual reinforcement between modalities.",
+    "context_position": "p.32",
+    "source_url": "https://arxiv.org/pdf/2210.00379",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Kyle Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5080492904",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hongjie He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5049403375",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dening Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5023602494",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Linlin Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101367443",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jonathan Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100613889",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "SNI-SLAM (November 2023) [253] is a dense NeRFbased RGB-D SLAM system designed for accurate real-time 3D semantic mapping.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.86,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅以综述性、描述性语言介绍 SNI-SLAM 的系统定位与所用机制（分层语义编码与交叉注意力），未见采用其方法、扩展改造或显式评价，故为背景性提及。"
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W4402727597",
+    "target_title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "citing_paper_id": "W4403770187",
+    "citing_title": "SGS-SLAM: Semantic Gaussian Splatting for Neural Dense SLAM",
+    "citing_authors": [
+      "Mingrui Li",
+      "Shuhong Liu",
+      "Heng Zhou",
+      "Guohao Zhu",
+      "Na Cheng",
+      "Tianchen Deng",
+      "Hongyu Wang"
+    ],
+    "citing_year": 2024,
+    "citation_context": "For semantic segmentation, we calculate mIoU score. Baselines We compare the tracking and mapping with state-of-the-art methods NICE-SLAM [51], vMap [20], Co-SLAM [41], ESLAM [17], and SplaTAM [18]. For semantic segmentation accuracy, we compare with NIDS-SLAM [13], DNSSLAM [21], and SNI-SLAM [50]. 4.2 Evaluation of Mapping and Localization We show quantitative measures of reconstruction quality using the Replica dataset [37] in Tab. 1.",
+    "context_position": "p.9, §Experiment",
+    "source_url": "https://arxiv.org/pdf/2402.03246",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Mingrui Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100684497",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Heng Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103117343",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Na Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101977178",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tianchen Deng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5078717226",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hongyu Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100422634",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "For semantic segmentation accuracy, we compare with NIDS-SLAM [13], DNSSLAM [21], and SNI-SLAM [50].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "上下文只把 SNI-SLAM 列为语义分割精度对比的基线之一，既未说明采用其方法，也未给出正面或负面评价，属于中性提及。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W4402727597",
+    "target_title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "citing_paper_id": "W7130402520",
+    "citing_title": "How NeRFs and 3-D Gaussian Splatting Are Reshaping SLAM: A Survey",
+    "citing_authors": [
+      "Fabio Tosi",
+      "Youmin Zhang",
+      "Ziren Gong",
+      "Erik Sandström",
+      "Stefano Mattoccia",
+      "Martin R. Oswald",
+      "Matteo Poggi"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Gaussians Density ✓ DPT [118] WebPage RTG-SLAM [119] SIGGRAPH 2024 ✓ 3D Gaussians Density ✓ Code MeSLAM [6] SMC 2022 ✓ MLP Density ✓ C-ICP [120] ✓ CP-SLAM [121] NeurIPS 2023 ✓ Neural Points + MLP Occupancy ✓ ✓ ✓ ✓ NISB-Map [122] RAL 2023 ✓ MLP Density ✓ Any ✓ Multiple-SLAM [123] TIV 2023 ✓ Octree Grid + MLP SDF ✓ ✓ MIPS-Fusion [124] TOG 2023 ✓ MLP TSDF ✓ ✓ ✓ ✓ NGEL-SLAM [125] ICRA 2024 ✓ Octree Grid + MLP Occupancy ✓ ✓ ORB3 [110] ✓ ✓ ✓ PLGSLAM [126] CVPR 2024 ✓ Feature Planes + MLP SDF ✓ ✓ Loopy-SLAM [9] CVPR 2024 ✓ Neural Points + MLP Occupancy ✓ ✓ ✓ Code NEWTON [127] RAL 2024 ✓ ✓ Hash Grid + MLP Density ✓ ORB2 [94] ✓ ✓ MAN-SLAM [128] IROSw 2024 ✓ Features Planes + MLP TSDF ✓ DROID [87] ✓ ✓ ✓ iLabel [7] RAL 2023 ✓ MLP Density ✓ ✓ ✓ User WebPage FR-Fusion [129] ICRA 2023 ✓ MLP Density ✓ ✓ User & EfficientNet [130]/DINO [131] WebPage vMap [132] CVPR 2023 ✓ MLP Occupancy ✓ ✓ Code SNI-SLAM [133] CVPR 2024 ✓ Hier. Grid + MLP TSDF ✓ ✓ Dinov2 [134] DNS-SLAM [135] IROS 2024 ✓ Hash Grid + MLP Occupancy ✓ ✓ ✓ GT semantics SGS-SLAM [8] ECCV 2024 ✓ 3D Gaussians Density ✓ ✓ ✓ GT semantics NEDS-SLAM [136] RAL 2024 ✓ 3D Gaussians Density ✓ ✓ Depth Anything [137] + GT semantics GS3LAM [138] MM 2024 ✓ 3D Gaussians Density ✓ ✓ GT semantics Code NIS-SLAM [139] TVCG 2024 ✓ Tetra. Features + MLP SDF ✓ ✓ ✓ Mask2Former [140] WebPage DN-SLAM [13] Sensors J.",
+    "context_position": "p.7, §Method",
+    "source_url": "https://arxiv.org/pdf/2402.13255",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Fabio Tosi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5025804456",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Youmin Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5126303911",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ziren Gong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102620404",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Erik Sandström",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5124399196",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Stefano Mattoccia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5072569849",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Martin R. Oswald",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5040640817",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Matteo Poggi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5036563362",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "SNI-SLAM [133] CVPR 2024 ✓ Hier. Grid + MLP TSDF ✓ ✓ Dinov2 [134]",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为综述对比表格中的一行被列出（发表会议、表示方式等属性打勾），无任何实质评价、采用或扩展描述，属背景性提及。"
+  }
+]

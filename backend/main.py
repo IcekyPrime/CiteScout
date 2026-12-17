@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from pathlib import Path
-
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, RedirectResponse
@@ -11,10 +9,8 @@ from backend.api.config_routes import router as config_router
 from backend.api.routes import router
 from backend.config import settings
 
-STATIC_DIR = Path(__file__).resolve().parent / "static"
-# 固定布局：<项目根>/backend（本仓库）与 <项目根>/frontend 同级，前端构建产物在 frontend/dist
-PROJECT_ROOT = settings.root
-FRONTEND_DIST = PROJECT_ROOT / "frontend" / "dist"
+STATIC_DIR = settings.static_dir
+FRONTEND_DIST = settings.frontend_dist
 
 app = FastAPI(title="Scholar Citation Audit", version="0.1.0")
 app.add_middleware(

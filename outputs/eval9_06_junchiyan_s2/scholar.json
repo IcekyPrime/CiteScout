@@ -1,0 +1,164 @@
+{
+  "name": "严骏驰",
+  "english_name": "严骏驰",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "openalex",
+  "identity_evidence": [
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "候选数：17",
+    "首选：Junchi Yan（openalex），机构 ['Shanghai Jiao Tong University', 'Shanghai Innovation Institute']，机构匹配分 1.00",
+    "已确认唯一符合输入线索的候选。"
+  ],
+  "identity_candidates": [
+    {
+      "source": "openalex",
+      "author_id": "A5087158377",
+      "name": "Junchi Yan",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "orcid": "0000-0001-9639-7679",
+      "works_count": 466,
+      "cited_by_count": 33467
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5127806543",
+      "name": "Junchi Yan",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Artificial Intelligence Laboratory"
+      ],
+      "works_count": 15,
+      "cited_by_count": 2528
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5165950525",
+      "name": "Junchi Yan",
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 5,
+      "cited_by_count": 1141
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5014990698",
+      "name": "Junchi Yan",
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 31,
+      "cited_by_count": 652
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5163420477",
+      "name": "Junchi Yan",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Fudan University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 27,
+      "cited_by_count": 315
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5162660926",
+      "name": "Junchi Yan",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ],
+      "works_count": 32,
+      "cited_by_count": 311
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "8247516",
+      "name": "Jun Yan",
+      "works_count": 27,
+      "cited_by_count": 700
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5166071828",
+      "name": "Junchi Yan",
+      "works_count": 1,
+      "cited_by_count": 592
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5164106068",
+      "name": "Junchi Yan",
+      "works_count": 6,
+      "cited_by_count": 323
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2322860407",
+      "name": "Jun-Wei Yan",
+      "works_count": 3,
+      "cited_by_count": 79
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2349823087",
+      "name": "Jun-Feng Yan",
+      "works_count": 4,
+      "cited_by_count": 57
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "9199252",
+      "name": "Jun-chi Yan",
+      "works_count": 11,
+      "cited_by_count": 46
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2344324060",
+      "name": "Jun-Chi Yan",
+      "works_count": 6,
+      "cited_by_count": 43
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "49780706",
+      "name": "J. Yan",
+      "works_count": 8,
+      "cited_by_count": 37
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2317131591",
+      "name": "Jun Yan",
+      "works_count": 6,
+      "cited_by_count": 26
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2328616642",
+      "name": "Jun-Chi Yan",
+      "works_count": 3,
+      "cited_by_count": 6
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "65976419",
+      "name": "严骏驰",
+      "works_count": 16,
+      "cited_by_count": 0
+    }
+  ]
+}

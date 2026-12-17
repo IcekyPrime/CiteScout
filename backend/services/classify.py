@@ -2,12 +2,14 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from typing import Any
 
 import requests
 
+from backend.agent.trace import traced_request
 from backend.config import settings
-from backend.utils import norm_key, truncate
+from backend.utils import truncate
 
 SYSTEM_PROMPT = """你是学术引用核查助手。你的唯一任务是：只依据用户给出的“引用上下文”，判断后续论文如何引用目标论文。
 不得引入上下文之外的知识，不得推测作者意图。若上下文不足以判断，必须输出 UNKNOWN。
@@ -36,12 +38,14 @@ class LLMClient:
         self.api_key = settings.llm_api_key
         self.base_url = settings.llm_base_url
         self.model = settings.llm_model
+        self.max_calls: int | None = None
+        self.calls = 0
 
     @property
     def available(self) -> bool:
         return bool(self.api_key)
 
-    def chat_json(self, user_prompt: str, max_tokens: int = 900, temperature: float = 0.0) -> dict[str, Any]:
+    def chat_json(self, user_prompt: str, max_tokens: int = 1600, temperature: float = 0.0) -> dict[str, Any]:
         if not self.api_key:
             raise RuntimeError("LLM_API_KEY 未配置")
         url = f"{self.base_url}/chat/completions"
@@ -55,42 +59,87 @@ class LLMClient:
             "max_tokens": max_tokens,
             "response_format": {"type": "json_object"},
         }
-        resp = requests.post(
+        if self.max_calls is not None and self.calls >= self.max_calls:
+            raise RuntimeError("本次模型调用预算已用尽，未发送请求")
+        self.calls += 1
+        resp = traced_request(requests.post, 'llm', 'chat_completions', 'POST', self.calls,
             url,
             headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"},
             json=payload,
             timeout=90,
         )
         if resp.status_code != 200:
-            raise RuntimeError(f"LLM 调用失败 {resp.status_code}: {resp.text[:200]}")
+            raise RuntimeError(f"LLM 调用失败 {resp.status_code}")
         content = resp.json()["choices"][0]["message"]["content"]
         return _parse_json(content)
 
 
 def _parse_json(text: str) -> dict[str, Any]:
-    text = text.strip()
+    text = (text or "").strip()
     text = re.sub(r"^```(?:json)?\s*", "", text)
     text = re.sub(r"\s*```$", "", text)
     try:
-        return json.loads(text)
+        data = json.loads(text)
     except json.JSONDecodeError:
         start, end = text.find("{"), text.rfind("}")
-        if start != -1 and end > start:
-            return json.loads(text[start:end + 1])
-        raise
+        if start == -1 or end <= start:
+            raise
+        data = json.loads(text[start:end + 1])
+    if not isinstance(data, dict):
+        raise ValueError("LLM 返回的不是 JSON 对象")
+    return data
+
+
+def _call_llm_json(llm: LLMClient, prompt: str, max_tokens: int = 1600) -> dict[str, Any]:
+    """调用模型解析 JSON；输出被截断或解析失败时提高 max_tokens 重试一次。"""
+    try:
+        return llm.chat_json(prompt, max_tokens=max_tokens)
+    except Exception:
+        return llm.chat_json(prompt, max_tokens=max(max_tokens * 2, 2400))
+
+
+def _llm_failed_result(exc: Exception) -> dict[str, Any]:
+    return {
+        "citation_type": "UNKNOWN",
+        "citation_types": ["UNKNOWN"],
+        "stance": "UNCLEAR",
+        "evidence_quote": "",
+        "quote_location": "",
+        "confidence": 0.0,
+        "reasoning": f"大模型输出无法解析：{type(exc).__name__ if isinstance(exc, requests.RequestException) else str(exc)[:200]}",
+        "quote_verified": False,
+        "decision_note": "大模型调用或 JSON 解析失败，结论降级为 UNKNOWN，不计入正向证据。",
+    }
 
 
 def _quote_verified(quote: str, source: str) -> bool:
-    if not quote or len(norm_key(quote)) < 15:
+    q = " ".join(unicodedata.normalize("NFC", quote).split())
+    if len(q) < 15:
         return False
-    q, s = norm_key(quote), norm_key(source)
-    if q in s:
-        return True
-    q_tokens = set(q.split())
-    s_tokens = set(s.split())
-    if not q_tokens:
-        return False
-    return len(q_tokens & s_tokens) / len(q_tokens) >= 0.85
+    s = " ".join(unicodedata.normalize("NFC", source).split())
+    left = r"(?<!\w)" if re.match(r"\w", q[0]) else ""
+    right = r"(?!\w)" if re.match(r"\w", q[-1]) else ""
+    return re.search(left + re.escape(q) + right, s) is not None
+
+
+def _validate_classification(data: dict[str, Any]) -> dict[str, Any]:
+    labels = {"METHOD_ADOPTION", "METHOD_EXTENSION", "POSITIVE_ASSESSMENT", "DATASET_REUSE_ONLY",
+              "BACKGROUND_MENTION", "NEGATIVE_OR_LIMITATION", "UNKNOWN"}
+    if not isinstance(data, dict) or data.get("citation_type") not in labels:
+        raise ValueError("无效的 citation_type")
+    types = data.get("citation_types")
+    if (not isinstance(types, list) or data["citation_type"] not in types
+            or any(label not in labels for label in types)):
+        raise ValueError("无效的 citation_types")
+    if data.get("stance") not in {"POSITIVE", "NEUTRAL", "NEGATIVE", "UNCLEAR"}:
+        raise ValueError("无效的 stance")
+    confidence = data.get("confidence")
+    if type(confidence) not in (int, float) or not 0 <= confidence <= 1:
+        raise ValueError("无效的 confidence")
+    for field in ("evidence_quote", "quote_location", "reasoning"):
+        if not isinstance(data.get(field, ""), str):
+            raise ValueError(f"无效的 {field}")
+    return data
 
 
 def _heuristic(context: str) -> dict[str, Any]:
@@ -100,11 +149,11 @@ def _heuristic(context: str) -> dict[str, Any]:
     extend = any(w in text for w in ["extend", "extension", "improve", "build upon", "augment", "further"])
     positive = any(w in text for w in ["effective", "efficient", "simple", "outperform", "improvement", "superior", "promising"])
     negative = any(w in text for w in ["limitation", "however", "fails", "degrade", "worse", "cannot"])
-    if extend and method:
+    if dataset and not re.search(r"\b(?:methods?|models?|frameworks?|approaches|approach|algorithms?|systems?)\b", text):
+        ctype = "DATASET_REUSE_ONLY"
+    elif extend and method:
         ctype = "METHOD_EXTENSION"
-    elif method and not dataset:
-        ctype = "METHOD_ADOPTION"
-    elif method and dataset:
+    elif method:
         ctype = "METHOD_ADOPTION"
     elif dataset:
         ctype = "DATASET_REUSE_ONLY"
@@ -171,25 +220,24 @@ def classify_citation(
   "confidence": 0.0,
   "reasoning": "一句话说明判断依据"
 }}"""
-    data = llm.chat_json(prompt)
+    try:
+        data = _validate_classification(_call_llm_json(llm, prompt))
+    except Exception as exc:
+        return _llm_failed_result(exc)
     quote = str(data.get("evidence_quote", ""))
     verified = _quote_verified(quote, context) or _quote_verified(quote, expanded_context)
 
     if not verified:
         retry_prompt = prompt + "\n\n注意：你上一次给出的 evidence_quote 无法在上下文中逐字回查。请重新摘录一段逐字存在的原文；若做不到，citation_type 必须为 UNKNOWN。"
         try:
-            data = llm.chat_json(retry_prompt)
+            data = _validate_classification(_call_llm_json(llm, retry_prompt))
             quote = str(data.get("evidence_quote", ""))
             verified = _quote_verified(quote, context) or _quote_verified(quote, expanded_context)
-        except Exception:
-            verified = False
+        except Exception as exc:
+            return _llm_failed_result(exc)
 
-    ctype = str(data.get("citation_type", "UNKNOWN"))
-    types = [str(x) for x in (data.get("citation_types") or [ctype])]
-    types = [x for x in types if x in {
-        "METHOD_ADOPTION", "METHOD_EXTENSION", "POSITIVE_ASSESSMENT",
-        "DATASET_REUSE_ONLY", "BACKGROUND_MENTION", "NEGATIVE_OR_LIMITATION", "UNKNOWN",
-    }] or ["UNKNOWN"]
+    ctype = data["citation_type"]
+    types = data["citation_types"]
 
     note = ""
     source_text = (context + " " + expanded_context).lower()
@@ -216,5 +264,6 @@ def classify_citation(
         "confidence": float(data.get("confidence", 0.0) or 0.0),
         "reasoning": str(data.get("reasoning", ""))[:500],
         "quote_verified": verified,
+        "expanded": verified and not _quote_verified(quote, context),
         "decision_note": note,
     }

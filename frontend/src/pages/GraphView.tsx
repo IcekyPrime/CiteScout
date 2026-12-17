@@ -1,13 +1,14 @@
 import { lazy, Suspense, useMemo, useState } from 'react';
 import { usePrefs } from '../app/prefs';
 import type { GraphFilters, GraphSelection } from '../components/GraphCanvas';
-import { CitationTags, EmptyState, KV, SectionTitle } from '../components/common';
+import { CitationTags, EmptyState, ExternalLink, KV, SectionTitle } from '../components/common';
 import type { CitationType, RunBundle } from '../data/contract';
 import {
   CITATION_EN,
   CITATION_META,
   CITATION_ORDER,
-  POSITIVE_TYPES,
+  isCounted,
+  verifiedHonors,
   VERIFICATION_EN,
   VERIFICATION_META,
   citationColor,
@@ -63,6 +64,18 @@ function SelectionDetail({ bundle, selected }: { bundle: RunBundle; selected: Gr
     );
   }
 
+  if (selected.kind === 'honor') {
+    const entry = bundle.evidence.flatMap(verifiedHonors).find((x) => x.id === selected.id);
+    if (!entry) return null;
+    const { record, evidence } = entry;
+    return <div><div className="sel-title">{record.name} · {record.title}</div>
+      <dl className="kv-list"><KV label={t('头衔来源', 'Honor source')}><ExternalLink href={record.source_url} /></KV>
+        {/^https?:\/\//i.test(record.identity_url ?? '') && <KV label={t('身份来源', 'Identity source')}><ExternalLink href={record.identity_url} /></KV>}
+      </dl>
+      <Link className="link-strong" to={`/run/${bundle.runId}/evidence/${evidence.evidence_id}`}>{evidence.citing_title}</Link>
+    </div>;
+  }
+
   const e = bundle.evidence.find((x) => x.evidence_id === selected.id);
   if (!e) return <p className="muted small">{t('该证据不在结果中。', 'This evidence is not in the run.')}</p>;
   const verification = lang === 'en' ? VERIFICATION_EN[e.verification_status] : VERIFICATION_META[e.verification_status]?.label;
@@ -102,7 +115,7 @@ export default function GraphView({ bundle }: { bundle: RunBundle }) {
   const visible = bundle.evidence.filter(
     (e) =>
       types.has(e.citation_type) &&
-      (!onlyPositive || e.citation_types.some((x) => POSITIVE_TYPES.includes(x))) &&
+      (!onlyPositive || isCounted(e)) &&
       (yearFrom == null || (e.citing_year != null && e.citing_year >= yearFrom)) &&
       (yearTo == null || (e.citing_year != null && e.citing_year <= yearTo)),
   );
@@ -114,7 +127,9 @@ export default function GraphView({ bundle }: { bundle: RunBundle }) {
     updateQuery({ types: citationTypesParam(next) });
   };
 
-  const selectedValue = selected ? `${selected.kind}:${selected.id}` : '';
+  const honors = visible.flatMap(verifiedHonors);
+  const visibleSelection = selected?.kind === 'honor' && !honors.some((h) => h.id === selected.id) ? null : selected;
+  const selectedValue = visibleSelection ? `${visibleSelection.kind}:${visibleSelection.id}` : '';
 
   const pickNode = (value: string) => {
     if (!value) {
@@ -122,7 +137,7 @@ export default function GraphView({ bundle }: { bundle: RunBundle }) {
       return;
     }
     const index = value.indexOf(':');
-    const kind = value.slice(0, index) as 'scholar' | 'work' | 'evidence';
+    const kind = value.slice(0, index) as NonNullable<GraphSelection>['kind'];
     setSelected({ kind, id: value.slice(index + 1) });
   };
 
@@ -245,9 +260,12 @@ export default function GraphView({ bundle }: { bundle: RunBundle }) {
                       </option>
                     ))}
                   </optgroup>
+                  {honors.length > 0 && <optgroup label={t('已核验引用者', 'Verified citing authors')}>
+                    {honors.map(({ id, record, evidence }) => <option key={id} value={`honor:${id}`}>{record.name} · {record.title} · {evidence.evidence_id}</option>)}
+                  </optgroup>}
                 </select>
               </label>
-              <SelectionDetail bundle={bundle} selected={selected} />
+              <SelectionDetail bundle={bundle} selected={visibleSelection} />
             </section>
           </aside>
         </div>

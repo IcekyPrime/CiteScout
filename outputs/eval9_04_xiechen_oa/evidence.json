@@ -1,0 +1,1301 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "W4409051416",
+    "citing_title": "Qwen2.5-Omni Technical Report",
+    "citing_authors": [
+      "Jin Hong Xu",
+      "Zihan Guo",
+      "Jinzheng He",
+      "Hangrui Hu",
+      "Tingchao He",
+      "Shuai Bai",
+      "Keqin Chen",
+      "Jialin Wang",
+      "Yang Fan",
+      "Kai Dang",
+      "Bin Zhang",
+      "Xiong Wang",
+      "Yunfei Chu",
+      "Junyang Lin"
+    ],
+    "citing_year": 2025,
+    "citation_context": "This innovative model excels in complex audio-visual interactions and emotional 12 Table 9: Zero-Shot Speech Generation Datasets Model Performance Content Consistency SEED test-zh | test-en | test-hard Seed-TTSICL (Anastassiou et al., 2024) 1.11 | 2.24 | 7.58 Seed-TTSRL (Anastassiou et al., 2024) 1.00 | 1.94 | 6.42 MaskGCT (Wang et al., 2024e) 2.27 | 2.62 | 10.27 E2 TTS (Eskimez et al., 2024) 1.97 | 2.19 | - F5-TTS (Chen et al., 2024c) 1.56 | 1.83 | 8.67 CosyVoice 2 (Du et al., 2024) 1.45 | 2.57 | 6.83 CosyVoice 2-S (Du et al., 2024) 1.45 | 2.38 | 8.08 Qwen2.5-Omni-7BICL 1.70 | 2.72 | 7.97 Qwen2.5-Omni-7BRL 1.42 | 2.33 | 6.54 Speaker Similarity SEED test-zh | test-en | test-hard Seed-TTSICL (Anastassiou et al., 2024) 0.796 | 0.762 | 0.776 Seed-TTSRL (Anastassiou et al., 2024) 0.801 | 0.766 | 0.782 MaskGCT (Wang et al., 2024e) 0.774 | 0.714 | 0.748 E2 TTS (Eskimez et al., 2024) 0.730 | 0.710 | - F5-TTS (Chen et al., 2024c) 0.741 | 0.647 | 0.713 CosyVoice 2 (Du et al., 2024) 0.748 | 0.652 | 0.724 CosyVoice 2-S (Du et al., 2024) 0.753 | 0.654 | 0.732 Qwen2.5-Omni-7BICL 0.752 | 0.632 | 0.747 Qwen2.5-Omni-7BRL 0.754 | 0.641 | 0.752 Table 10: Single-Speaker Speech Generation Datasets Model Performance Content Consistency SEED test-zh | test-en | test-hard Human 1.25 | 2.14 | - Qwen2.5-Omni RL 1.30 | 2.3",
+    "context_position": "p.13, §Conclusion",
+    "source_url": "https://arxiv.org/pdf/2503.20215",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jin Hong Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5042068248",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zihan Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5112409461",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jinzheng He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166019410",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hangrui Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165946824",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tingchao He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5079426299",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shuai Bai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101014470",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Keqin Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101609559",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jialin Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100430889",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yang Fan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165943281",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kai Dang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5014400759",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bin Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5116868326",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiong Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101967555",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yunfei Chu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5152314889",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Junyang Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945886",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "F5-TTS (Chen et al., 2024c) 1.56 | 1.83 | 8.67 CosyVoice 2 (Du et al., 2024) 1.45 | 2.57 | 6.83",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.55,
+    "decision_note": "",
+    "llm_reasoning": "F5-TTS仅作为表格中的一项对比基线出现在零样本语音生成评测结果里，未见正文采用其方法、也未见显式正面或负面评价，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "W4415255153",
+    "citing_title": "Qwen3-Omni Technical Report",
+    "citing_authors": [
+      "Xu Jin",
+      "Zhifang Guo",
+      "Hangrui Hu",
+      "Yunfei Chu",
+      "Xiong Wang",
+      "Jinzheng He",
+      "Yuxuan Wang",
+      "Xian Shi",
+      "Ting He",
+      "Xinfa Zhu",
+      "Yuanjun Lv",
+      "Yongqi Wang",
+      "Dake Guo",
+      "He Wang",
+      "Linhan Ma",
+      "Pei Zhang",
+      "Xinyu Zhang",
+      "Hongkun Hao",
+      "Zishan Guo",
+      "Baosong Yang",
+      "Bin Zhang",
+      "Ziyang Ma",
+      "Xipin Wei",
+      "Shuai Bai",
+      "Keqin Chen",
+      "Xuejing Liu",
+      "Peng Wang",
+      "Ming-Kun Yang",
+      "Dayiheng Liu",
+      "Xingzhang Ren",
+      "Bo Zheng",
+      "Rui Men",
+      "Fan Zhou",
+      "Bowen Yu",
+      "Jianxin Yang",
+      "Le Yu",
+      "Jingren Zhou",
+      "Junyang Lin"
+    ],
+    "citing_year": 2025,
+    "citation_context": "Datasets Model Performance Content Consistency SEED test-zh | test-en Seed-TTSICL (Anastassiou et al., 2024) 1.11 | 2.24 Seed-TTSRL (Anastassiou et al., 2024) 1.00 | 1.94 MaskGCT (Wang et al., 2024c) 2.27 | 2.62 E2 TTS (Eskimez et al., 2024) 1.97 | 2.19 F5-TTS (Chen et al., 2024c) 1.56 | 1.83 Spark TTS (Wang et al., 2025b) 1.20 | 1.98 CosyVoice 2 (Du et al., 2024) 1.45 | 2.57 CosyVoice 3 (Du et al., 2025) 0.71 | 1.45 Qwen2.5-Omni-7B (Xu et al., 2025) 1.42 | 2.33 Qwen3-Omni-30B-A3B 1.07 | 1.39 13 5.2.2 Evaluation of Multilingual Speech Generation Qwen3-Omni supports speech generation across 10 languages.",
+    "context_position": "p.13",
+    "source_url": "https://arxiv.org/pdf/2509.17765",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xu Jin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101581935",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhifang Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5114164809",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hangrui Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165946824",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yunfei Chu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026371",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiong Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5115595174",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jinzheng He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5104631549",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuxuan Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100375997",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xian Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026372",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ting He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026373",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xinfa Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026374",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuanjun Lv",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026368",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yongqi Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101867697",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dake Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026369",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "He Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101275071",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Linhan Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101380919",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Pei Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100415698",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xinyu Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100316555",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hongkun Hao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5111019859",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zishan Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166026370",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Baosong Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5028040391",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bin Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100392815",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ziyang Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5109791544",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xipin Wei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5114209988",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shuai Bai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101014470",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Keqin Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101609559",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xuejing Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101944063",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peng Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100639038",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ming-Kun Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5055893191",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dayiheng Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5062188134",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xingzhang Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5054086732",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bo Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5073945043",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rui Men",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5004626105",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fan Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5090896025",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bowen Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100604885",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jianxin Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5107900064",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Le Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5056061158",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jingren Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5057864403",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Junyang Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100612233",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "F5-TTS (Chen et al., 2024c) 1.56 | 1.83",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为Seed-TTS测试集零样本语音生成的对比基线在表格中被列出并给出数值，上下文没有描述其方法被采用、改造，也没有文字性的正面或负面评价，属于背景性/基线列举。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "W7154947098",
+    "citing_title": "Qwen3.5-Omni Technical Report",
+    "citing_authors": [
+      "Qwen Team"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Datasets Model Performance Content Consistency SEED test-zh | test-en Seed-TTSICL (Anastassiou et al., 2024) 1.11 | 2.24 Seed-TTSRL (Anastassiou et al., 2024) 1.00 | 1.94 MaskGCT (Wang et al., 2024c) 2.27 | 2.62 E2 TTS (Eskimez et al., 2024) 1.97 | 2.19 F5-TTS (Chen et al., 2024c) 1.56 | 1.83 Spark TTS (Wang et al., 2025b) 1.20 | 1.98 CosyVoice 2 (Du et al., 2024b) 1.45 | 2.57 CosyVoice 3 (Du et al., 2025) 0.71 | 1.45 MiniMax-Speech (Zhang et al., 2025a) 0.83 | 1.65 MiMo-Audio-7B-Instruct (Zhang et al., 2025c) 1.96 | 5.37 Qwen2.5-Omni-7B (Xu et al., 2025a) 1.42 | 2.33 Qwen3-Omni-30B-A3B (Xu et al., 2025b) 1.07 | 1.39 Qwen3.5-Omni-Plus 0.99 | 1.26 5.2.2 Evaluation of Multilingual Speech Generation Qwen3.5-Omni supports speech generation in 29 languages.",
+    "context_position": "p.13",
+    "source_url": "https://arxiv.org/pdf/2604.15804",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Qwen Team",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5134080926",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "E2 TTS (Eskimez et al., 2024) 1.97 | 2.19 F5-TTS (Chen et al., 2024c) 1.56 | 1.83 Spark TTS (Wang et al., 2025b) 1.20 | 1.98",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为对比表格中的一行基线数值被列出，上下文未对其方法做任何采用、改造、正面评价或明确批评，故判为背景性提及。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "59e2330f60fc8e64351d10ddb724e67e81d67da6",
+    "target_title": "emotion2vec: Self-supervised pre-training for speech emotion representation",
+    "citing_paper_id": "W4400518537",
+    "citing_title": "CosyVoice: A Scalable Multilingual Zero-shot Text-to-speech Synthesizer based on Supervised Semantic Tokens",
+    "citing_authors": [
+      "Zhihao Du",
+      "Qian Chen",
+      "Shiliang Zhang",
+      "Kai Hu",
+      "Heng Lu",
+      "Yexin Yang",
+      "Hangrui Hu",
+      "Zheng, Siqi",
+      "Yue Gu",
+      "Ziyang Ma",
+      "Zhifu Gao",
+      "Zhijie Yan"
+    ],
+    "citing_year": 2024,
+    "citation_context": "With ASR re-ranking, CosyVoice reached a remarkably low CER of 1.84%. As seen with English, CosyVoice also exhibited greater speaker similarity than the original utterances, showcasing its effective voice-cloning proficiency. 5.4 Emotion Controllability of CosyVoice To verify the emotion controllability, we use the public speech emotion recognition model emo2vec3 (Ma et al., 2023). We generated and evaluated 100 English utterances for each of the six emotions: happy, angry, sad, surprised, fearful, and disgusted. The content of the synthesized text is designed to match the target emotion.",
+    "context_position": "p.8",
+    "source_url": "https://arxiv.org/pdf/2407.05407",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "METHOD_ADOPTION",
+    "citation_types": [
+      "METHOD_ADOPTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Zhihao Du",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5001133136",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qian Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100428456",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shiliang Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101777591",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kai Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5048675276",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Heng Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100618443",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yexin Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007538",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hangrui Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5113284738",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yue Gu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5104035474",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ziyang Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100438492",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhifu Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5024223042",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhijie Yan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101554221",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "To verify the emotion controllability, we use the public speech emotion recognition model emo2vec3 (Ma et al., 2023).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.78,
+    "decision_note": "",
+    "llm_reasoning": "后续论文在情感可控性实验中直接采用该公开语音情感识别模型作为评测工具开展实验，属于采用目标论文的模型，但未给出正面或负面评价。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "59e2330f60fc8e64351d10ddb724e67e81d67da6",
+    "target_title": "emotion2vec: Self-supervised pre-training for speech emotion representation",
+    "citing_paper_id": "W4402954014",
+    "citing_title": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
+    "citing_authors": [
+      "Yuancheng Wang",
+      "Haoyue Zhan",
+      "Liwei Liu",
+      "Ruihong Zeng",
+      "Haotian Guo",
+      "Jiachen Zheng",
+      "Qiang Matthew Zhang",
+      "Zhang, Xueyao",
+      "Shunsi Zhang",
+      "Zhizheng Wu"
+    ],
+    "citing_year": 2025,
+    "citation_context": "The calculation process is analogous to SIM-O, but we utilize CommonAccent4 [61, 62] to derive the accent representation features of the speech. We also incorporate a subjective evaluation metric, Accent SMOS, which is similar to SMOS but focuses on accent rather than timbre. For emotion, we introduce Emotion SIM (with emotion2vec5 [63] to extract features) and Emotion SMOS. Our experiments demonstrate that MaskGCT exhibits powerful style cloning capabilities. For accent imitation, MaskGCT achieves the highest SIM-O of 0.717, close to the ground truth of 0.747.",
+    "context_position": "p.9",
+    "source_url": "https://arxiv.org/pdf/2409.00750",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "METHOD_ADOPTION",
+    "citation_types": [
+      "METHOD_ADOPTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yuancheng Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5090055283",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haoyue Zhan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5070659179",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Liwei Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100786345",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ruihong Zeng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102338936",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haotian Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101752263",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiachen Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100618109",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qiang Matthew Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100381973",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shunsi Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5111110986",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhizheng Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102765381",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "For emotion, we introduce Emotion SIM (with emotion2vec5 [63] to extract features) and Emotion SMOS.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "论文明确使用emotion2vec提取情绪特征，以计算Emotion SIM评价指标，属于采用目标论文模型开展实验评估。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "59e2330f60fc8e64351d10ddb724e67e81d67da6",
+    "target_title": "emotion2vec: Self-supervised pre-training for speech emotion representation",
+    "citing_paper_id": "W4400434308",
+    "citing_title": "FunAudioLLM: Voice Understanding and Generation Foundation Models for Natural Interaction Between Humans and LLMs",
+    "citing_authors": [
+      "Keyu An",
+      "Qian Chen",
+      "Chong Deng",
+      "Zhihao Du",
+      "Changfeng Gao",
+      "Zhifu Gao",
+      "Yue Gu",
+      "Ting He",
+      "Hangrui Hu",
+      "Kai Hu",
+      "Shengpeng Ji",
+      "Yabin Li",
+      "Zerui Li",
+      "Heng Lu",
+      "Haoneng Luo",
+      "Xiang Lv",
+      "Bin Ma",
+      "Ziyang Ma",
+      "Chongjia Ni",
+      "Changhe Song",
+      "Jiaqi Shi",
+      "Xian Shi",
+      "Hao Wang",
+      "Wen Wang",
+      "Yuxuan Wang",
+      "Zhangyu Xiao",
+      "Zhijie Yan",
+      "Yexin Yang",
+      "Bin Zhang",
+      "Qinglin Zhang",
+      "Shiliang Zhang",
+      "Nan Zhao",
+      "Siqi Zheng"
+    ],
+    "citing_year": 2024,
+    "citation_context": "With ASR re-ranking, CosyVoice reached a remarkably low CER of 1.84%. As seen with English, CosyVoice also exhibited greater speaker similarity than the original utterances, showcasing its effective voice-cloning proficiency. 4.6 Evaluation on Emotion Controllability of CosyVoice To verify the emotion controllability, we use the public speech emotion recognition model emo2vec7 (Ma et al., 2024b). We generate and evaluate 100 English utterances for each of the six emotions: happy, angry, sad, surprised, fearful, and disgusted. The content of the synthesized text is designed to match the target emotion.",
+    "context_position": "p.13",
+    "source_url": "https://arxiv.org/pdf/2407.04051",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "METHOD_ADOPTION",
+    "citation_types": [
+      "METHOD_ADOPTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Keyu An",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5050845064",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qian Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945109",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chong Deng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945110",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhihao Du",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945116",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Changfeng Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5006453801",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhifu Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945119",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yue Gu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007430",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ting He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5140676041",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hangrui Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165946824",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kai Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007431",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shengpeng Ji",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007419",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yabin Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007420",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zerui Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007421",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Heng Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007422",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haoneng Luo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5088820402",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiang Lv",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5139073419",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bin Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007423",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ziyang Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007424",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chongjia Ni",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102306089",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Changhe Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007425",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiaqi Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007426",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xian Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945111",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945112",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wen Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165940808",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuxuan Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945113",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhangyu Xiao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007427",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhijie Yan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945486",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yexin Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945114",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bin Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007428",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qinglin Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945115",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shiliang Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945117",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Nan Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165945118",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Siqi Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166007429",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "To verify the emotion controllability, we use the public speech emotion recognition model emo2vec7 (Ma et al., 2024b).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "后续论文运用目标论文的模型 emotion2vec 作为情感识别工具来评测 CosyVoice 的情感可控性，属于采用其模型开展实验，但无额外评价。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "a9e80d352ec6e7e7f1da8802dc65d3ccc39018a7",
+    "target_title": "Front-End Adapter: Adapting Front-End Input of Speech based Self-Supervised Learning for Speech Recognition",
+    "citing_paper_id": "W4391021746",
+    "citing_title": "MelHuBERT: A Simplified Hubert on Mel Spectrograms",
+    "citing_authors": [
+      "Tzu-Quan Lin",
+      "Hung-yi Lee",
+      "Hao Tang"
+    ],
+    "citing_year": 2023,
+    "citation_context": "Our model, MelHuBERT, is able to achieve favorable performance on phone recognition, speaker identification, and automatic speech recognition against HuBERT, while saving 31.2% of the pretraining time, or equivalently 33.5% MACs per one second speech. The code and pre-trained models are available in https://github.com/nervjack2/MelHuBERT. Index Terms- Self-Supervised Learning, Speech Representations, Automatic Speech Recognition, Speaker Recognition 1. INTRODUCTION Self-supervised models have shown to be able to generalize across various downstream tasks, either as feature extractors or through fine-tuning [1, 2, 3, 4, 5, 6, 7]. To make use of large quantities of unlabeled data, self-supervised models are often large in terms of both the number of parameters and the amount of compute needed during inference [8].",
+    "context_position": "p.1, §Abstract",
+    "source_url": "https://arxiv.org/pdf/2211.09944",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Tzu-Quan Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5076598168",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hung-yi Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5040508737",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Tang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100662187",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Self-supervised models have shown to be able to generalize across various downstream tasks, either as feature extractors or through fine-tuning [1, 2, 3, 4, 5, 6, 7].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.5,
+    "decision_note": "",
+    "llm_reasoning": "给定上下文仅将自监督模型作为可泛化到多种下游任务的背景性陈述，并以编号列表形式并列引用，未出现对目标论文前端适配器方法的具体描述、采用或评价。"
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "a9e80d352ec6e7e7f1da8802dc65d3ccc39018a7",
+    "target_title": "Front-End Adapter: Adapting Front-End Input of Speech based Self-Supervised Learning for Speech Recognition",
+    "citing_paper_id": "71554bc7387d1985f4ea72970e90ee30febd8f29",
+    "citing_title": "EFFUSE: Efficient Self-Supervised Feature Fusion for E2E ASR in Low Resource and Multilingual Scenarios",
+    "citing_authors": [
+      "Tejes Srivastava",
+      "Jiatong Shi",
+      "William Chen",
+      "Shinji Watanabe"
+    ],
+    "citing_year": 2023,
+    "citation_context": "As a result, methods such as feature fusion [12], adapters [13, 14], teacher-student distillation [1519], and continual training [20-23], have been proposed, which have shown performance improvements for different target domains.",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2310.03938",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Tejes Srivastava",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5114218702",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiatong Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5008336983",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "William Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5055644612",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shinji Watanabe",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5001291873",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "methods such as feature fusion [12], adapters [13, 14], teacher-student distillation [1519], and continual training [20-23], have been proposed",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.6,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为“adapters”一类方法之一被与其它方法并列群引，上下文未说明具体采用、改造或单独评价，属于相关工作背景性提及。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "a9e80d352ec6e7e7f1da8802dc65d3ccc39018a7",
+    "target_title": "Front-End Adapter: Adapting Front-End Input of Speech based Self-Supervised Learning for Speech Recognition",
+    "citing_paper_id": "W4401874939",
+    "citing_title": "Speech Recognition Transformers: Topological-Lingualism Perspective",
+    "citing_authors": [
+      "Shruti Singh",
+      "Muskaan Singh",
+      "Virender Kadyan"
+    ],
+    "citing_year": 2024,
+    "citation_context": "Despite its initial slow performance, subsequent studies focused on various optimization techniques, significantly improving its efficiency and applicability in streaming applications [33]. Noise-robust ASR systems, essential for real-life scenarios, necessitate large training datasets [34]. Comprehensive comparisons of speech enhancement and model-adaptation techniques have been conducted, providing insights into improving noise robustness [35]. Additionally, a gradient remedy approach has been adopted to enhance noise robustness in ASR systems further [36]. The lack of labelled data highlights the need for semi-supervised approaches in low-resource languages.",
+    "context_position": "p.10",
+    "source_url": "https://arxiv.org/pdf/2408.14991",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "BACKGROUND_MENTION",
+      "UNKNOWN"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Shruti Singh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101325595",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Muskaan Singh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5109721848",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Virender Kadyan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5072742671",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Comprehensive comparisons of speech enhancement and model-adaptation techniques have been conducted, providing insights into improving noise robustness [35].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.35,
+    "decision_note": "模型判定为用途未知：上下文仅泛泛提及模型自适应与语音增强技术的对比，未出现前段适配器、自监督前端输入一致性等目标论文的实质内容，无法确认[35]等编号是否指向目标论文或其被如何使用。",
+    "llm_reasoning": "上下文仅泛泛提及模型自适应与语音增强技术的对比，未出现前段适配器、自监督前端输入一致性等目标论文的实质内容，无法确认[35]等编号是否指向目标论文或其被如何使用。"
+  }
+]

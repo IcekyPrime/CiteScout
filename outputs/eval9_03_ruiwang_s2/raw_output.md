@@ -1,0 +1,331 @@
+# 王瑞 学术影响力调研报告（系统原始输出）
+
+> run_id：eval9_03_ruiwang_s2  
+> 生成时间：2026-12-17T11:02:04+08:00  
+> 说明：本报告由 Scholar Citation Audit 系统自动生成，未经人工润色；人工修正须在附录中单独标明。
+
+## 摘要
+
+本次调研以 王瑞（Rui Wang，Shanghai Jiao Tong University）为对象，时间范围 2015–2026 年，共筛选 3 篇代表作，追踪后续引用文献 9 篇，取得并解析全文 7 篇。
+
+在可回查原文的材料中，识别出 0 条正向实质引用证据（方法采用、方法扩展或明确正面评价），5 条经正文核查后按规则过滤（仅数据复用、背景提及或负向讨论），4 条因全文缺失或引文无法回查而未能确认用途。
+
+上述结论严格限定于本次实际核查的材料；未取得全文的文献不纳入正向统计，也不据此推断其不存在正向引用。
+
+### 本次关注重点
+
+优先展示：方法采用、方法扩展、正面评价、署名身份。匹配关注项的结论排在前面，同组保留代表作与证据顺序；摘要最多五条，完整条目与总计不删减。
+当前关注方向没有可核实的结论。
+
+- **Exploring Human-Like Translation Strategy with Large Language Models**：《Cross-Lingual Attention Distillation With Personality-Informed Generative Augmentation for Multilingual Personality Recognition》中的背景提及依据：“Recent research has demonstrated that decoder-only large language models (LLMs) exhibit advanced translation capabilities, surpassing classical translation algorithms in certain contexts understood only by native speakers [25], [26].”[eval9_03_ruiwang_s2/E01]
+
+- **NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task**：《Findings of the 2019 Conference on Machine Translation (WMT19)》中的背景提及依据：“NICT (Marie et al., 2019b) submitted also an unsupervised neural machine translation system developed for the news translation task for German→Czech translation direction”[eval9_03_ruiwang_s2/E04]
+
+- **NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task**：《Pivot-based Transfer Learning for Neural Machine Translation between Non-English Languages》中的负向/局限依据：“Ours yield 17.2% BLEU, which is much better than the best single unsupervised system of the winner of the task (15.5%) (Marie et al., 2019).”[eval9_03_ruiwang_s2/E05]
+
+- **NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task**：《A Survey on Low-Resource Neural Machine Translation》中的背景提及依据：“One approach is to first construct pseudo parallel data by leveraging both the unsupervised SMT and NMT systems for back translation and then train the NMT models with the pseudo parallel data”[eval9_03_ruiwang_s2/E06]
+
+- **Advances and Challenges in Unsupervised Neural Machine Translation**：《Limitations and Challenges of Unsupervised Cross-lingual Pre-training》中的背景提及依据：“in line with prior work (Sun et al., 2019; Wang and Zhao, 2021), which shows that the integrated model needs to modify the pre-trained components during fine tuning to maximize its performance, but this behavior tends to break the cross-lingual alignment created previously.”[eval9_03_ruiwang_s2/E08]
+
+
+## 一、调研对象与范围
+
+- 学者：王瑞 / Rui Wang
+- 机构：Shanghai Jiao Tong University（Language Intelligence Lab）
+- 主页：https://wangruinlp.github.io/
+- 时间范围：2015–2026
+- 年份：2015–2026
+- 身份解析来源：faculty_registry
+- 入选论文来源：https://aclanthology.org/2021.eacl-tutorials.5/；https://aclanthology.org/2024.tacl-1.13/；https://aclanthology.org/W19-5330/
+- 引用检索实录：9702aa281204e7a692fb3ecc83981198426ff70d：来源 {'semanticscholar': 40}；原始 40 条，去重后 40 条，选中 3 条；d802623e75b44b227acf33aec26a1607da2898b6：来源 {'semanticscholar': 22}；原始 22 条，去重后 21 条，选中 3 条；a42381c915aa4230b727d2402907ad922ea4dd37：来源 {'semanticscholar': 5}；原始 5 条，去重后 5 条，选中 3 条
+- 来源状态：无记录
+- 已取得全文来源：aclanthology.org；arxiv.org；www.mdpi.com
+- 代表作排序：种子预筛依据发表处、署名、年份；最终按被引数、发表处层级、年份降序，综述及基准各至多一篇；范围内有可核实的第一作者论文时保留一席，不改变入选论文的排序
+- 引用候选排序：去重后按总分降序：有开放全文线索加 4 分，被引次数 / 100（最多 3 分），每位已核实头衔作者加 3 分
+- 全文失败来源及次数：{"open_access": 2}
+- 代表作上限（篇）：3
+- 每篇引用候选上限（篇）：3
+- 每篇尝试全文上限（篇）：3
+- 分类文献独立硬上限（篇）：无；受候选、全文和模型调用预算约束
+- 模型调用预算（次，含重试）：40
+- 实际模型调用（次，含重试）：7
+- OpenAlex 引用候选开关（不影响身份解析）：False
+- GitHub 调查开关：False
+- GitHub 高星阈值：100
+
+
+## 二、数据源与方法
+
+1. 学者身份与论文清单：优先使用课程学者库与 X-LANCE 官方论文数据；消歧依据为姓名、英文名、机构与作者列表位置。
+2. 被引关系：Semantic Scholar Academic Graph API；OpenAlex 作为可选补充（未配置 Key 时自动降级）。
+3. 全文获取顺序：ACL Anthology 正式版 → arXiv 预印本 → 出版社/机构开放获取版 → Unpaywall。
+4. 引用语境定位：先在参考文献中匹配目标论文条目，再用编号或作者-年份在正文中定位，抽取上下文；上下文过短时自动扩展。
+5. 引用性质判断：大模型仅依据给定上下文输出结构化判断，且要求逐字引文；引文无法在原文中回查时降级为 UNKNOWN。
+
+
+## 三、代表作筛选
+
+| 编号 | 代表作 | 年份 / 发表处 | 被引 | 作者角色 | 入选理由 |
+|---|---|---|---|---|---|
+| W01 | Exploring Human-Like Translation Strategy with Large Language Models | 2024 / TACL | 128 | 第 6 / 9 位；参与论文；通讯作者：未核实 | Semantic Scholar 被引 128 次；发表于 TACL 2024；提供 arXiv 全文，可核查引用语境 |
+| W02 | NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task | 2019 / WMT | 22 | 第 3 / 7 位；参与论文；通讯作者：未核实 | Semantic Scholar 被引 22 次；发表于 WMT 2019 |
+| W03 | Advances and Challenges in Unsupervised Neural Machine Translation | 2021 / EACL (Tutorial Abstracts) | 5 | 第 1 / 2 位；核心代表作（第一作者）；通讯作者：未核实 | Semantic Scholar 被引 5 次；发表于 EACL (Tutorial Abstracts) 2021；官方种子作者列表首位；保留一席第一作者代表作 |
+
+
+代表作排序依据：种子预筛依据发表处、署名、年份；最终按被引数、发表处层级、年份降序，综述及基准各至多一篇；范围内有可核实的第一作者论文时保留一席，不改变入选论文的排序。
+
+## 四、逐篇引用影响力分析
+
+
+### W01 Exploring Human-Like Translation Strategy with Large Language Models
+
+- 作者：Zhiwei He, Tian Liang, Wenxiang Jiao, Zhuosheng Zhang, Yujiu Yang, Rui Wang, Zhaopeng Tu, Shuming Shi, Xing Wang
+- 发表：TACL 2024
+- 被引：128
+- 作者角色：第 6 / 9 位；参与论文；通讯作者：未核实；作者列表第 6 位，共 9 位；来源：https://aclanthology.org/2024.tacl-1.13/。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。
+- 核查统计：候选 3 篇；取得全文 2 篇；正向证据 0 条；过滤 1 条；未确认 2 条。
+
+**贡献、后续用途与适用条件**
+
+本次归档摘要没有可直接摘录的贡献声明，不从标题推断。 [eval9_03_ruiwang_s2/representative_works.json#9702aa281204e7a692fb3ecc83981198426ff70d/abstract]
+
+- 《Cross-Lingual Attention Distillation With Personality-Informed Generative Augmentation for Multilingual Personality Recognition》中的背景提及依据：“Recent research has demonstrated that decoder-only large language models (LLMs) exhibit advanced translation capabilities, surpassing classical translation algorithms in certain contexts understood only by native speakers [25], [26].”[eval9_03_ruiwang_s2/E01]
+
+后续论文原文依据不足，不推断其采用、扩展或评价。[eval9_03_ruiwang_s2/E01, eval9_03_ruiwang_s2/E02, eval9_03_ruiwang_s2/E03]
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+没有可验证的署名者头衔，不据此推定个人评价。
+
+**GitHub 调查**
+
+状态：not_checked · 调查时间：未记录 · 星数阈值：100 · 检查 README：0。disabled stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。
+
+检索式：
+
+
+
+
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+
+
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+| E01 | Cross-Lingual Attention Distillation With Personality-Informed Generative Augmentation for Multilingual Personality Recognition（2026） | 背景提及 + 正面评价 | 该句只是在相关工作背景中笼统陈述 LLM 具备较强翻译能力，未提及目标论文的 MAPS 框架，也未描述其方法、数据或具体结论；即使带有一般性肯定，也无法确认是对目标论文的实质评价。 |
+
+
+
+**未能确认用途**
+
+| 证据 | 引用论文 | 状态 | 原因 |
+|---|---|---|---|
+| E02 | A survey on large language models with multilingualism: recent advances and new frontiers（2026） | FULLTEXT_UNAVAILABLE | 未取得可解析全文，引用用途未知，不计入正向证据。 |
+| E03 | Beyond BLEU: GPT-5, Human Judgment, and Classroom Validation for Multidimensional Machine Translation Evaluation（2026） | VERIFIED_FULLTEXT | 模型判定为用途未知：上下文仅以编号引用[9,18,19]支持MQM类框架的说法，未给出作者、年份或任何指向目标论文（MAPS框架）的实质描述，无法确定目标论文是否被引用及引用方式。 |
+
+
+
+
+### W02 NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task
+
+- 作者：Benjamin Marie, Haipeng Sun, Rui Wang, Kehai Chen, Atsushi Fujita, Masao Utiyama, Eiichiro Sumita
+- 发表：WMT 2019
+- 被引：22
+- 作者角色：第 3 / 7 位；参与论文；通讯作者：未核实；作者列表第 3 位，共 7 位；来源：https://aclanthology.org/W19-5330/。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。
+- 核查统计：候选 3 篇；取得全文 3 篇；正向证据 0 条；过滤 3 条；未确认 0 条。
+
+**贡献、后续用途与适用条件**
+
+代表作作者在摘要中声明的贡献：“This paper presents the NICT’s participation in the WMT19 unsupervised news translation task.” [eval9_03_ruiwang_s2/representative_works.json#d802623e75b44b227acf33aec26a1607da2898b6/abstract]
+
+- 《Findings of the 2019 Conference on Machine Translation (WMT19)》中的背景提及依据：“NICT (Marie et al., 2019b) submitted also an unsupervised neural machine translation system developed for the news translation task for German→Czech translation direction”[eval9_03_ruiwang_s2/E04]
+
+- 《Pivot-based Transfer Learning for Neural Machine Translation between Non-English Languages》中的负向/局限依据：“Ours yield 17.2% BLEU, which is much better than the best single unsupervised system of the winner of the task (15.5%) (Marie et al., 2019).”[eval9_03_ruiwang_s2/E05]
+
+- 《A Survey on Low-Resource Neural Machine Translation》中的背景提及依据：“One approach is to first construct pseudo parallel data by leveraging both the unsupervised SMT and NMT systems for back translation and then train the NMT models with the pseudo parallel data”[eval9_03_ruiwang_s2/E06]
+
+后续论文原文依据不足，不推断其采用、扩展或评价。[eval9_03_ruiwang_s2/E04, eval9_03_ruiwang_s2/E05, eval9_03_ruiwang_s2/E06]
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+没有可验证的署名者头衔，不据此推定个人评价。
+
+**GitHub 调查**
+
+状态：not_checked · 调查时间：未记录 · 星数阈值：100 · 检查 README：0。disabled stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。
+
+检索式：
+
+
+
+
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+
+
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+| E04 | Findings of the 2019 Conference on Machine Translation (WMT19)（2019） | 背景提及 | 该句仅概述目标论文提交的无监督神经机器翻译系统及其技术要点，未采用、扩展或评价其方法，属于背景性提及。 |
+| E05 | Pivot-based Transfer Learning for Neural Machine Translation between Non-English Languages（2019） | 负向/局限 + 背景提及 | 该文将目标论文（WMT19 无监督任务胜出系统）作为对比基线，指出其单系统 BLEU 15.5% 明显低于本文的 17.2%，并据此论证无监督机器翻译计算代价高、不如基于枢轴的迁移学习，因而构成负面评价或作为局限性的对比。 |
+| E06 | A Survey on Low-Resource Neural Machine Translation（2021） | 背景提及 | 该文为综述，仅在相关工作中把目标论文作为“结合无监督SMT与NMT做回译构造伪平行数据”这一路线的例子列出，无采用实验描述也无显式评价，故属背景性提及。 |
+
+
+
+
+
+### W03 Advances and Challenges in Unsupervised Neural Machine Translation
+
+- 作者：Rui Wang, Hai Zhao
+- 发表：EACL (Tutorial Abstracts) 2021
+- 被引：5
+- 作者角色：第 1 / 2 位；核心代表作（第一作者）；通讯作者：未核实；作者列表第 1 位，共 2 位；来源：https://aclanthology.org/2021.eacl-tutorials.5/。第一作者，角色分档为核心代表作（第一作者）。
+- 核查统计：候选 3 篇；取得全文 2 篇；正向证据 0 条；过滤 1 条；未确认 2 条。
+
+**贡献、后续用途与适用条件**
+
+本次归档摘要没有可直接摘录的贡献声明，不从标题推断。 [eval9_03_ruiwang_s2/representative_works.json#a42381c915aa4230b727d2402907ad922ea4dd37/abstract]
+
+- 《Limitations and Challenges of Unsupervised Cross-lingual Pre-training》中的背景提及依据：“in line with prior work (Sun et al., 2019; Wang and Zhao, 2021), which shows that the integrated model needs to modify the pre-trained components during fine tuning to maximize its performance, but this behavior tends to break the cross-lingual alignment created previously.”[eval9_03_ruiwang_s2/E08]
+
+后续论文原文依据不足，不推断其采用、扩展或评价。[eval9_03_ruiwang_s2/E07, eval9_03_ruiwang_s2/E08, eval9_03_ruiwang_s2/E09]
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+没有可验证的署名者头衔，不据此推定个人评价。
+
+**GitHub 调查**
+
+状态：not_checked · 调查时间：未记录 · 星数阈值：100 · 检查 README：0。disabled stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。
+
+检索式：
+
+
+
+
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+
+
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+| E08 | Limitations and Challenges of Unsupervised Cross-lingual Pre-training（2022） | 背景提及 | 该引用仅把目标论文列为一致的前人工作，用来佐证作者自己的观察，既未采用其方法，也无明确正面或负面评价，属于背景性提及。 |
+
+
+
+**未能确认用途**
+
+| 证据 | 引用论文 | 状态 | 原因 |
+|---|---|---|---|
+| E07 | Exploring the frontiers of deep learning and natural language processing: A comprehensive overview of key challenges and emerging trends（2023） | FULLTEXT_UNAVAILABLE | 未取得可解析全文，引用用途未知，不计入正向证据。 |
+| E09 | An Empirical study of Unsupervised Neural Machine Translation: analyzing NMT output, model's behavior and sentences' contribution（2023） | VERIFIED_FULLTEXT | 模型判定为用途未知：上下文仅以“Wang et al., 2021”形式出现在鲁棒性相关工作的括号引用中，未描述该文献内容；且目标论文为两人署名（通常应作 Wang and Zhao, 2021）且主题为 UNMT 教程，与鲁棒性语境不符，指代是否为目标论文无法确认，故判为 UNKNOWN。 |
+
+
+
+
+
+## 五、覆盖统计
+
+| 指标 | 数值 |
+|---|---|
+| 代表作数 | 3 |
+| 有引用记录的代表作 | 3 |
+| 检索到的候选引用（原始 / 去重后 / 最终核查） | 67 / 66 / 9 |
+| 尝试获取全文 | 9 |
+| 成功获取全文 | 7 |
+| 成功解析全文 | 7 |
+| 定位到引用语境 | 7 |
+| 完成分类 | 7 |
+| 正向证据 | 0 |
+| 过滤（数据复用/背景/负向） | 5 |
+| 全文缺失导致未知 | 2 |
+| 超出全文预算未核查 | 0 |
+| 引文回查失败 | 0 |
+
+失败来源统计：{"open_access": 2}
+
+## 六、Agent 自主决策记录
+
+| 时间 | 步骤 | 动作 | 触发 | 结果 |
+|---|---|---|---|---|
+| 2026-12-17T11:01:18+08:00 | RESOLVE_SCHOLAR | USE_REGISTRY | 输入学者：王瑞；机构：上海交通大学 | resolved；机构归一化为 Shanghai Jiao Tong University（alias，1.0） |
+| 2026-12-17T11:01:18+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:18+08:00 | SELECT_WORKS | SELECT_TOP_N | 时间范围 2015-2026 | 选中 3 篇代表作 |
+| 2026-12-17T11:01:18+08:00 | EXTERNAL_IMPACT | CHECK_GITHUB |  | not_checked |
+| 2026-12-17T11:01:18+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:18+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:18+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:18+08:00 | TRACK_CITATIONS | QUERY_CITATIONS | 目标论文：Exploring Human-Like Translation Strategy with Large Language Models | 来源 {'semanticscholar': 40}；原始 40 条，去重后 40 条，选中 3 条 |
+| 2026-12-17T11:01:18+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 7 |
+| 2026-12-17T11:01:18+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:18+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:23+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:23+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 13 |
+| 2026-12-17T11:01:23+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:27+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:32+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:33+08:00 | ACQUIRE_FULLTEXT | SEARCH_ALTERNATIVE_VERSION | 全文获取失败：A survey on large language models with multilingualism: recent advances and new frontiers | FAILED |
+| 2026-12-17T11:01:33+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 6 |
+| 2026-12-17T11:01:34+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:36+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:37+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（209 字符） | 扩展至 828 字符 |
+| 2026-12-17T11:01:39+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:39+08:00 | EXTERNAL_IMPACT | CHECK_GITHUB |  | not_checked |
+| 2026-12-17T11:01:39+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:39+08:00 | TRACK_CITATIONS | QUERY_CITATIONS | 目标论文：NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task | 来源 {'semanticscholar': 22}；原始 22 条，去重后 21 条，选中 3 条 |
+| 2026-12-17T11:01:39+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 15 |
+| 2026-12-17T11:01:39+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:39+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:41+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:41+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 5 |
+| 2026-12-17T11:01:41+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:41+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:41+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（140 字符） | 扩展至 942 字符 |
+| 2026-12-17T11:01:44+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:44+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 5 |
+| 2026-12-17T11:01:44+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:45+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:49+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:49+08:00 | EXTERNAL_IMPACT | CHECK_GITHUB |  | not_checked |
+| 2026-12-17T11:01:49+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:49+08:00 | TRACK_CITATIONS | QUERY_CITATIONS | 目标论文：Advances and Challenges in Unsupervised Neural Machine Translation | 来源 {'semanticscholar': 5}；原始 5 条，去重后 5 条，选中 3 条 |
+| 2026-12-17T11:01:49+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 5 |
+| 2026-12-17T11:01:49+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:50+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:50+08:00 | ACQUIRE_FULLTEXT | SEARCH_ALTERNATIVE_VERSION | 全文获取失败：Exploring the frontiers of deep learning and natural language processing: A comprehensive overview of key challenges and emerging trends | FAILED |
+| 2026-12-17T11:01:50+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 2 |
+| 2026-12-17T11:01:50+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T11:01:58+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:58+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 2 |
+| 2026-12-17T11:01:58+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:01:58+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:02:01+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（218 字符） | 扩展至 564 字符 |
+| 2026-12-17T11:02:04+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T11:02:04+08:00 | STOP | STOP | 预算内的代表作与候选引用已处理完毕 | 共生成 9 条证据 |
+
+
+## 七、局限与未知
+
+- 时间范围内署名论文 8 篇；其中 1 篇有 arXiv 版本，全部纳入被引补全；另取 7 篇非 arXiv 论文按预筛分补全。
+- 类型平衡规则：综述与基准/数据集类论文各最多保留 1 篇，其余名额优先给方法类论文，避免代表作全部由综述或榜单占据。
+- 代表作排序规则：被引次数优先，其次会议/期刊层级与年份。
+- 本次共有 2 篇候选引用因全文不可得标记为未知，未计入正向证据。
+- 正向证据 0 条，按主分类统计，且限定在已核查全文、定位到语境并引文回查通过的材料内。
+- Semantic Scholar 的引用列表与开放获取链接存在覆盖偏差，可能遗漏部分引用。
+
+- 未被本次实际取得并解析的材料，不纳入结论范围。
+- 全文缺失与“读过正文确认无正向引用”严格区分；前者标记为未知。
+- 引用者名单中的知名学者只作为候选提示，未取得个人显性评价证据时不表述为“该学者评价了目标论文”。
+- 预印本与正式版按 DOI / arXiv ID / 标题去重，同一论文的多处引用不重复计为多份独立支持。
+
+## 附录：证据表
+
+完整字段见同目录 `evidence.csv` 与 `evidence.json`。每条证据均可通过 `source_url` 与 `citation_context` 回查原文。

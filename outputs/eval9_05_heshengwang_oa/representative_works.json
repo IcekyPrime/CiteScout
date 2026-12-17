@@ -1,0 +1,140 @@
+[
+  {
+    "paper_id": "W2986519585",
+    "title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "authors": [
+      "Zhe Liu",
+      "Shunbo Zhou",
+      "Chuanzhe Suo",
+      "Peng Yin",
+      "Wen Chen",
+      "Hesheng Wang",
+      "Haoang Li",
+      "Yunhui Liu"
+    ],
+    "year": 2019,
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "doi": "10.1109/iccv.2019.00292",
+    "arxiv_id": "1812.07050",
+    "acl_id": "",
+    "citation_count": 400,
+    "abstract": "Point cloud based place recognition is still an open issue due to the difficulty in extracting local features from the raw 3D point cloud and generating the global descriptor, and it's even harder in the large-scale dynamic environments. In this paper, we develop a novel deep neural network, named LPD-Net (Large-scale Place Description Network), which can extract discriminative and generalizable global descriptors from the raw 3D point cloud. Two modules, the adaptive local feature extraction module and the graph-based neighborhood aggregation module, are proposed, which contribute to extract the local structures and reveal the spatial distribution of local features in the large-scale point cloud, with an end-to-end manner. We implement the proposed global descriptor in solving point cloud based retrieval tasks to achieve the large-scale place recognition. Comparison results show that our LPD-Net is much better than PointNetVLAD and reaches the state-of-the-art. We also compare our LPD-Net with the vision-based solutions to show the robustness of our approach to different weather and light conditions.",
+    "open_access_pdf": "https://arxiv.org/pdf/1812.07050",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 400 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "W2525973954",
+    "title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "authors": [
+      "Hesheng Wang",
+      "Bohan Yang",
+      "Yuting Liu",
+      "Weidong Chen",
+      "Xinwu Liang",
+      "Rolf Pfeifer"
+    ],
+    "year": 2016,
+    "venue": "IEEE/ASME Transactions on Mechatronics",
+    "doi": "10.1109/tmech.2016.2613410",
+    "arxiv_id": "",
+    "acl_id": "",
+    "citation_count": 225,
+    "abstract": "It is unavoidable for a soft manipulator to interact with environments during some tasks. These interactions may affect the soft manipulator and make the kinematic model different from the one in free space, e.g., the soft manipulator's effective length and the target positions might change. In order to apply the soft manipulator to constrained environments, an adaptive visual servo controller based on piecewise-constant curvature kinematic, without knowing the true values of the manipulator's length and the target positions, is proposed in this paper. Experimental results in the free space, constrained environment, and the gravity-influenced environment, demonstrate the convergence of the image errors under the proposed controller.",
+    "open_access_pdf": "",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 225 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "W4402727597",
+    "title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "authors": [
+      "Siting Zhu",
+      "Guangming Wang",
+      "Hermann Blum",
+      "Jiuming Liu",
+      "Liang Song",
+      "Marc Pollefeys",
+      "Hesheng Wang"
+    ],
+    "year": 2024,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "doi": "10.1109/cvpr52733.2024.02000",
+    "arxiv_id": "2311.11016",
+    "acl_id": "",
+    "citation_count": 184,
+    "abstract": "We propose SNI-SLAM, a semantic SLAM system utilizing neural implicit representation, that simultaneously performs accurate semantic mapping, high-quality surface reconstruction, and robust camera tracking. In this system, we introduce hierarchical semantic representation to allow multi-level semantic comprehension for top-down structured semantic mapping of the scene. In addition, to fully utilize the correlation between multiple attributes of the environment, we integrate appearance, geometry and semantic features through cross-attention for feature collaboration. This strategy enables a more multifaceted understanding of the environment, thereby allowing SNI-SLAM to remain robust even when single attribute is defective. Then, we design an internal fusion-based decoder to obtain semantic, RGB, Truncated Signed Distance Field (TSDF) values from multi-level features for accurate decoding. Furthermore, we propose a feature loss to update the scene representation at the feature level. Compared with low-level losses such as RGB loss and depth loss, our feature loss is capable of guiding the network optimization on a higher-level. Our SNI-SLAM method demonstrates superior performance over all recent NeRF-based SLAM methods in terms of mapping and tracking accuracy on Replica and ScanNet datasets, while also showing excellent capabilities in accurate semantic segmentation and real-time semantic mapping. Codes will be available at https://github.com/IRMVLab/SNI-SLAM.",
+    "open_access_pdf": "https://arxiv.org/pdf/2311.11016",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 184 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  }
+]

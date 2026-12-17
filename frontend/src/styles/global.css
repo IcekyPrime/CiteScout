@@ -554,6 +554,124 @@ dd {
   color: var(--accent);
 }
 
+/* ---------- 调研总览：引用之外的影响线索 ---------- */
+.impact-lead {
+  margin: 0 0 var(--sp-3);
+}
+
+.impact-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.impact-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.impact-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.impact-work-title {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.impact-work-title:hover {
+  color: var(--accent);
+}
+
+.impact-detail-link {
+  font-size: 13px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.impact-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+
+.impact-panel {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--r-2);
+}
+
+.impact-panel h4 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin: 0;
+  font-size: 14px;
+  font-family: var(--font-serif);
+}
+
+.impact-status {
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.impact-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.impact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: var(--sp-2);
+  border-top: 1px dashed var(--line);
+  font-size: 12px;
+}
+
+.impact-item-title {
+  overflow-wrap: anywhere;
+  font-weight: 500;
+}
+
+.impact-item-meta,
+.impact-foot,
+.impact-empty {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.impact-companies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.impact-companies .chip {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 /* ---------- 证据卡 ---------- */
 .ev-card {
   background: var(--surface);
@@ -1075,14 +1193,6 @@ dd {
   color: var(--ink-soft);
 }
 
-.footer {
-  padding-top: var(--sp-5);
-  padding-bottom: var(--sp-7);
-  color: var(--muted);
-  font-size: 12px;
-  border-top: 1px solid var(--line);
-}
-
 .empty {
   background: var(--surface);
   border: 1px dashed var(--line);
@@ -1202,6 +1312,10 @@ dd {
   .paper-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .impact-panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 720px) {
@@ -1296,7 +1410,7 @@ dd {
 /* 首页 */
 .home-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--sp-5);
   align-items: start;
 }
@@ -2131,11 +2245,6 @@ dd {
   word-break: break-word;
 }
 
-.act-system {
-  align-self: center;
-  max-width: 100%;
-}
-
 .act-system .act-bubble {
   border-style: dashed;
   border-left-width: 1px;
@@ -2782,8 +2891,20 @@ a.ev-id:hover {
     var(--surface);
 }
 
+.app-main:has(.landing-page) {
+  align-self: stretch;
+  min-height: auto;
+}
+
+main:has(> .landing-page) {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
 .landing-page {
-  min-height: calc(100vh - 200px);
+  flex: 1;
+  padding-bottom: var(--sp-5);
 }
 
 /* 光斑跟随鼠标；默认隐藏，仅精细指针悬停时显示 */
@@ -2846,8 +2967,6 @@ a.ev-id:hover {
 .landing-title-wrap {
   position: relative;
   width: 100%;
-  padding: 56px 0;
-  margin: -56px 0;
 }
 
 .landing-title {
@@ -2869,7 +2988,6 @@ a.ev-id:hover {
   z-index: 1;
   display: block;
   box-sizing: border-box;
-  padding: 56px 0;
   font-family: var(--font-serif);
   font-size: clamp(28px, 4.2vw, 44px);
   line-height: 1.18;

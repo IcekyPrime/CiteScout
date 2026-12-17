@@ -6407,7 +6407,8 @@
    "type": "journal",
    "arxiv_id": "",
    "acl_id": "",
-   "doi": "",
+   "doi": "10.1109/TASLP.2020.3015659",
+   "source_url": "https://doi.org/10.1109/TASLP.2020.3015659",
    "links": [],
    "citation": "Kai Yu, Rao Ma, Kaiyu Shi and Qi Liu. Neural Network Language Model Compression With Product Quantization and Soft Binarization. IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp. 2438-2449, 2020.",
    "award": ""

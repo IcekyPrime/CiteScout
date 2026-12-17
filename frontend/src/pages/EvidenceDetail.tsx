@@ -42,6 +42,7 @@ export default function EvidenceDetail({ bundle, evidenceId }: { bundle: RunBund
     );
   }
 
+  const honors = e.honor_checks ?? e.honor_records ?? [];
   const work = bundle.works.find((w) => w.paper_id === e.target_paper_id);
   const siblings = bundle.evidence.filter(
     (x) => x.target_paper_id === e.target_paper_id && x.evidence_id !== e.evidence_id,
@@ -99,8 +100,7 @@ export default function EvidenceDetail({ bundle, evidenceId }: { bundle: RunBund
                 {e.quote_verified ? t('引文可回查', 'Quote re-checkable') : t('引文未回查', 'Quote not re-checked')}
               </span>
               <span className="chip">
-                {t('立场：', 'Stance: ')}
-                {stanceText}
+                {t('立场', 'Stance')}：{stanceText}
               </span>
               <span className="chip">
                 {t('置信度', 'Confidence')} {e.confidence.toFixed(2)}
@@ -116,11 +116,20 @@ export default function EvidenceDetail({ bundle, evidenceId }: { bundle: RunBund
             <p className="conclusion">{e.llm_reasoning || t('模型未给出判断依据。', 'The model gave no rationale.')}</p>
             {e.decision_note ? (
               <div className="override">
-                {t('规则说明（来自后端）：', 'Rule note (from backend): ')}
-                {e.decision_note}
+                {t('规则说明（来自后端）', 'Rule note (from backend)')}：{e.decision_note}
               </div>
             ) : null}
-            {e.author_honor_evidence.length ? (
+            {honors.length ? (
+              <div className="scope-sources">
+                <span className="scope-label">{t('引用者头衔核验', 'Citing author honor checks')}</span>
+                {honors.map((h, i) => <div key={i}>
+                  <strong>{h.name}</strong> · {h.title} · {h.status === 'verified' ? t('已核验', 'Verified') : h.status === 'candidate' ? t('候选', 'Candidate') : t('未核验', 'Unverified')}
+                  {h.reason && <p className="small muted">{h.reason}</p>}
+                  {/^https?:\/\//i.test(h.source_url) && <ExternalLink href={h.source_url}>{t('头衔来源', 'Honor source')}</ExternalLink>}{' '}
+                  {/^https?:\/\//i.test(h.identity_url ?? '') && <ExternalLink href={h.identity_url}>{t('身份来源', 'Identity source')}</ExternalLink>}
+                </div>)}
+              </div>
+            ) : e.author_honor_evidence?.length ? (
               <div className="scope-sources">
                 <span className="scope-label">{t('引用者头衔证据', 'Citing author affiliation evidence')}</span>
                 {e.author_honor_evidence.map((honor) => (

@@ -5,7 +5,7 @@ import { LegendComponent, TooltipComponent } from 'echarts/components';
 import { CanvasRenderer } from 'echarts/renderers';
 import { usePrefs } from '../app/prefs';
 import type { CitationType, RunBundle } from '../data/contract';
-import { citationColor, isCounted } from '../data/derive';
+import { citationColor, isCounted, verifiedHonors } from '../data/derive';
 import { truncate } from '../lib/format';
 import { navigate } from '../lib/hashRouter';
 
@@ -22,6 +22,7 @@ export type GraphSelection =
   | { kind: 'scholar'; id: string }
   | { kind: 'work'; id: string }
   | { kind: 'evidence'; id: string }
+  | { kind: 'honor'; id: string }
   | null;
 
 const CATEGORIES = ['学者', '代表作', '被引文献'];
@@ -42,7 +43,7 @@ interface Palette {
 const LIGHT_PALETTE: Palette = {
   dark: false,
   scholar: '#2C5CC5',
-  work: '#1B1F24',
+  work: '#0B8F86',
   edge: '#9AA6B8',
   label: '#374151',
   muted: '#5B6572',
@@ -54,7 +55,7 @@ const LIGHT_PALETTE: Palette = {
 const DARK_PALETTE: Palette = {
   dark: true,
   scholar: '#7AA2FF',
-  work: '#E7EAEF',
+  work: '#6FE3D2',
   edge: '#3A434F',
   label: '#C3CBD6',
   muted: '#9AA5B4',
@@ -99,7 +100,7 @@ function buildGraph(bundle: RunBundle, filters: GraphFilters, palette: Palette):
     nodes.push({
       id: w.paper_id,
       name: w.title,
-      shortName: `${w.paper_id.slice(0, 6)} ${truncate(w.title, 16)}`,
+      shortName: truncate(w.title, 18),
       category: 1,
       symbolSize: 30,
       value: w.citation_count ?? 0,
@@ -133,6 +134,12 @@ function buildGraph(bundle: RunBundle, filters: GraphFilters, palette: Palette):
       },
       raw: { kind: 'evidence', id: e.evidence_id },
     });
+    for (const { id, record } of verifiedHonors(e)) {
+      const person = `honor:${id}`;
+      nodes.push({ id: person, name: record.name, shortName: record.name, category: 3,
+        symbolSize: 20, value: 1, itemStyle: { color: palette.dark ? '#D3A7F2' : '#824CA4' }, raw: { kind: 'honor', id } });
+      links.push({ source: nid, target: person, lineStyle: { width: 1, color: palette.edge } });
+    }
     links.push({
       source: e.target_paper_id,
       target: nid,
@@ -151,8 +158,8 @@ function tooltipHtml(data: { name?: string; raw?: { kind: string } }, palette: P
   if (!data?.name) return '';
   const kindLabel: Record<string, string> =
     lang === 'en'
-      ? { scholar: 'Target scholar', work: 'Representative work', evidence: 'Citing paper' }
-      : { scholar: '目标学者', work: '代表作', evidence: '被引文献' };
+      ? { scholar: 'Target scholar', work: 'Representative work', evidence: 'Citing paper', honor: 'Verified citing author' }
+      : { scholar: '目标学者', work: '代表作', evidence: '被引文献', honor: '已核验引用者' };
   const kind = data.raw?.kind ?? '';
   const hint =
     lang === 'en'
@@ -160,7 +167,7 @@ function tooltipHtml(data: { name?: string; raw?: { kind: string } }, palette: P
       : '单击查看详情 · 双击被引文献打开证据页';
   return `<div style="max-width:320px;white-space:normal;line-height:1.5">
     <div style="color:${palette.muted};font-size:12px;margin-bottom:4px">${kindLabel[kind] ?? ''}</div>
-    <div style="font-weight:600">${data.name}</div>
+    <div style="font-weight:600">${echarts.format.encodeHTML(data.name)}</div>
     <div style="color:${palette.muted};font-size:12px;margin-top:6px">${hint}</div>
   </div>`;
 }
@@ -176,13 +183,15 @@ export function GraphCanvas({
 }) {
   const { theme, lang } = usePrefs();
   const palette = theme === 'dark' ? DARK_PALETTE : LIGHT_PALETTE;
-  const categories = lang === 'en' ? ['Scholar', 'Works', 'Citing papers'] : CATEGORIES;
   const elRef = useRef<HTMLDivElement>(null);
   const chartRef = useRef<ReturnType<typeof echarts.init> | null>(null);
   const selectRef = useRef(onSelect);
   selectRef.current = onSelect;
 
   const { nodes, links } = useMemo(() => buildGraph(bundle, filters, palette), [bundle, filters, palette]);
+
+  const categories = lang === 'en' ? ['Scholar', 'Works', 'Citing papers'] : [...CATEGORIES];
+  if (nodes.some((node) => node.category === 3)) categories.push(lang === 'en' ? 'Verified citing authors' : '已核验引用者');
 
   const option = useMemo(
     () => ({
@@ -268,11 +277,7 @@ export function GraphCanvas({
       className="graph-canvas"
       ref={elRef}
       role="img"
-      aria-label={
-        lang === 'en'
-          ? `Citation graph: ${bundle.works.length} works and ${bundle.evidence.length} citing papers. Click a node for details; the full list is on the overview page.`
-          : `引用关系图：${bundle.works.length} 篇代表作、${bundle.evidence.length} 条被引文献。单击节点可在右侧查看详情，完整列表见总览页的代表作卡片。`
-      }
+      aria-label={`引用关系图：${bundle.works.length} 篇代表作、${bundle.evidence.length} 条被引文献。单击节点可在右侧查看详情，完整列表见总览页的代表作卡片。`}
     />
   );
 }

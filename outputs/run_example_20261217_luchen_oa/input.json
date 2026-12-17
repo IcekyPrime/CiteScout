@@ -1,0 +1,57 @@
+{
+  "target": {
+    "name": "陈露",
+    "institution": "上海交通大学",
+    "homepage": "",
+    "orcid": "",
+    "openalex_id": "",
+    "aliases": []
+  },
+  "scope": {
+    "year_from": 2015,
+    "year_to": 2026,
+    "max_representative_works": 3,
+    "max_citing_per_work": 3,
+    "max_fulltext_per_work": 3,
+    "max_model_calls": 40,
+    "investigate_github": true,
+    "github_min_stars": 100,
+    "investigate_external": true,
+    "use_openalex_citations": true
+  },
+  "focus": {
+    "method_adoption": true,
+    "positive_assessment": true,
+    "research_extension": true,
+    "notable_scholar_citation": true
+  },
+  "investigation_scope": {
+    "年份": "2015–2026",
+    "身份解析来源": "faculty_registry",
+    "入选论文来源": [
+      "xlance_seed+semanticscholar"
+    ],
+    "引用检索实录": [
+      "f53a955ea1812fb0481504fdfd8febcb2a553a45：来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 78 条，选中 3 条",
+      "713a4babdac190abb2fba619e449105b7f6f0fed：来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 74 条，选中 3 条",
+      "ff3dbed244fc5f1787a9f92a6b91be27855d4adc：来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 80 条，选中 3 条"
+    ],
+    "来源状态": {},
+    "已取得全文来源": [
+      "arxiv.org"
+    ],
+    "代表作排序": "种子预筛依据发表处、署名、年份；最终按被引数、发表处层级、年份降序，综述及基准各至多一篇；范围内有可核实的第一作者论文时保留一席，不改变入选论文的排序",
+    "引用候选排序": "去重后按总分降序：有开放全文线索加 4 分，被引次数 / 100（最多 3 分），每位已核实头衔作者加 3 分",
+    "全文失败来源及次数": {},
+    "代表作上限（篇）": 3,
+    "每篇引用候选上限（篇）": 3,
+    "每篇尝试全文上限（篇）": 3,
+    "分类文献独立硬上限（篇）": "无；受候选、全文和模型调用预算约束",
+    "模型调用预算（次，含重试）": 40,
+    "实际模型调用（次，含重试）": 9,
+    "OpenAlex 引用候选开关（不影响身份解析）": true,
+    "GitHub 调查开关": true,
+    "GitHub 高星阈值": 100,
+    "外部影响调查开关（HF/社区/产业界引用线索）": true
+  }
+}

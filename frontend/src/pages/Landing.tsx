@@ -3,7 +3,7 @@ import { usePrefs } from '../app/prefs';
 import { PRESET_SCHOLARS, type PresetScholar } from '../data/scholars';
 import { Link, navigate } from '../lib/hashRouter';
 
-const SAMPLE_RUN = 'run_20261207_215412_776e6d';
+const SAMPLE_RUN = 'run_example_20261217_yukai_oa';
 
 export default function Landing() {
   const { t, lang } = usePrefs();
@@ -75,12 +75,6 @@ export default function Landing() {
               <em>{titleAccent}</em>
             </span>
           </div>
-          <p className="landing-sub">
-            {t(
-              '选择学者与调查范围，逐篇核查后续引用正文，输出可回查的证据、决策记录与报告。',
-              'Pick a scholar and a scope; the agent verifies citing full texts and exports traceable evidence, decisions and a report.',
-            )}
-          </p>
           <div className="landing-actions">
             <Link className="btn landing-primary" to="/new">
               {t('开始一次调研', 'Start a review')}
@@ -108,7 +102,7 @@ export default function Landing() {
               </span>
               <div>
                 <h3>{t('代表作筛选', 'Work selection')}</h3>
-                <p>{t('按被引与署名位置透明筛选。', 'Transparent selection by citations and authorship.')}</p>
+                <p>{t('按被引与署名位置透明筛选', 'Transparent selection by citations and authorship')}</p>
               </div>
             </article>
             <article className="landing-feature">
@@ -121,7 +115,7 @@ export default function Landing() {
               </span>
               <div>
                 <h3>{t('正文核查', 'Full-text check')}</h3>
-                <p>{t('定位引用语境，逐字回查短句。', 'Locate context and verify quotes verbatim.')}</p>
+                <p>{t('定位引用语境，逐字回查短句', 'Locate context and verify quotes verbatim')}</p>
               </div>
             </article>
             <article className="landing-feature">
@@ -133,7 +127,7 @@ export default function Landing() {
               </span>
               <div>
                 <h3>{t('证据回查', 'Evidence trace')}</h3>
-                <p>{t('每条结论回到原文位置与版本。', 'Every claim links back to its position and version.')}</p>
+                <p>{t('每条结论回到原文位置与版本', 'Every claim links back to its position and version')}</p>
               </div>
             </article>
           </div>

@@ -98,6 +98,10 @@ class SemanticScholar:
             "paper_id": raw.get("paperId", ""),
             "title": (raw.get("title") or "").strip(),
             "authors": authors,
+            "author_identities": [
+                {"name": a["name"], "s2_id": str(a["authorId"])}
+                for a in raw.get("authors") or [] if a.get("name") and a.get("authorId")
+            ],
             "year": raw.get("year"),
             "venue": venue,
             "doi": ext.get("DOI", "") or "",

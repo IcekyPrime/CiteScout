@@ -1,0 +1,155 @@
+[
+  {
+    "paper_id": "W4406800520",
+    "title": "The rise and potential of large language model based agents: a survey",
+    "authors": [
+      "Zhiheng Xi",
+      "Wen-Xiang Chen",
+      "Xin Hua Guo",
+      "Wei He",
+      "Yiwen Ding",
+      "Boyang Hong",
+      "Ming Zhang",
+      "Junzhe Wang",
+      "Senjie Jin",
+      "Enyu Zhou",
+      "Rui Zheng",
+      "Xiaoran Fan",
+      "Xiao Wang",
+      "Limao Xiong",
+      "Y. Z. Zhou",
+      "Weiran Wang",
+      "Changhao Jiang",
+      "Yicheng Zou",
+      "Xiangyang Liu",
+      "Zhangyue Yin",
+      "Shihan Dou",
+      "Rongxiang Weng",
+      "Wenjuan Qin",
+      "Yongyan Zheng",
+      "Xipeng Qiu",
+      "Xuanjing Huang",
+      "Qi Zhang",
+      "Tao Gui"
+    ],
+    "year": 2025,
+    "venue": "Science China Information Sciences",
+    "doi": "10.1007/s11432-024-4222-0",
+    "arxiv_id": "2309.07864",
+    "acl_id": "",
+    "citation_count": 3554,
+    "abstract": "",
+    "open_access_pdf": "https://arxiv.org/pdf/2309.07864",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 3554 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "W2980708516",
+    "title": "How to Fine-Tune BERT for Text Classification?",
+    "authors": [
+      "Chi Chia Sun",
+      "Xipeng Qiu",
+      "Yige Xu",
+      "Xuanjing Huang"
+    ],
+    "year": 2019,
+    "venue": "Lecture notes in computer science",
+    "doi": "10.1007/978-3-030-32381-3_16",
+    "arxiv_id": "1905.05583",
+    "acl_id": "",
+    "citation_count": 2630,
+    "abstract": "",
+    "open_access_pdf": "https://arxiv.org/pdf/1905.05583",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 2630 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "W3171649327",
+    "title": "A survey of transformers",
+    "authors": [
+      "Tianyang Lin",
+      "Yuxin Wang",
+      "Xiangyang Liu",
+      "Xipeng Qiu"
+    ],
+    "year": 2022,
+    "venue": "AI Open",
+    "doi": "10.1016/j.aiopen.2022.10.001",
+    "arxiv_id": "2106.04554",
+    "acl_id": "",
+    "citation_count": 2262,
+    "abstract": "Transformers have achieved great success in many artificial intelligence fields, such as natural language processing, computer vision, and audio processing. Therefore, it is natural to attract lots of interest from academic and industry researchers. Up to the present, a great variety of Transformer variants (a.k.a. X-formers) have been proposed, however, a systematic and comprehensive literature review on these Transformer variants is still missing. In this survey, we provide a comprehensive review of various X-formers. We first briefly introduce the vanilla Transformer and then propose a new taxonomy of X-formers. Next, we introduce the various X-formers from three perspectives: architectural modification, pre-training, and applications. Finally, we outline some potential directions for future research.",
+    "open_access_pdf": "https://www.sciencedirect.com/science/article/pii/S2666651022000146/pdf",
+    "source": "openalex",
+    "teacher_role": {
+      "author_position": null,
+      "total_authors": null,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "unverified",
+      "author_role_evidence": ""
+    },
+    "selection_reasons": [
+      "OpenAlex 作者记录；被引 2262 次"
+    ],
+    "direction_relevance": 0.0,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  }
+]

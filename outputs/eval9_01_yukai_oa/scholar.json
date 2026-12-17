@@ -1,0 +1,45 @@
+{
+  "id": "kai-yu",
+  "name": "俞凯",
+  "english_name": "Kai Yu",
+  "institution": "Shanghai Jiao Tong University",
+  "lab": "X-LANCE",
+  "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/index_zh.html",
+  "orcid": "0000-0002-7102-9826",
+  "openalex_id": "A5043098653",
+  "email": "kai.yu@sjtu.edu.cn",
+  "research_interests": [
+    "speech and audio processing",
+    "natural language processing and conversational agents",
+    "multimodal large language models and interaction",
+    "speech recognition",
+    "speech synthesis",
+    "spoken dialogue systems"
+  ],
+  "research_interests_zh": [
+    "语音及音频信息处理",
+    "自然语言处理与对话智能体",
+    "多模态大语言模型与交互"
+  ],
+  "aliases": [
+    "Kai Yu",
+    "Yu Kai"
+  ],
+  "seed_papers": "integration/xlance_papers.json",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "faculty_registry",
+  "identity_evidence": [
+    "姓名/别名命中：俞凯 / Kai Yu（kai-yu）",
+    "机构匹配：上海交通大学 -> Shanghai Jiao Tong University（alias，1.0）",
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "机构：Shanghai Jiao Tong University",
+    "主页：https://x-lance.sjtu.edu.cn/~kaiyu/index_zh.html"
+  ]
+}

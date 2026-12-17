@@ -122,6 +122,20 @@ class OpenAlex:
         )
         return [self.to_paper(w) for w in data.get("results") or []]
 
+    def citing_works_with_institutions(self, work_id: str, limit: int = 200) -> tuple[list[dict[str, Any]], int]:
+        """Return raw citing works (including authorships) and the reported total count."""
+        data = self._get(
+            f"{BASE}/works",
+            self._params(
+                {
+                    "filter": f"cites:{work_id}",
+                    "per_page": min(limit, 200),
+                    "sort": "cited_by_count:desc",
+                }
+            ),
+        )
+        return data.get("results") or [], int((data.get("meta") or {}).get("count") or 0)
+
     @staticmethod
     def to_paper(raw: dict[str, Any]) -> dict[str, Any]:
         ids = raw.get("ids") or {}
@@ -143,6 +157,12 @@ class OpenAlex:
             "paper_id": (raw.get("id") or "").rsplit("/", 1)[-1],
             "title": (raw.get("display_name") or raw.get("title") or "").strip(),
             "authors": [a for a in authors if a],
+            "author_identities": [
+                {"name": a["author"]["display_name"], "openalex_id": a["author"]["id"].rsplit("/", 1)[-1],
+                 "institutions": [i["display_name"] for i in a.get("institutions") or [] if i.get("display_name")]}
+                for a in raw.get("authorships") or []
+                if (a.get("author") or {}).get("display_name") and a["author"].get("id")
+            ],
             "year": raw.get("publication_year"),
             "venue": source.get("display_name", "") or "",
             "doi": (ids.get("doi") or "").replace("https://doi.org/", ""),

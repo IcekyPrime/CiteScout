@@ -1,0 +1,695 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W2986519585",
+    "target_title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "citing_paper_id": "976629e418b1886427b6de127693ec30b84a3713",
+    "citing_title": "Multi-modal Loop Closure Detection with Foundation Models in Severely Unstructured Environments",
+    "citing_authors": [
+      "Laura Alejandra Encinar Gonzalez",
+      "John Folkesson",
+      "Rudolph Triebel",
+      "Riccardo Giubilato"
+    ],
+    "citing_year": 2025,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://arxiv.org/pdf/2511.05404",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Laura Alejandra Encinar Gonzalez",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2509243280",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "John Folkesson",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/3248522",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rudolph Triebel",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2271291409",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Riccardo Giubilato",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/5549878",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W2986519585",
+    "target_title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "citing_paper_id": "3342648271f7d039fad62f40010738f90f200981",
+    "citing_title": "Riemannian and Symplectic Geometry for Hierarchical Text-Driven Place Recognition",
+    "citing_authors": [
+      "Tian-Yi Shang",
+      "Zhen-Yu Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Subsequent BEV-centric models, like BevPlace [18] and I2P-Rec [19], have improved rotational robustness via geometric transforms and utilized multimodal projections to gather richer spatial cues. Alternative LPR strategies focus on the intrinsic topology of point clouds through 3D CNNs or attention-driven graphs. For instance, LPD-Net [20] employs graph structures to represent local geometry, while DH3D [21] and SOENet [22] emphasize high-fidelity pose refinement. To ensure embedding consistency during incremental learning, InCloud [23] was introduced. Furthermore, Transformer-based LPR systems have gained traction for their ability to model long-range context; TransLoc3D [24] utilizes self-attention for global awareness, whereas NDT-Transformer [25] and PPT-Net [26] process NDT-transformed data and multi-scale features through hierarchical structures.",
+    "context_position": "p.2, §Experiments",
+    "source_url": "https://arxiv.org/pdf/2604.01598",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Tian-Yi Shang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2317115458",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhen-Yu Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2290360117",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Alternative LPR strategies focus on the intrinsic topology of point clouds through 3D CNNs or attention-driven graphs. For instance, LPD-Net [20] employs graph structures to represent local geometry",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.88,
+    "decision_note": "",
+    "llm_reasoning": "该句仅在相关工作综述中简要描述 LPD-Net 使用图结构表示局部几何，未表明采用、扩展、评价或对比，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W2986519585",
+    "target_title": "LPD-Net: 3D Point Cloud Learning for Large-Scale Place Recognition and Environment Analysis",
+    "citing_paper_id": "9d24a2611686a38e9f63d3faf5ae79fb02575489",
+    "citing_title": "VI_MCPR: Viewpoint Invariant Place Recognition Driven by Multicamera for Large-Scale Environments",
+    "citing_authors": [
+      "Kaiyi Wang",
+      "Xu Li",
+      "Qi-Min Xu",
+      "Dong Kong"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Kaiyi Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2385743135",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xu Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2264934858",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qi-Min Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2274954099",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dong Kong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2165711860",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W2525973954",
+    "target_title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "citing_paper_id": "42d4f4b631fb992557035f6586a274f18baf76cc",
+    "citing_title": "Sim-to-Real Transfer of Soft Robotic Navigation Strategies That Learns From the Virtual Eye-in-Hand Vision",
+    "citing_authors": [
+      "Jie-Wen Lai",
+      "Tian-Ao Ren",
+      "Wen-Chao Yue",
+      "Shi-Jian Su",
+      "J. Y. Chan",
+      "Hong-Liang Ren"
+    ],
+    "citing_year": 2024,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jie-Wen Lai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51211271",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tian-Ao Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2217709274",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wen-Chao Yue",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2120213158",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shi-Jian Su",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/153072869",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "J. Y. Chan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/34708928",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Liang Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2152103991",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W2525973954",
+    "target_title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "citing_paper_id": "3b5e25c0c1ff50ae7f9fdd19ab671589c9d5b518",
+    "citing_title": "Adaptive Online Learning and Robust 3-D Shape Servoing of Continuum and Soft Robots in Unstructured Environments",
+    "citing_authors": [
+      "Yiang Lu",
+      "Wei Chen",
+      "Bo Lu",
+      "Jian-Shu Zhou",
+      "Z. Chen",
+      "Qi Dou",
+      "Yunhui Liu"
+    ],
+    "citing_year": 2024,
+    "citation_context": "The results that consist of the converging paths of the distal endpoint and the asymptotic regulation of the shape control and estimation errors to zeros, demonstrate the versatility, adaptability, and superiority of our method in various unstructured environments and phantom experiments against unexpected disturbances, which facilitate its practical deployments to various continuum robots and flexible instruments. Although we evaluate the performance of our method in 3-D space, we only test it with desired configurations in Cshape, and those described in S-shape will be investigated in the future. Since the variable length of SCM would affect the performance, a key issue is to acquire the accurate sensing length of the robot [19]. For this purpose, an assisting device and methodology using FBG sensors will be designed. Moreover, due to the versatility of the proposed controller, it can be extended for more practical tasks, e.g., soft tissue manipulation [39], and eye-in-hand visual servoing [7], [13], [29].",
+    "context_position": "p.12",
+    "source_url": "https://arxiv.org/pdf/2209.05095",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yiang Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/66511632",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wei Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/143832726",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bo Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2075390730",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian-Shu Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/20476309",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Z. Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2117100559",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qi Dou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2282909543",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yunhui Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2136355855",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Moreover, due to the versatility of the proposed controller, it can be extended for more practical tasks, e.g., soft tissue manipulation [39], and eye-in-hand visual servoing [7], [13], [29].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅在“可扩展到眼在手视觉伺服”的举例引用中出现，未见采用、扩展、评价或对比其具体方法，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W2525973954",
+    "target_title": "Visual Servoing of Soft Robot Manipulator in Constrained Environments With an Adaptive Controller",
+    "citing_paper_id": "494624afed6b5c1ddb795da0ee8a9c7a5760ca77",
+    "citing_title": "Reduced-order model based dynamic tracking for soft manipulators: Data-driven LPV modeling, control design and experimental results",
+    "citing_authors": [
+      "Shi-Jie Li",
+      "Anh-Tu Nguyen",
+      "T. Guerra",
+      "A. Kruszewski"
+    ],
+    "citing_year": 2023,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Shi-Jie Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2118159390",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Anh-Tu Nguyen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/8368882",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "T. Guerra",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1749613",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "A. Kruszewski",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1870661",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W4402727597",
+    "target_title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "citing_paper_id": "95f0a83269498735950a080b7104e2cd6d80a164",
+    "citing_title": "ObjectFinder: An Open-Vocabulary Assistive System for Interactive Object Search by People Who Are Blind",
+    "citing_authors": [
+      "Rui-Ping Liu",
+      "Jia-Ming Zhang",
+      "Angela Schön",
+      "Karin Müller",
+      "Junwei Zheng",
+      "Kailun Yang",
+      "Anhong Guo",
+      "K. Gerling",
+      "R. Stiefelhagen"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Rui-Ping Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2273522374",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Ming Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2313700347",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Angela Schön",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2333591490",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Karin Müller",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/143915093",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Junwei Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2210176414",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kailun Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/8689702",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Anhong Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2237520172",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "K. Gerling",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1797251",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "R. Stiefelhagen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1742325",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W4402727597",
+    "target_title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "citing_paper_id": "c9f8f54812c6c6fafafcd86afacbceafdc3d3acb",
+    "citing_title": "Change-Robust Online Topological Memory for Long-Term Relocalization and Semantic Navigation",
+    "citing_authors": [
+      "Jiaming Wang",
+      "Ji-Zhuo Chen",
+      "Di-Wen Liu",
+      "Atharva Ghotavadekar",
+      "Jia-Xuan Da",
+      "Linh Kästner",
+      "Harold Soh"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Many semantic navigation systems attach object, language, or scene-graph information to a metric map built by SLAM, including 2D semantic occupancy maps [7, 6, 24, 43], 3D scene graphs [16, 47, 13], and dense open-vocabulary feature maps [17, 52, 22, 50].",
+    "context_position": "p.2, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2605.02227",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jiaming Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2266137409",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ji-Zhuo Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2336828116",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Di-Wen Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2336828410",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Atharva Ghotavadekar",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2335708723",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Xuan Da",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2370929273",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Linh Kästner",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/144924383",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Harold Soh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2266134382",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Many semantic navigation systems attach object, language, or scene-graph information to a metric map built by SLAM, including 2D semantic occupancy maps [7, 6, 24, 43], 3D scene graphs [16, 47, 13], and dense open-vocabulary feature maps [17, 52, 22, 50].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.25,
+    "decision_note": "模型判定为用途未知：上下文仅列出若干引用编号，未给出编号与目标论文的对应关系，也未出现目标论文标题或作者，无法判断该文如何引用目标论文。",
+    "llm_reasoning": "上下文仅列出若干引用编号，未给出编号与目标论文的对应关系，也未出现目标论文标题或作者，无法判断该文如何引用目标论文。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W4402727597",
+    "target_title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+    "citing_paper_id": "5a1d8b1ffa7bbb25673e3769d5cb6705fbfbaaef",
+    "citing_title": "ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration",
+    "citing_authors": [
+      "Li-Yan Chen",
+      "Hai-Rong Yin",
+      "Huang-Ying Zhan",
+      "Yi Xu",
+      "Raymond A. Yeh",
+      "Philippos Mordohai"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Representative semantic SLAM approaches with GS mapping backbones include SGS-SLAM (Li et al., 2024b), NIDS-SLAM (Haghighi et al., 2023), SNISLAM (Zhu et al., 2024b), DNS-SLAM (Li et al., 2024a), SemGauss-SLAM (Zhu et al., 2024a) and Hier-SLAM (Li et al., 2025a).",
+    "context_position": "p.3, §Method",
+    "source_url": "https://arxiv.org/pdf/2610.09518",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Li-Yan Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2339908440",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hai-Rong Yin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2354102764",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Huang-Ying Zhan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277449339",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2352396015",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Raymond A. Yeh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/28919105",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Philippos Mordohai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1706145",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Representative semantic SLAM approaches with GS mapping backbones include SGS-SLAM (Li et al., 2024b), NIDS-SLAM (Haghighi et al., 2023), SNISLAM (Zhu et al., 2024b), DNS-SLAM (Li et al., 2024a)",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.93,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为语义SLAM代表性工作的并列列举出现，无任何方法采用、扩展或评价性描述，属背景性提及。"
+  }
+]

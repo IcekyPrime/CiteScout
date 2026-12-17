@@ -1,0 +1,370 @@
+# 陈露 学术影响力调研报告（系统原始输出）
+
+> run_id：eval9_02_luchen_oa  
+> 生成时间：2026-12-17T10:53:57+08:00  
+> 说明：本报告由 Scholar Citation Audit 系统自动生成，未经人工润色；人工修正须在附录中单独标明。
+
+## 摘要
+
+本次调研以 陈露（Lu Chen，Shanghai Jiao Tong University）为对象，时间范围 2015–2026 年，共筛选 3 篇代表作，追踪后续引用文献 9 篇，取得并解析全文 9 篇。
+
+在可回查原文的材料中，识别出 0 条正向实质引用证据（方法采用、方法扩展或明确正面评价），8 条经正文核查后按规则过滤（仅数据复用、背景提及或负向讨论），1 条因全文缺失或引文无法回查而未能确认用途。
+
+上述结论严格限定于本次实际核查的材料；未取得全文的文献不纳入正向统计，也不据此推断其不存在正向引用。
+
+### 本次关注重点
+
+优先展示：方法采用、方法扩展、正面评价、署名身份。匹配关注项的结论排在前面，同组保留代表作与证据顺序；摘要最多五条，完整条目与总计不删减。
+
+
+- **SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research**：《ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search》署名作者中有 Jie Tang（AAAI Fellow（2023））；署名不等于个人表态。[eval9_02_luchen_oa/E01]
+
+- **SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research**：《A Multimodal Foundation Agent for Financial Trading: Tool-Augmented, Diversified, and Generalist》署名作者中有 Bo An（AAAI Fellow（2026））；署名不等于个人表态。[eval9_02_luchen_oa/E02]
+
+- **SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research**：《SciInstruct: a Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models》署名作者中有 Jie Tang（AAAI Fellow（2023））；署名不等于个人表态。[eval9_02_luchen_oa/E03]
+
+- **Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks**：《Adding Chit-Chat to Enhance Task-Oriented Dialogues》署名作者中有 Claire Cardie（AAAI Fellow（2024））；署名不等于个人表态。[eval9_02_luchen_oa/E04]
+
+- **SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research**：《ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search》中的仅数据复用依据：“we perform benchmark experiments on SciBench [34] in Tabel 4 and SciEval [35] in Table 8.”[eval9_02_luchen_oa/E01]
+
+
+## 一、调研对象与范围
+
+- 学者：陈露 / Lu Chen
+- 机构：Shanghai Jiao Tong University（COAI / X-LANCE）
+- 主页：https://coai-sjtu.github.io/
+- 时间范围：2015–2026
+- 年份：2015–2026
+- 身份解析来源：faculty_registry
+- 入选论文来源：xlance_seed+semanticscholar
+- 引用检索实录：f53a955ea1812fb0481504fdfd8febcb2a553a45：来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 78 条，选中 3 条；713a4babdac190abb2fba619e449105b7f6f0fed：来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 74 条，选中 3 条；ff3dbed244fc5f1787a9f92a6b91be27855d4adc：来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 80 条，选中 3 条
+- 来源状态：无记录
+- 已取得全文来源：arxiv.org
+- 代表作排序：种子预筛依据发表处、署名、年份；最终按被引数、发表处层级、年份降序，综述及基准各至多一篇；范围内有可核实的第一作者论文时保留一席，不改变入选论文的排序
+- 引用候选排序：去重后按总分降序：有开放全文线索加 4 分，被引次数 / 100（最多 3 分），每位已核实头衔作者加 3 分
+- 全文失败来源及次数：无记录
+- 代表作上限（篇）：3
+- 每篇引用候选上限（篇）：3
+- 每篇尝试全文上限（篇）：3
+- 分类文献独立硬上限（篇）：无；受候选、全文和模型调用预算约束
+- 模型调用预算（次，含重试）：40
+- 实际模型调用（次，含重试）：9
+- OpenAlex 引用候选开关（不影响身份解析）：True
+- GitHub 调查开关：False
+- GitHub 高星阈值：100
+
+
+## 二、数据源与方法
+
+1. 学者身份与论文清单：优先使用课程学者库与 X-LANCE 官方论文数据；消歧依据为姓名、英文名、机构与作者列表位置。
+2. 被引关系：Semantic Scholar Academic Graph API；OpenAlex 作为可选补充（未配置 Key 时自动降级）。
+3. 全文获取顺序：ACL Anthology 正式版 → arXiv 预印本 → 出版社/机构开放获取版 → Unpaywall。
+4. 引用语境定位：先在参考文献中匹配目标论文条目，再用编号或作者-年份在正文中定位，抽取上下文；上下文过短时自动扩展。
+5. 引用性质判断：大模型仅依据给定上下文输出结构化判断，且要求逐字引文；引文无法在原文中回查时降级为 UNKNOWN。
+
+
+## 三、代表作筛选
+
+| 编号 | 代表作 | 年份 / 发表处 | 被引 | 作者角色 | 入选理由 |
+|---|---|---|---|---|---|
+| W01 | SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research | 2024 / AAAI | 190 | 第 7 / 8 位；参与论文；通讯作者：未核实 | Semantic Scholar 被引 190 次；发表于 AAAI 2024；类型：基准/数据集（最多各保留 1 篇）；提供 arXiv 全文，可核查引用语境 |
+| W02 | Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks | 2020 / AAAI | 148 | 第 1 / 6 位；核心代表作（第一作者）；通讯作者：未核实 | Semantic Scholar 被引 148 次；发表于 AAAI 2020；官方种子作者列表首位；保留一席第一作者代表作 |
+| W03 | ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought | 2023 / EMNLP | 137 | 第 3 / 5 位；参与论文；通讯作者：未核实 | Semantic Scholar 被引 137 次；发表于 EMNLP 2023 |
+
+
+代表作排序依据：种子预筛依据发表处、署名、年份；最终按被引数、发表处层级、年份降序，综述及基准各至多一篇；范围内有可核实的第一作者论文时保留一席，不改变入选论文的排序。
+
+## 四、逐篇引用影响力分析
+
+
+### W01 SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research
+
+- 作者：Liangtai Sun, Yang Han, Zihan Zhao, Da Ma, Zhennan Shen, Baocai Chen, Lu Chen, Kai Yu
+- 发表：AAAI 2024
+- 被引：190
+- 作者角色：第 7 / 8 位；参与论文；通讯作者：未核实；作者列表第 7 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。
+- 核查统计：候选 3 篇；取得全文 3 篇；正向证据 0 条；过滤 3 条；未确认 0 条。
+
+**贡献、后续用途与适用条件**
+
+代表作作者在摘要中声明的贡献：“In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues.” [eval9_02_luchen_oa/representative_works.json#f53a955ea1812fb0481504fdfd8febcb2a553a45/abstract]
+
+- 《ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search》中的仅数据复用依据：“we perform benchmark experiments on SciBench [34] in Tabel 4 and SciEval [35] in Table 8.”[eval9_02_luchen_oa/E01]
+
+- 《A Multimodal Foundation Agent for Financial Trading: Tool-Augmented, Diversified, and Generalist》中的背景提及依据：“Tool-augmented Language Models (TALM) [21, 26, 32, 40] have been evaluated through recent benchmarks, such as ScienceQA and TabMWP [3, 16, 17, 19, 35, 45]”[eval9_02_luchen_oa/E02]
+
+- 《SciInstruct: a Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models》中的背景提及依据：“Despite these promising proof-of-concept trials, recent studies [6; 7; 8; 9] show that even advanced LLMs like GPT-3.5 and GPT-4 struggle with basic scientific problems, achieving only 28.52% accuracy on some college-level textbook questions.”[eval9_02_luchen_oa/E03]
+
+后续论文原文依据不足，不推断其采用、扩展或评价。[eval9_02_luchen_oa/E01, eval9_02_luchen_oa/E02, eval9_02_luchen_oa/E03]
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+
+- 《ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search》署名作者中有 Jie Tang（AAAI Fellow（2023））；署名不等于个人表态。[eval9_02_luchen_oa/E01] 头衔来源：https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/
+
+- 《A Multimodal Foundation Agent for Financial Trading: Tool-Augmented, Diversified, and Generalist》署名作者中有 Bo An（AAAI Fellow（2026））；署名不等于个人表态。[eval9_02_luchen_oa/E02] 头衔来源：https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/
+
+- 《SciInstruct: a Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models》署名作者中有 Jie Tang（AAAI Fellow（2023））；署名不等于个人表态。[eval9_02_luchen_oa/E03] 头衔来源：https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/
+
+
+**GitHub 调查**
+
+状态：not_checked · 调查时间：未记录 · 星数阈值：100 · 检查 README：0。disabled stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。
+
+检索式：
+
+
+
+
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+
+
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+| E01 | ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search（2024） | 仅数据复用 | 上下文仅说明在SciEval基准上开展实验，属于使用目标论文发布的评测基准，未见采用其方法或作出实质评价。 |
+| E02 | A Multimodal Foundation Agent for Financial Trading: Tool-Augmented, Diversified, and Generalist（2024） | 背景提及 | 目标论文仅可能作为科学推理类评测基准之一被并入列出一篮子基准的群组引用中，上下文未点名 SciEval，也未描述采用其方法、数据集或对其作评价，故只能判为背景性提及，且指代存在不确定性。 |
+| E03 | SciInstruct: a Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models（2024） | 背景提及 | 该句仅将目标论文所在的一组研究作为背景证据，用来说明现有LLM在科学问题上表现不佳，未涉及采用、扩展或直接评价目标论文的方法。 |
+
+
+
+
+
+### W02 Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks
+
+- 作者：Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, Kai Yu
+- 发表：AAAI 2020
+- 被引：148
+- 作者角色：第 1 / 6 位；核心代表作（第一作者）；通讯作者：未核实；作者列表第 1 位，共 6 位；来源：X-LANCE 官方论文数据。第一作者，角色分档为核心代表作（第一作者）。
+- 核查统计：候选 3 篇；取得全文 3 篇；正向证据 0 条；过滤 3 条；未确认 0 条。
+
+**贡献、后续用途与适用条件**
+
+代表作作者在摘要中声明的贡献：“In this paper, we propose a Schema-guided multi-domain dialogue State Tracker with graph attention networks (SST) that predicts dialogue states from dialogue utterances and schema graphs which contain slot relations in edges.” [eval9_02_luchen_oa/representative_works.json#713a4babdac190abb2fba619e449105b7f6f0fed/abstract]
+
+- 《Adding Chit-Chat to Enhance Task-Oriented Dialogues》中的背景提及依据：“tracking dialogue states, determining system actions, and generating system responses (Henderson et al., 2013; Sun et al., 2014; Wen et al., 2015; Liu and Lane, 2016; Mrkši ́c et al., 2017; Wen et al., 2017; Nouri and Hosseini-Asl, 2018; Heck et al., 2020; Chen et al., 2020).”[eval9_02_luchen_oa/E04]
+
+- 《A General Survey on Attention Mechanisms in Deep Learning》中的背景提及依据：“In [69], multidimensional attention is used to extend graph attention networks for dialogue state tracking.”[eval9_02_luchen_oa/E05]
+
+- 《A Simple Language Model for Task-Oriented Dialogue》中的背景提及依据：“We compare to TRADE [53], DSTQA [64], DST-Picklist [59], SST [8], and TripPy [19].”[eval9_02_luchen_oa/E06]
+
+后续论文原文依据不足，不推断其采用、扩展或评价。[eval9_02_luchen_oa/E04, eval9_02_luchen_oa/E05, eval9_02_luchen_oa/E06]
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+
+- 《Adding Chit-Chat to Enhance Task-Oriented Dialogues》署名作者中有 Claire Cardie（AAAI Fellow（2024））；署名不等于个人表态。[eval9_02_luchen_oa/E04] 头衔来源：https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/
+
+
+**GitHub 调查**
+
+状态：not_checked · 调查时间：未记录 · 星数阈值：100 · 检查 README：0。disabled stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。
+
+检索式：
+
+
+
+
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+
+
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+| E04 | Adding Chit-Chat to Enhance Task-Oriented Dialogues（2021） | 背景提及 | Chen et al., 2020仅作为任务型对话系统各组件相关工作的并列引用出现，无实质方法使用或评价。 |
+| E05 | A General Survey on Attention Mechanisms in Deep Learning（2021） | 背景提及 | 该句仅在综述中对[69]的方法作背景性归类描述，未表明引用论文采用、改造或评价目标论文方法。 |
+| E06 | A Simple Language Model for Task-Oriented Dialogue（2020） | 背景提及 | 上下文仅将 SST 列为 Table 1 的对比基线之一，未给出采用其方法、正面或负面评价的具体表述，仅随后的泛化陈述对比了有无双向编码器与额外监督，故按背景性/基线提及处理。 |
+
+
+
+
+
+### W03 ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought
+
+- 作者：Hanchong Zhang, Ruisheng Cao, Lu Chen, Hongshen Xu, Kai Yu
+- 发表：EMNLP 2023
+- 被引：137
+- 作者角色：第 3 / 5 位；参与论文；通讯作者：未核实；作者列表第 3 位，共 5 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。
+- 核查统计：候选 3 篇；取得全文 3 篇；正向证据 0 条；过滤 2 条；未确认 1 条。
+
+**贡献、后续用途与适用条件**
+
+本次归档摘要没有可直接摘录的贡献声明，不从标题推断。 [eval9_02_luchen_oa/representative_works.json#ff3dbed244fc5f1787a9f92a6b91be27855d4adc/abstract]
+
+- 《Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows》中的背景提及依据：“LLM-prompting methods (Dong et al., 2023; Wang et al., 2023a; Zhang et al., 2023; Talaei et al., 2024; Pourreza & Rafiei, 2024; Gao et al., 2024) have achieved strong performance on previous benchmarks.”[eval9_02_luchen_oa/E07]
+
+- 《A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?》中的背景提及依据：“ACT-SQL [69] 2023 - ✓ - ✓ Decoder-Only Sequential Encoding - CoT Greedy Search - - - -”[eval9_02_luchen_oa/E08]
+
+后续论文原文依据不足，不推断其采用、扩展或评价。[eval9_02_luchen_oa/E07, eval9_02_luchen_oa/E08, eval9_02_luchen_oa/E09]
+
+上述结论仅限原句描述的任务与条件；未明示的适用范围、性能提升或推广效果不予推断。
+
+**引用者头衔核验**
+没有可验证的署名者头衔，不据此推定个人评价。
+
+**GitHub 调查**
+
+状态：not_checked · 调查时间：未记录 · 星数阈值：100 · 检查 README：0。disabled stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。
+
+检索式：
+
+
+
+
+本次未在该代表作的可核查引用中识别出正向实质证据。
+
+
+
+**经正文核查后过滤**
+
+| 证据 | 引用论文 | 性质 | 判定说明 |
+|---|---|---|---|
+| E07 | Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows（2025） | 背景提及 | 目标论文仅作为一组 LLM-prompting 方法文献之一被列举，未对其方法做实质描述、评价或采用说明，属背景性提及。 |
+| E08 | A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?（2025） | 背景提及 | 上下文仅为综述性对比表格中对ACT-SQL的条目化属性罗列（Decoder-Only、CoT、Greedy Search等），无任何采用、扩展或评价性表述。 |
+
+
+
+**未能确认用途**
+
+| 证据 | 引用论文 | 状态 | 原因 |
+|---|---|---|---|
+| E09 | A Survey on Employing Large Language Models for Text-to-SQL Tasks（2025） | VERIFIED_FULLTEXT | 模型判定为用途未知：上下文仅用参考文献编号并列提及若干工作，未给出目标论文与编号的对应关系，也未描述目标论文的具体方法或评价，无法判断引用性质。 |
+
+
+
+
+
+## 五、覆盖统计
+
+| 指标 | 数值 |
+|---|---|
+| 代表作数 | 3 |
+| 有引用记录的代表作 | 3 |
+| 检索到的候选引用（原始 / 去重后 / 最终核查） | 240 / 232 / 9 |
+| 尝试获取全文 | 9 |
+| 成功获取全文 | 9 |
+| 成功解析全文 | 9 |
+| 定位到引用语境 | 9 |
+| 完成分类 | 9 |
+| 正向证据 | 0 |
+| 过滤（数据复用/背景/负向） | 8 |
+| 全文缺失导致未知 | 0 |
+| 超出全文预算未核查 | 0 |
+| 引文回查失败 | 0 |
+
+失败来源统计：{}
+
+## 六、Agent 自主决策记录
+
+| 时间 | 步骤 | 动作 | 触发 | 结果 |
+|---|---|---|---|---|
+| 2026-12-17T10:52:50+08:00 | RESOLVE_SCHOLAR | USE_REGISTRY | 输入学者：陈露；机构：上海交通大学 | resolved；机构归一化为 Shanghai Jiao Tong University（alias，1.0） |
+| 2026-12-17T10:52:50+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:54+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:55+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:52:56+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:00+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:01+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:04+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:10+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | SELECT_WORKS | SELECT_TOP_N | 时间范围 2015-2026 | 选中 3 篇代表作 |
+| 2026-12-17T10:53:20+08:00 | EXTERNAL_IMPACT | CHECK_GITHUB |  | not_checked |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | TRACK_CITATIONS | QUERY_CITATIONS | 目标论文：SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research | 来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 78 条，选中 3 条 |
+| 2026-12-17T10:53:20+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 1 / 核查 6 |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:20+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（134 字符） | 扩展至 595 字符 |
+| 2026-12-17T10:53:22+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:22+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 1 / 核查 12 |
+| 2026-12-17T10:53:22+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:22+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:25+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:25+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 1 / 核查 9 |
+| 2026-12-17T10:53:25+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:25+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:28+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:28+08:00 | EXTERNAL_IMPACT | CHECK_GITHUB |  | not_checked |
+| 2026-12-17T10:53:28+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:30+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:31+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:31+08:00 | TRACK_CITATIONS | QUERY_CITATIONS | 目标论文：Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks | 来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 74 条，选中 3 条 |
+| 2026-12-17T10:53:31+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 1 / 核查 9 |
+| 2026-12-17T10:53:32+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:33+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:39+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:39+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 2 |
+| 2026-12-17T10:53:39+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:40+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:40+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（107 字符） | 扩展至 667 字符 |
+| 2026-12-17T10:53:44+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:44+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 4 |
+| 2026-12-17T10:53:44+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:44+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:44+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（82 字符） | 扩展至 738 字符 |
+| 2026-12-17T10:53:47+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:47+08:00 | EXTERNAL_IMPACT | CHECK_GITHUB |  | not_checked |
+| 2026-12-17T10:53:47+08:00 | SOURCE_REQUEST | CACHE_HIT |  | local_cache |
+| 2026-12-17T10:53:47+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:48+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:48+08:00 | TRACK_CITATIONS | QUERY_CITATIONS | 目标论文：ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought | 来源 {'semanticscholar': 40, 'openalex': 40}；原始 80 条，去重后 80 条，选中 3 条 |
+| 2026-12-17T10:53:48+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 15 |
+| 2026-12-17T10:53:48+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:49+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:51+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:51+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 6 |
+| 2026-12-17T10:53:51+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:52+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:54+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:54+08:00 | VERIFY_AUTHOR | VERIFY_AUTHOR |  | 已核实 0 / 核查 2 |
+| 2026-12-17T10:53:54+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:54+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:54+08:00 | LOCATE_CONTEXT | EXPAND_CONTEXT | 引用上下文过短（84 字符） | 扩展至 659 字符 |
+| 2026-12-17T10:53:57+08:00 | SOURCE_REQUEST | HTTP_ATTEMPT |  | http_response |
+| 2026-12-17T10:53:57+08:00 | STOP | STOP | 预算内的代表作与候选引用已处理完毕 | 共生成 9 条证据 |
+
+
+## 七、局限与未知
+
+- 时间范围内署名论文 82 篇；其中 22 篇有 arXiv 版本，全部纳入被引补全；另取 20 篇非 arXiv 论文按预筛分补全。
+- 类型平衡规则：综述与基准/数据集类论文各最多保留 1 篇，其余名额优先给方法类论文，避免代表作全部由综述或榜单占据。
+- 代表作排序规则：被引次数优先，其次会议/期刊层级与年份。
+- 本次共有 0 篇候选引用因全文不可得标记为未知，未计入正向证据。
+- 正向证据 0 条，按主分类统计，且限定在已核查全文、定位到语境并引文回查通过的材料内。
+- Semantic Scholar 的引用列表与开放获取链接存在覆盖偏差，可能遗漏部分引用。
+
+- 未被本次实际取得并解析的材料，不纳入结论范围。
+- 全文缺失与“读过正文确认无正向引用”严格区分；前者标记为未知。
+- 引用者名单中的知名学者只作为候选提示，未取得个人显性评价证据时不表述为“该学者评价了目标论文”。
+- 预印本与正式版按 DOI / arXiv ID / 标题去重，同一论文的多处引用不重复计为多份独立支持。
+
+## 附录：证据表
+
+完整字段见同目录 `evidence.csv` 与 `evidence.json`。每条证据均可通过 `source_url` 与 `citation_context` 回查原文。

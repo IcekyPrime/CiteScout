@@ -1,0 +1,760 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W4406800520",
+    "target_title": "The rise and potential of large language model based agents: a survey",
+    "citing_paper_id": "W4411403346",
+    "citing_title": "A Comprehensive Overview of Large Language Models",
+    "citing_authors": [
+      "Humza Naveed",
+      "Asad Ullah Khan",
+      "Shi Qiu",
+      "Muhammad Saqib",
+      "Saeed Anwar",
+      "Muhammad Usman",
+      "Naveed Akhtar",
+      "Nick M. Barnes",
+      "Ajmal Saeed Mian"
+    ],
+    "citing_year": 2025,
+    "citation_context": "LLMs have been incorporated in web agents [166, 167], coding agents [229], tool agents [27, 223], embodied agents [26], and conversational agents [195], requiring minimal to no fine-tuning\". Below we summarize the research in LLMs-based autonomous agents. For a more detailed discussion, please refer to [230, 231]. LLMs Steering Autonomous Agents: LLMs are the cognitive controllers of the autonomous agents. They generate plans, reason about tasks, incorporate memory to complete tasks, and adapt the outline depending on the feedback from the environment.",
+    "context_position": "p.20",
+    "source_url": "https://arxiv.org/pdf/2307.06435",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Humza Naveed",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5072548276",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Asad Ullah Khan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100412513",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shi Qiu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100736298",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Muhammad Saqib",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102912673",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Saeed Anwar",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5084633048",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Muhammad Usman",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5003364006",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Naveed Akhtar",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5069697936",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Nick M. Barnes",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5072837153",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ajmal Saeed Mian",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5089986388",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "For a more detailed discussion, please refer to [230, 231].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.7,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将目标论文所在文献作为进一步阅读的综述性引用，未描述采用其方法、数据或作出实质评价，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W4406800520",
+    "target_title": "The rise and potential of large language model based agents: a survey",
+    "citing_paper_id": "W7125135101",
+    "citing_title": "A Survey on Large Language Models for Code Generation",
+    "citing_authors": [
+      "Juyong Jiang",
+      "Fan Wang",
+      "Jiasi Shen",
+      "Sungju Kim",
+      "Sunghun Kim"
+    ],
+    "citing_year": 2026,
+    "citation_context": "5.9 Autonomous Coding Agents The advent of LLMs has marked the beginning of a new era of potential pathways toward artificial general intelligence (AGI), capturing significant attention in both academia and industry [108, 261, 279, 284].",
+    "context_position": "p.37",
+    "source_url": "https://arxiv.org/pdf/2406.00515",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Juyong Jiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5007147042",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fan Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5123508202",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiasi Shen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5024117197",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sungju Kim",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5123523883",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sunghun Kim",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100695700",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "The advent of LLMs has marked the beginning of a new era of potential pathways toward artificial general intelligence (AGI), capturing significant attention in both academia and industry [108, 261, 279, 284].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.92,
+    "decision_note": "模型判定为用途未知：上下文只出现编号引用且未说明目标论文对应哪一编号，无法确认目标论文是否被引用及其引用性质。",
+    "llm_reasoning": "上下文只出现编号引用且未说明目标论文对应哪一编号，无法确认目标论文是否被引用及其引用性质。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W4406800520",
+    "target_title": "The rise and potential of large language model based agents: a survey",
+    "citing_paper_id": "W4411449940",
+    "citing_title": "Demystifying LLM-Based Software Engineering Agents",
+    "citing_authors": [
+      "Chunqiu Steven Xia",
+      "Yinlin Deng",
+      "Soren Dunn",
+      "Lingming Zhang"
+    ],
+    "citing_year": 2025,
+    "citation_context": "2 Background and Related Work 2.1 Agent-based Software Engineering With the emergence and popularity of agent-based frameworks [92], recently researchers and industry practitioners have begun developing agent-based approaches to solve 3 software engineering tasks.",
+    "context_position": "引用标记位于 p.3；短引页码未确认",
+    "source_url": "https://arxiv.org/pdf/2407.01489",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Chunqiu Steven Xia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5075857263",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yinlin Deng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5053846423",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lingming Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5043546718",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "With the emergence and popularity of agent-based frameworks [92], recently researchers and industry practitioners have begun developing agent-based approaches to solve 3 software engineering tasks.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "目标论文（引自 [92]）仅作为展示基于智能体的框架兴起与流行的通用背景引用出现，上下文未说明其方法、数据或评价。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W2980708516",
+    "target_title": "How to Fine-Tune BERT for Text Classification?",
+    "citing_paper_id": "W3017961061",
+    "citing_title": "Don’t Stop Pretraining: Adapt Language Models to Domains and Tasks",
+    "citing_authors": [
+      "Suchin Gururangan",
+      "Ana Marasović",
+      "Swabha Swayamdipta",
+      "Kyle Lo",
+      "Iz Beltagy",
+      "Doug Downey",
+      "Noah A. Smith"
+    ],
+    "citing_year": 2020,
+    "citation_context": "In contrast, our work explores multiple domains, and is arguably more cost effective, since we continue pretraining an already powerful LM. Task-adaptive pretraining Continued pretraining of a LM on the unlabeled data of a given task (TAPT) has been show to be beneficial for endtask performance (e.g. in Howard and Ruder, 2018; Phang et al., 2018; Sun et al., 2019). In the presence of domain shift between train and test data distributions of the same task, domain-adaptive pretraining (DAPT) is sometimes used to describe what we term TAPT (Logeswaran et al., 2019; Han and Eisenstein, 2019). Related approaches include language modeling as an auxiliary objective to task classifier fine-tuning (Chronopoulou et al., 2019; Radford et al., 2018) or consider simple syntactic structure of the input while adapting to task-specific 5In contrast, Peters et al.",
+    "context_position": "p.8, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2004.10964",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "POSITIVE_ASSESSMENT",
+    "citation_types": [
+      "POSITIVE_ASSESSMENT",
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "POSITIVE",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Suchin Gururangan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5075783850",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ana Marasović",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5087098432",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Swabha Swayamdipta",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5076880940",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kyle Lo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5066588555",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Iz Beltagy",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5090038537",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Doug Downey",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5043450042",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Noah A. Smith",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5088517824",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Continued pretraining of a LM on the unlabeled data of a given task (TAPT) has been show to be beneficial for endtask performance (e.g. in Howard and Ruder, 2018; Phang et al., 2018; Sun et al., 2019).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.72,
+    "decision_note": "",
+    "llm_reasoning": "上下文将 Sun et al., 2019 列为 TAPT/持续预训练对下游任务性能有益的例证，属于正面评价性引用，但未明确采用其具体方法。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W2980708516",
+    "target_title": "How to Fine-Tune BERT for Text Classification?",
+    "citing_paper_id": "W3156333129",
+    "citing_title": "Deep Learning--based Text Classification: A Comprehensive Review",
+    "citing_authors": [
+      "Shervin Minaee",
+      "Nal Kalchbrenner",
+      "Erik Cambria",
+      "Narjes Nikzad-Khasmakhi",
+      "Meysam Asgari-Chenaghlu",
+      "Jianfeng Gao"
+    ],
+    "citing_year": 2021,
+    "citation_context": "Method IMDB SST-2 Amazon-2 Amazon-5 Yelp-2 Yelp-5 Naive Bayes [43] - 81.80 - - - - LDA [214] 67.40 - - - - - BoW+SVM [31] 87.80 - - - - - tf.Δ idf [215] 88.10 - - - - - Char-level CNN [50] - - 94.49 59.46 95.12 62.05 Deep Pyramid CNN [49] - 84.46 96.68 65.82 97.36 69.40 ULMFiT [216] 95.40 - - - 97.84 70.02 BLSTM-2DCNN [40] - 89.50 - - - - Neural Semantic Encoder [95] - 89.70 - - - - BCN+Char+CoVe [217] 91.80 90.30 - - - - GLUE ELMo baseline [22] - 90.40 - - - - BERT ELMo baseline [7] - 90.40 - - - - CCCapsNet [76] - - 94.96 60.95 96.48 65.85 Virtual adversarial training [173] 94.10 - - - - - Block-sparse LSTM [218] 94.99 93.20 - - 96.73 BERT-base [7, 154] 95.63 93.50 96.04 61.60 98.08 70.58 BERT-large [7, 154] 95.79 94.9 96.07 62.20 98.19 71.38 ALBERT [147] - 95.20 - - - - Multi-Task DNN [23] 83.20 95.60 - - - - Snorkel MeTaL [219] - 96.20 - - - - BERT Finetune + UDA [220] 95.80 96.50 62.88 97.95 62.92 RoBERTa (+additional data) [146] - 96.40 - - - - XLNet-Large (ensemble) [156] 96.21 96.80 97.60 67.74 98.45 72.20 Modeling Commonsense Knowledge.",
+    "context_position": "p.27, §Method",
+    "source_url": "https://arxiv.org/pdf/2004.03705",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Shervin Minaee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5017101039",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Nal Kalchbrenner",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5059729571",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Erik Cambria",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100752356",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Narjes Nikzad-Khasmakhi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5084161457",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Meysam Asgari-Chenaghlu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5082152327",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jianfeng Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5114910293",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "BERT-base [7, 154] 95.63 93.50 96.04 61.60 98.08 70.58 BERT-large [7, 154] 95.79 94.9 96.07 62.20 98.19 71.38",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.2,
+    "decision_note": "模型判定为用途未知：上下文仅给出带编号的准确率表格，无法确认编号 [154] 是否对应目标论文，也无目标论文标题或作者的显式提及，故不能判断引用方式。",
+    "llm_reasoning": "上下文仅给出带编号的准确率表格，无法确认编号 [154] 是否对应目标论文，也无目标论文标题或作者的显式提及，故不能判断引用方式。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W2980708516",
+    "target_title": "How to Fine-Tune BERT for Text Classification?",
+    "citing_paper_id": "W3016473712",
+    "citing_title": "MPNet: Masked and Permuted Pre-training for Language Understanding",
+    "citing_authors": [
+      "Kaitao Song",
+      "Xu Tan",
+      "Tao Qin",
+      "Jianfeng Lu",
+      "Tie‐Yan Liu"
+    ],
+    "citing_year": 2020,
+    "citation_context": "• If removing both permutation and output dependency, MPNet degenerates to MLM, and its accuracy drops by 0.5-3.7 points, demonstrating the advantage of MPNet over MLM. 7The results of BERT are from the RACE leaderboard (http://www.qizhexie.com/data/RACE_ leaderboard.html) and the results of XLNet are obtained from the original paper [5]. 8The result of BERT is from [32] and the result of XLNet is ran by ourselves with only PLM pre-training objective in Transformer. 8 4 Conclusion In this paper, we proposed MPNet, a novel pre-training method that addresses the problems of MLM in BERT and PLM in XLNet. MPNet leverages the dependency among the predicted tokens through permuted language modeling and makes the model to see auxiliary position information to reduce the discrepancy between pre-training and fine-tuning.",
+    "context_position": "p.8",
+    "source_url": "https://arxiv.org/pdf/2004.09297",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Kaitao Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5028035527",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xu Tan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5018286848",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tao Qin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5020025718",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jianfeng Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5037595310",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tie‐Yan Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5115592065",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "8The result of BERT is from [32] and the result of XLNet is ran by ourselves with only PLM pre-training objective in Transformer.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.86,
+    "decision_note": "模型判定为用途未知：上下文仅出现编号[32]，未说明其是否为目标论文，且无实质描述，无法判断引用关系。",
+    "llm_reasoning": "上下文仅出现编号[32]，未说明其是否为目标论文，且无实质描述，无法判断引用关系。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W3171649327",
+    "target_title": "A survey of transformers",
+    "citing_paper_id": "W4378838672",
+    "citing_title": "Transfer learning enables predictions in network biology",
+    "citing_authors": [
+      "Christina V. Theodoris",
+      "Ling Xiao",
+      "Anant Chopra",
+      "Mark D. Chaffin",
+      "Zeina Reda Al Sayed",
+      "Matthew C. Hill",
+      "Helene Mantineo",
+      "Elizabeth M. Brydon",
+      "Zexian Zeng",
+      "X. Shirley Liu",
+      "Patrick T. Ellinor"
+    ],
+    "citing_year": 2023,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Christina V. Theodoris",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5020538019",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ling Xiao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5111643524",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Anant Chopra",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5038484024",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mark D. Chaffin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5066653824",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zeina Reda Al Sayed",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5061249762",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Matthew C. Hill",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5011247610",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Helene Mantineo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5092055333",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Elizabeth M. Brydon",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5086244647",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zexian Zeng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5079301959",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "X. Shirley Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5045575546",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Patrick T. Ellinor",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5069822855",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W3171649327",
+    "target_title": "A survey of transformers",
+    "citing_paper_id": "W4362603432",
+    "citing_title": "Transformers in medical imaging: A survey",
+    "citing_authors": [
+      "Fahad Shamshad",
+      "Salman Khan",
+      "Syed Waqas Zamir",
+      "Muhammad Haris Khan",
+      "Munawar Hayat",
+      "Fahad Shahbaz Khan",
+      "Huazhu Fu"
+    ],
+    "citing_year": 2023,
+    "citation_context": "We highlight the working principle of ViT in a step-by-step manner in Algorithm 1 for medical image classification. Below, we briefly describe the core components behind the success of ViTs that are self-attention and multi-head selfattention. For a more in-depth analysis of numerous ViT architectures and applications, we refer interesting readers to the recent relevant survey papers [23], [81]-[84]. 2.3.1 Self-Attention The success of the Transformer models has been widely attributed to the self-attention (SA) mechanism due to its ability to model long-range dependencies. The key idea behind the SA mechanism is to learn self-alignment, that is, to determine the relative importance of a single token (patch embedding) with respect to all other tokens in the sequence [80].",
+    "context_position": "p.4",
+    "source_url": "https://arxiv.org/pdf/2201.09873",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Fahad Shamshad",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5033921097",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Salman Khan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5107886806",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Syed Waqas Zamir",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5060899114",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Muhammad Haris Khan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5032830353",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Munawar Hayat",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5041437150",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fahad Shahbaz Khan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100760570",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Huazhu Fu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5010970485",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "For a more in-depth analysis of numerous ViT architectures and applications, we refer interesting readers to the recent relevant survey papers [23], [81]-[84].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.72,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将目标论文作为相关综述之一推荐给读者深入阅读，未采用其方法，也无显式正面或负面评价，属背景性引用。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W3171649327",
+    "target_title": "A survey of transformers",
+    "citing_paper_id": "W4376226279",
+    "citing_title": "Multimodal Learning With Transformers: A Survey",
+    "citing_authors": [
+      "Peng Xu",
+      "Xiatian Zhu",
+      "David Andrew Clifton"
+    ],
+    "citing_year": 2023,
+    "citation_context": "Several surveys dedicated to Transformers have been recently introduced, with a range of emphases including general Transformers [48], efficient designs [49], visualization [50], computer vision tasks [51], [52], [53], [54], medical imaging [55], video tasks [56], and vision language pretraining [57].",
+    "context_position": "p.2",
+    "source_url": "https://arxiv.org/pdf/2206.06488",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Peng Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101929475",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiatian Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5028643592",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "David Andrew Clifton",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5040302008",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Several surveys dedicated to Transformers have been recently introduced, with a range of emphases including general Transformers [48], efficient designs [49], visualization [50]",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将[48]列为“general Transformers”综述类文献之一，与目标论文的综述标题对应，但未作评价、比较或采用，属相关工作罗列式背景引用。"
+  }
+]

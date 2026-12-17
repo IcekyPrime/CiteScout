@@ -1,0 +1,776 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W4385763767",
+    "target_title": "Transformers in Time Series: A Survey",
+    "citing_paper_id": "919b450d6c32ddc9b73a3d1f7e0ac90c32ba0d5f",
+    "citing_title": "A Comprehensive Survey of Time Series Forecasting: Concepts, Challenges, and Future Directions",
+    "citing_authors": [
+      "Ming-Yue Cheng",
+      "Zhi-Ding Liu",
+      "Xiao-Yu Tao",
+      "Qi Liu",
+      "Jin-Tao Zhang",
+      "Ting-Yue Pan",
+      "Shi-Long Zhang",
+      "Pan-Jing He",
+      "Xiao-Han Zhang",
+      "Dao-Yu Wang",
+      "Jia-Hao Wang",
+      "En-Hong Chen"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Ming-Yue Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1491233507",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhi-Ding Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2163529740",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiao-Yu Tao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2292159848",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qi Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2244576915",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jin-Tao Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2424919881",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ting-Yue Pan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2289995467",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shi-Long Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2365252808",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Pan-Jing He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2392219880",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiao-Han Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2392448345",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dao-Yu Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2322524150",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Hao Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2332302283",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "En-Hong Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2267532238",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W4385763767",
+    "target_title": "Transformers in Time Series: A Survey",
+    "citing_paper_id": "7ed99fd78adb39da51a1ed70d3ec1a820cff3399",
+    "citing_title": "Statistical characterization and diagnosis of Sahelian meteorological time series (Burkina Faso, 19812021): Methodological implications for missing data imputation",
+    "citing_authors": [
+      "Zamantakonè Ki Guillaume",
+      "Gandema Soumaïla",
+      "Compaoré Charouna",
+      "Dabilgou François",
+      "Bawindsom Kébré Marcel"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Recurrent neural network architectures (Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU)) or multivariate non-parametric approaches (MissForest) have demonstrated recognized capabilities for capturing complex interactions and deep temporal dependencies (Stekhoven and Bühlmann, 2012; Wang et al., 2022; Wen et al., 2022).",
+    "context_position": "p.2, §Introduction",
+    "source_url": "https://academicjournals.org/journal/AJEST/article-full-text-pdf/B12F04875222",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Zamantakonè Ki Guillaume",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2591123790",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Gandema Soumaïla",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2533839254",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Compaoré Charouna",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2591121456",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dabilgou François",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2591122032",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bawindsom Kébré Marcel",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2591113261",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "have demonstrated recognized capabilities for capturing complex interactions and deep temporal dependencies (Stekhoven and Bühlmann, 2012; Wang et al., 2022; Wen et al., 2022)",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.75,
+    "decision_note": "",
+    "llm_reasoning": "Wen et al. 仅作为一组并列引用之一出现在关于RNN/深度学习具备捕捉复杂交互与时间依赖能力的背景性陈述中，未涉及目标论文的Transformer综述内容，也无采用、扩展或评价性描述。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W4385763767",
+    "target_title": "Transformers in Time Series: A Survey",
+    "citing_paper_id": "3534581708c5c5d67f27d4e4f8ddfe1e57c080b7",
+    "citing_title": "An Assignment-Based Framework for Evaluating Model-Update Inversion in Federated Time-Series Forecasting",
+    "citing_authors": [
+      "Jia-Yin Hu",
+      "Yun-Ruo Zhang",
+      "Wei Yu",
+      "Wang-Yang Wu",
+      "Chao Zhu",
+      "Lvchun Wang",
+      "Ping Chen"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jia-Yin Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2279024171",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yun-Ruo Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2188020279",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wei Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2383006535",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wang-Yang Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2597791247",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chao Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2597807593",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lvchun Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2342879523",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ping Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2597864267",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W3174873843",
+    "target_title": "R3Det: Refined Single-Stage Detector with Feature Refinement for Rotating Object",
+    "citing_paper_id": "00972a5690c50e8ae18b74e3d40c319d4c3191c1",
+    "citing_title": "Gradient-Guided Orientation Learning for Weakly Supervised Oriented Object Detection",
+    "citing_authors": [
+      "Jun-Yong Jang",
+      "Juheon Park",
+      "Minyoung Jeon",
+      "Jaehyup Lee"
+    ],
+    "citing_year": 2026,
+    "citation_context": "RBox-supervised Oriented Object Detection Early oriented object detection (OOD) methods extended conventional object detectors to predict rotated bounding boxes (RBoxes), including Rotated RetinaNet [11], Rotated FCOS [18], RoI Transformer [4], Gliding Vertex [22], Oriented R-CNN [21], and Oriented RepPoints [10]. Subsequent studies have further improved orientation modeling and localization quality. R3Det [23] employs progressive regression with feature reconstruction, S2A-Net [6] aligns 2 features according to object orientations, and ReDet [7] introduces rotation-equivariant representations. In addition, Gaussian-based formulations such as GWD [24], KLD [25], and KFIoU [28] alleviate the angle boundary discontinuity problem through alternative box representations and loss functions. Despite these advances, most OOD methods rely on fully annotated RBoxes, which are considerably more expensive to obtain than horizontal annotations.",
+    "context_position": "引用标记位于 p.2, §Related Work；短引页码未确认",
+    "source_url": "https://arxiv.org/pdf/2611.04616",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jun-Yong Jang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2526110711",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Juheon Park",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2389975090",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Minyoung Jeon",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2389733679",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jaehyup Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2108806378",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "R3Det [23] employs progressive regression with feature reconstruction, S2A-Net [6] aligns 2 features according to object orientations, and ReDet [7] introduces rotation-equivariant representations.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.88,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅在相关工作综述中概述R3Det采用渐进回归与特征重建，属背景性提及，未采用其方法、也未给出具体评价或指出局限。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W3174873843",
+    "target_title": "R3Det: Refined Single-Stage Detector with Feature Refinement for Rotating Object",
+    "citing_paper_id": "a986c28ba744db455438e7c7a6501e3daad2f322",
+    "citing_title": "DSRCNet: Dense semantic supervision and spatial calibration for remote sensing object detection",
+    "citing_authors": [
+      "Xun An",
+      "Yue-Xian Dong",
+      "Hai-Yan Li",
+      "Fu-Hua Ge",
+      "Hong-Song Li",
+      "Jun-Dong Yang",
+      "Peng-Fei Yu"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xun An",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2529420394",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yue-Xian Dong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2458983583",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hai-Yan Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2188591943",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fu-Hua Ge",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/9119271",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Song Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2261894963",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jun-Dong Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2468218651",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peng-Fei Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/47576230",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W3174873843",
+    "target_title": "R3Det: Refined Single-Stage Detector with Feature Refinement for Rotating Object",
+    "citing_paper_id": "80f541a3565dfeac9847ffa8fcda843a7d7f6304",
+    "citing_title": "Rotation-Equivariant Feature Learning and Dual-Head Decoupling for Oriented Remote Sensing Object Detection",
+    "citing_authors": [
+      "Xue Zhang",
+      "Yan-Xia Wu",
+      "Dan Lin",
+      "Guo-Yin Zhang",
+      "Chang-Ting Shi",
+      "Xue-Heng Sun"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xue Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2280516395",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yan-Xia Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/48607553",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dan Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2116442505",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guo-Yin Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2248216651",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chang-Ting Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2113917067",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xue-Heng Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2524832304",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W2991359031",
+    "target_title": "SCRDet: Towards More Robust Detection for Small, Cluttered and Rotated Objects",
+    "citing_paper_id": "335d0cd846e8c91c0802ddb5c5f1f484420f50e9",
+    "citing_title": "Gliding Vertex on the Horizontal Bounding Box for Multi-Oriented Object Detection",
+    "citing_authors": [
+      "Yong-Chao Xu",
+      "Mingtao Fu",
+      "Qi-Meng Wang",
+      "Yukang Wang",
+      "Kai Chen",
+      "Guisong Xia",
+      "Xiang Bai"
+    ],
+    "citing_year": 2019,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://arxiv.org/pdf/1911.09358",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yong-Chao Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/9510649",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mingtao Fu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/94287938",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qi-Meng Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2154492927",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yukang Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2115942506",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kai Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/72387933",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guisong Xia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51280933",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiang Bai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145905113",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W2991359031",
+    "target_title": "SCRDet: Towards More Robust Detection for Small, Cluttered and Rotated Objects",
+    "citing_paper_id": "2dd479af74395f5731db202934c9cb02fae6e97b",
+    "citing_title": "Object Detection in Optical Remote Sensing Images: A Survey and A New Benchmark",
+    "citing_authors": [
+      "Ke Li",
+      "G. Wan",
+      "Gong Cheng",
+      "L. Meng",
+      "Jun-Wei Han"
+    ],
+    "citing_year": 2019,
+    "citation_context": "In order to further enhance the detection accuracy and speed, a few research works extend the framework of Faster R‐ CNN to the earth observation community (Deng et al., 2017; Guo et al., 2018; Han et al., 2017b; Li et al., 2018; Tang et al., 2017b; Xu et al., 2017; Yang et al., 2018a; Yang et al., 2017; Yao et al., 2017; Zhong et al., 2018).",
+    "context_position": "p.9",
+    "source_url": "https://arxiv.org/pdf/1909.00133",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Ke Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2149140483",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "G. Wan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2317460",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Gong Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2152127024",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "L. Meng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/41070792",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jun-Wei Han",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/7181955",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "a few research works extend the framework of Faster R‐ CNN to the earth observation community (Deng et al., 2017; Guo et al., 2018; Han et al., 2017b; Li et al., 2018; Tang et al., 2017b",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.5,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为一组并列文献之一出现在“将Faster R-CNN框架扩展到对地观测领域”的综述性罗列中，无任何针对该文的实质描述或评价（且文中标注为 Yang et al., 2018a，与目标论文年份略有出入），故按规则判为背景性提及。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W2991359031",
+    "target_title": "SCRDet: Towards More Robust Detection for Small, Cluttered and Rotated Objects",
+    "citing_paper_id": "f3312193b8adfeaf84bbce98500bbce30daafad5",
+    "citing_title": "Attention Mask R-CNN for Ship Detection and Segmentation From Remote Sensing Images",
+    "citing_authors": [
+      "Xuan Nie",
+      "Meng-Yang Duan",
+      "Haoxuan Ding",
+      "Bing-Liang Hu",
+      "Edward K. Wong"
+    ],
+    "citing_year": 2020,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08951182.pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xuan Nie",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145454349",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Meng-Yang Duan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1490776226",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haoxuan Ding",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1452350974",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bing-Liang Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2086020",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Edward K. Wong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/3314902",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  }
+]

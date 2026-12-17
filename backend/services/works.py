@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+import time
 from typing import Any
 
 from backend.providers import ProviderError, SemanticScholar
@@ -43,7 +44,38 @@ def venue_tier(venue: str) -> int:
     return 1
 
 
-def compute_role(authors: list[str], names: set[str]) -> AuthorRole:
+_VENUE_PDF_PAGE = re.compile(
+    rf"(?:{'|'.join(map(re.escape, VENUE_TIERS))})\s+(?:19|20)[0-9]{{2}}\s+PDF\s+p\.\s*[1-9][0-9]*",
+    re.IGNORECASE | re.ASCII,
+)
+_ACL_PAPER_URL = re.compile(
+    r"https://aclanthology\.org/(?:[0-9]{4}\.[a-z0-9-]+\.[1-9][0-9]*|[A-Z][0-9]{2}-[0-9]{4})"
+    r"(?:/|\.pdf(?:#page=[1-9][0-9]*)?)?", re.ASCII,
+)
+
+
+def _explicit_corresponding(paper: dict | None, names: set[str]) -> tuple[bool, str]:
+    """只有明确指明目标学者且附带正式版本来源时才认定为通讯作者。"""
+    if not paper:
+        return False, ""
+    values = paper.get("corresponding_authors") or []
+    if isinstance(values, str):
+        values = [values]
+    matched = [v for v in values if v and norm_key(v) in names]
+    if not matched:
+        if paper.get("is_corresponding_author") is True:
+            return False, " 论文数据仅有布尔通讯作者标记，未指明对应作者与正式版本来源，按未核实处理。"
+        return False, ""
+    source = paper.get("corresponding_author_source") or paper.get("corresponding_author_evidence")
+    source = source.strip() if isinstance(source, str) else ""
+    if not source:
+        return False, " 论文数据列出通讯作者但缺少正式版本来源，按未核实处理。"
+    if not (_VENUE_PDF_PAGE.fullmatch(source) or _ACL_PAPER_URL.fullmatch(source)):
+        return False, " 论文数据列出通讯作者但无可追溯的正式版本引文，按未核实处理。"
+    return True, f" 论文数据标注通讯作者（来源：{source}）。"
+
+
+def compute_role(authors: list[str], names: set[str], paper: dict | None = None) -> AuthorRole:
     normalized = [norm_key(a) for a in authors]
     idx = None
     for i, a in enumerate(normalized):
@@ -54,21 +86,33 @@ def compute_role(authors: list[str], names: set[str]) -> AuthorRole:
         return AuthorRole(
             author_position=None,
             total_authors=len(authors),
-            author_role_evidence="未在作者列表中匹配到目标学者，需人工核验。",
+            role_tier="unverified",
+            author_role_evidence="未在作者列表中匹配到目标学者，角色分档为署名待核，需人工核验。",
         )
     pos = idx + 1
+    explicit_corresponding, corresponding_note = _explicit_corresponding(paper, names)
+    if idx == 0:
+        role_tier = "core_first"
+        role_note = "第一作者，角色分档为核心代表作（第一作者）。"
+    elif explicit_corresponding:
+        role_tier = "corresponding"
+        role_note = "论文数据明确标注通讯作者，角色分档为通讯代表作。"
+    else:
+        role_tier = "participant"
+        role_note = "未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    source = (paper or {}).get("source_url") or "X-LANCE 官方论文数据"
     evidence = (
-        f"作者列表第 {pos} 位，共 {len(authors)} 位；来源：X-LANCE 官方论文数据。"
-        "通讯作者标记需在论文首页或脚注中单独核验。"
+        f"作者列表第 {pos} 位，共 {len(authors)} 位；来源：{source}。{role_note}{corresponding_note}"
     )
     if idx == len(authors) - 1 and len(authors) > 1:
-        evidence += " 该文为末位作者，通常对应通讯作者，但元数据未直接标注。"
+        evidence += " 该文为末位作者；末位署名本身不能证明通讯作者或课题主导身份，需以正式版本标注为准。"
     return AuthorRole(
         author_position=pos,
         total_authors=len(authors),
         is_first_author=(idx == 0),
-        is_corresponding_author=None,
+        is_corresponding_author=True if explicit_corresponding else None,
         is_co_first_author=None,
+        role_tier=role_tier,
         author_role_evidence=evidence,
     )
 
@@ -111,6 +155,7 @@ def select_representative_works(
     english_name = entry.get("english_name", "")
     names = {norm_key(english_name)}
     names.update(norm_key(a) for a in entry.get("aliases", []))
+    names.discard("")
     interests = entry.get("research_interests", [])
 
     seed = entry.get("_seed_papers", [])
@@ -122,12 +167,12 @@ def select_representative_works(
         authors = p.get("authors", [])
         if not any(norm_key(a) in names for a in authors):
             continue
-        role = compute_role(authors, names)
+        role = compute_role(authors, names, p)
         score = _pre_score(p, role)
         pool.append((score, p, role))
 
     if not pool:
-        return [], ["官方种子数据中没有匹配到该学者在时间范围内的论文。"]
+        return [], ["官方种子数据中没有匹配到该学者在时间范围内的论文，无法保留第一作者席位。"]
 
     pool.sort(key=lambda x: x[0], reverse=True)
     arxiv_pool = [item for item in pool if item[1].get("arxiv_id")]
@@ -138,32 +183,52 @@ def select_representative_works(
         f"另取 {len(non_arxiv_pool)} 篇非 arXiv 论文按预筛分补全。"
     ]
 
-    # 1) 有 arXiv ID 的批量补全
-    arxiv_ids = [p["arxiv_id"] for _, p, _ in arxiv_pool if p.get("arxiv_id")]
-    enriched_by_arxiv: dict[str, dict] = {}
-    if arxiv_ids:
-        try:
-            rows = s2.batch([f"ARXIV:{x}" for x in arxiv_ids])
-            for raw in rows:
-                if raw and raw.get("externalIds", {}).get("ArXiv"):
-                    enriched_by_arxiv[raw["externalIds"]["ArXiv"]] = raw
-        except ProviderError as exc:
-            notes.append(f"Semantic Scholar 批量补全失败：{exc}")
+    if not any(role.is_first_author for _, _, role in shortlist):
+        first = next((item for item in pool if item[2].is_first_author), None)
+        if first:
+            shortlist.append(first)
+            notes.append("按预筛分补入一篇原未进短名单的第一作者论文。")
+        else:
+            notes.append(f"{request.scope.year_from}–{request.scope.year_to} 年官方种子中，目标学者的署名均非首位，不保留第一作者席位。")
 
-    # 2) 其余按标题匹配（限制请求量）
-    title_matches: dict[str, dict] = {}
-    remaining = [p for _, p, _ in non_arxiv_pool]
+    # 优先用稳定标识批量补全；服务不可用时仍保留原始署名与论文标识。
+    identified = []
+    remaining = []
+    for _, p, _ in shortlist:
+        if p.get("arxiv_id"):
+            lookup = f"ARXIV:{p['arxiv_id']}"
+        elif p.get("source_url") and (p.get("doi") or p.get("acl_id")):
+            lookup = f"DOI:{p['doi']}" if p.get("doi") else f"ACL:{p['acl_id']}"
+        else:
+            remaining.append(p)
+            continue
+        identified.append((p, lookup))
+    matches = {}
+    if identified:
+        for attempt in range(3):
+            try:
+                rows = s2.batch([lookup for _, lookup in identified])
+                for (p, _), raw in zip(identified, rows):
+                    if raw and similarity(raw.get("title", ""), p["title"]) >= 0.6:
+                        matches[id(p)] = raw
+                break
+            except ProviderError as exc:
+                if attempt == 2:
+                    notes.append(f"Semantic Scholar 批量补全失败：{exc}")
+                else:
+                    time.sleep(5 * (attempt + 1))
+
     for p in remaining:
         try:
             raw = s2.match_paper(p["title"])
             if raw and similarity(raw.get("title", ""), p["title"]) >= 0.6:
-                title_matches[norm_key(p["title"])] = raw
+                matches[id(p)] = raw
         except ProviderError:
             continue
 
     works: list[RepresentativeWork] = []
     for pre_score, p, role in shortlist:
-        raw = enriched_by_arxiv.get(p.get("arxiv_id", "")) or title_matches.get(norm_key(p["title"]))
+        raw = matches.get(id(p))
         citation_count = raw.get("citationCount") if raw else None
         paper_id = raw.get("paperId") if raw else f"seed:{short_hash(p['title'])}"
         abstract = (raw.get("abstract") if raw else "") or ""
@@ -176,10 +241,6 @@ def select_representative_works(
             reasons.append(f"Semantic Scholar 被引 {citation_count} 次")
         else:
             reasons.append("未取得被引数据，按会议层级与署名位置预筛")
-        if role.author_position == role.total_authors and role.total_authors and role.total_authors > 1:
-            reasons.append("末位作者（课题主导）")
-        elif role.is_first_author:
-            reasons.append("第一作者")
         reasons.append(f"发表于 {p.get('venue') or '未知 venue'} {p.get('year')}")
         kind = paper_kind(p["title"])
         if kind in ("survey", "benchmark"):
@@ -200,7 +261,7 @@ def select_representative_works(
                 citation_count=citation_count,
                 abstract=abstract,
                 open_access_pdf=oa.get("url", "") or "",
-                source="xlance_seed+semanticscholar",
+                source=p.get("source_url") or ("xlance_seed+semanticscholar" if raw else "xlance_seed"),
                 teacher_role=role,
                 selection_reasons=reasons,
                 direction_relevance=rel,
@@ -216,17 +277,27 @@ def select_representative_works(
         ),
         reverse=True,
     )
-    selected: list[RepresentativeWork] = []
+    first_work = next((w for w in works if w.teacher_role.is_first_author), None)
+    selected: list[RepresentativeWork] = [first_work] if first_work else []
     kind_count = {"survey": 0, "benchmark": 0}
+    if first_work:
+        first_work.selection_reasons.append("官方种子作者列表首位；保留一席第一作者代表作")
+        first_kind = paper_kind(first_work.title)
+        if first_kind in kind_count:
+            kind_count[first_kind] += 1
     for w in works:
+        if len(selected) >= request.scope.max_representative_works:
+            break
+        if w is first_work:
+            continue
         kind = paper_kind(w.title)
         if kind in kind_count and kind_count[kind] >= 1:
             continue
         selected.append(w)
         if kind in kind_count:
             kind_count[kind] += 1
-        if len(selected) >= request.scope.max_representative_works:
-            break
+    selected_ids = {id(w) for w in selected}
+    selected = [w for w in works if id(w) in selected_ids]
     notes.append(
         "类型平衡规则：综述与基准/数据集类论文各最多保留 1 篇，其余名额优先给方法类论文，避免代表作全部由综述或榜单占据。"
     )

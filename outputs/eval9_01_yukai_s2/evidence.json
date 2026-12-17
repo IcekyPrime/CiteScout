@@ -1,0 +1,776 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "8cd5bda668b4354951c87b88b487ccb1dafe0c50",
+    "citing_title": "Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech",
+    "citing_authors": [
+      "Akash Paswan",
+      "S. Umesh"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Four-call WER falls by about 37% in Hindi and 34% in Tamil. This shows that the English-trained few-call correction transfers to two languages already supported by the multilingual decoder. MaskGCT [2], F5-TTS [14], IndicF5 [15], and Sooktam-2 [16] establish cross-family competitiveness, while equal-call OmniVoice pairs isolate RTD's effect. RTD-8 improves every English quality metric over both external systems at lower RTF. It also gives the highest UTMOS among the two Indic-native external systems, with competitive intelligibility and similarity.",
+    "context_position": "p.3",
+    "source_url": "https://arxiv.org/pdf/2612.05282",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Akash Paswan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2593096698",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "S. Umesh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145788741",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "MaskGCT [2], F5-TTS [14], IndicF5 [15], and Sooktam-2 [16] establish cross-family competitiveness, while equal-call OmniVoice pairs isolate RTD's effect.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.55,
+    "decision_note": "",
+    "llm_reasoning": "F5-TTS 仅与 MaskGCT、IndicF5、Sooktam-2 并列作为跨家族对比系统被列举，未见采用其方法或对其明确评价；后文“over both external systems”指代不明，不能确认为针对 F5-TTS 的负面结论。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "9a509cd80a08fd0abf54e3f7e8e32acfacb1a6bb",
+    "citing_title": "Beyond Known Speakers: Enhancing Spoofing Detection Generalization with VIVED",
+    "citing_authors": [
+      "Wen-Bin Wang",
+      "Zi Xing",
+      "Mukesh Prasad",
+      "J. Lipman",
+      "Sanjay Jha"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Wen-Bin Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2298565170",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zi Xing",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2288653883",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mukesh Prasad",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2313921845",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "J. Lipman",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/143861150",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sanjay Jha",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2185417837",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "target_title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "citing_paper_id": "3e4d9692a825d0f6700d23a5d0023f5598f8258c",
+    "citing_title": "Alania-2: Turkish text-to-speech with instant and fine-tuned voice cloning",
+    "citing_authors": [
+      "Sezgin Saygili",
+      "Emre Kaplaner",
+      "Oncel Ozgul",
+      "Fikri San Koktas"
+    ],
+    "citing_year": 2026,
+    "citation_context": "2 Related Work Zero-shot TTS and voice cloning. Codec language models clone a voice by continuing a short audio prompt (Chen et al., 2025a). CosyVoice (Du et al., 2024) combines supervised semantic tokens with flow matching, and F5-TTS (Chen et al., 2025b) removes the need for explicit text-speech alignment. VoxCPM (Zhou et al., 2025) predicts continuous latents of an audio variational autoencoder (VAE) with a diffusion decoder on a language-model backbone, without a discrete speech tokenizer. VoxCPM2 (Zhou et al., 2026) extends it to 30 languages, voice design from text and a VAE that encodes at 16 kHz and decodes at 48 kHz.",
+    "context_position": "p.2, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2611.13845",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Sezgin Saygili",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2530034733",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Emre Kaplaner",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2530036564",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Oncel Ozgul",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2530035897",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fikri San Koktas",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2530036250",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "CosyVoice (Du et al., 2024) combines supervised semantic tokens with flow matching, and F5-TTS (Chen et al., 2025b) removes the need for explicit text-speech alignment.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.92,
+    "decision_note": "",
+    "llm_reasoning": "该句仅在相关工作综述中概括F5-TTS的特性，未表明采用、扩展、评价或作为基线对比。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "citing_paper_id": "3fc9ccd395513c9b43bf295487611dd956cc3da0",
+    "citing_title": "The Hitchhiker’s Guide to Autonomous Research: A Survey of Scientific Agents",
+    "citing_authors": [
+      "Xin-Ming Wang",
+      "Jian Xu",
+      "Sheng Lian",
+      "Yi Chen",
+      "Hai-Yang Guo",
+      "Fei Zhu",
+      "Yuan-Qi Shao",
+      "Min-Si Ren",
+      "Hong-Zhu Yi",
+      "Aslan H. Feng",
+      "Hong-Ming Yang",
+      "Tai-Lin Wu",
+      "Han Hu",
+      "Shi-Ming Xiang",
+      "Xu-Yao Zhang",
+      "Cheng-Lin Liu"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xin-Ming Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2386779844",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2349960285",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sheng Lian",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2340294046",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2319413811",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hai-Yang Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277786851",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fei Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2075372121",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuan-Qi Shao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2400500512",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Min-Si Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2256992864",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Zhu Yi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2374110360",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Aslan H. Feng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2456383061",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Ming Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2118783064",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tai-Lin Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2446295135",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Han Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2456540094",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shi-Ming Xiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2303652342",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xu-Yao Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2870877",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Cheng-Lin Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2239193234",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "citing_paper_id": "316f0de873753f84d0c8498605de8f1014c5af2f",
+    "citing_title": "PolyReal: A Benchmark for Real-World Polymer Science Workflows",
+    "citing_authors": [
+      "Wan-Hao Liu",
+      "Weida Wang",
+      "Jia-Qing Xie",
+      "Suorong Yang",
+      "Jue Wang",
+      "Ben-Teng Chen",
+      "Guang-Jian Mei",
+      "Zonglin Yang",
+      "Shu-Fei Zhang",
+      "Y. Mo",
+      "Lang Cheng",
+      "Jingbo Zeng",
+      "Houqiang Li",
+      "Wan-Li Ouyang",
+      "Yu-Qiang Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Early efforts, such as MMLU [16], SciEval [44], AGIEval [57], and ChemLLMBench [14], mainly focus on text-based scientific knowledge, while ScienceQA [5] and TQA [24] add multimodal inputs in largely educational settings.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2604.02934",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Wan-Hao Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2324995699",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Weida Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2332666924",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Qing Xie",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2324057690",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Suorong Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2163063524",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jue Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2226451793",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ben-Teng Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2360925191",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guang-Jian Mei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2332910577",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zonglin Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2124477940",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shu-Fei Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2249003500",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Y. Mo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2427856533",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lang Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2350059116",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jingbo Zeng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2403150433",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Houqiang Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2253030034",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wan-Li Ouyang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2253464521",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu-Qiang Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2248091979",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Early efforts, such as MMLU [16], SciEval [44], AGIEval [57], and ChemLLMBench [14], mainly focus on text-based scientific knowledge",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.93,
+    "decision_note": "",
+    "llm_reasoning": "仅在相关工作列举中将SciEval与MMLU等并列为早期基于文本科学知识的基准，未采用其方法、数据集或给出评价。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "citing_paper_id": "92098e8dff4f5db0f8185c15ee63117ba7ba7ade",
+    "citing_title": "Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists",
+    "citing_authors": [
+      "Kate Zhang",
+      "Yuan-Te Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Science is judged not only by its conclusions but also by how they were reached. AI scientists now reach conclusions end to end [3, 4, 23], and as these systems proliferate, their evaluation shapes what capabilities are developed. Benchmarks have expanded from scientific knowledge [24, 25] and question answering [26, 27] to data-driven analysis [21, 28], code execution [29, 30], and research replication [31, 32]. In computational biology, recent benchmarks pair real or synthetic data with verifiable answers, covering analysis decisions [33], bioinformatics and study-scale analyses [7, 18], single-cell annotation and discovery [8, 34, 22], and synthetic multi-stage genetics [9]. These designs bring evaluation closer to how research is done.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2610.04915",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Kate Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2446872526",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuan-Te Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2362644276",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Benchmarks have expanded from scientific knowledge [24, 25] and question answering [26, 27] to data-driven analysis [21, 28], code execution [29, 30], and research replication [31, 32].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "模型判定为用途未知：上下文仅泛称基准扩展到科学知识与问答，未给出引用编号与目标论文的对应关系，无法判断目标论文是否被引用及如何引用。",
+    "llm_reasoning": "上下文仅泛称基准扩展到科学知识与问答，未给出引用编号与目标论文的对应关系，无法判断目标论文是否被引用及如何引用。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "d569a6632e7087bee89a35ddf119221a3ba5bada",
+    "target_title": "Neural Network Language Model Compression With Product Quantization and Soft Binarization",
+    "citing_paper_id": "ee58d04198cd2103cb979b7e3159bb12e4bd72d4",
+    "citing_title": "Mixed Precision Low-Bit Quantization of Neural Network Language Models for Speech Recognition",
+    "citing_authors": [
+      "Jun-Hao Xu",
+      "Jian-Wei Yu",
+      "Shou-Kang Hu",
+      "Xun-Ying Liu",
+      "Helen M. Meng"
+    ],
+    "citing_year": 2021,
+    "citation_context": "In contrast to the extensive prior research works on low-bit quantization methods primarily targeting computer vision tasks [31]-[37], [52], only limited previous research in this direction has been conducted in the context of language modelling [57], [58] and ASR systems [56], [59].",
+    "context_position": "p.2",
+    "source_url": "https://arxiv.org/pdf/2112.11438",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jun-Hao Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2012192149",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian-Wei Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2155521256",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shou-Kang Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51265059",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xun-Ying Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/150344273",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Helen M. Meng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145199941",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "only limited previous research in this direction has been conducted in the context of language modelling [57], [58] and ASR systems [56], [59].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.35,
+    "decision_note": "模型判定为用途未知：上下文仅以编号[57]、[58]泛指语言建模领域的少量低比特量化研究，未指明这些编号是否对应目标论文，也未给出任何关于目标论文方法的具体描述或评价，故无法判定引用性质。",
+    "llm_reasoning": "上下文仅以编号[57]、[58]泛指语言建模领域的少量低比特量化研究，未指明这些编号是否对应目标论文，也未给出任何关于目标论文方法的具体描述或评价，故无法判定引用性质。"
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "d569a6632e7087bee89a35ddf119221a3ba5bada",
+    "target_title": "Neural Network Language Model Compression With Product Quantization and Soft Binarization",
+    "citing_paper_id": "801a40cc1b18df679612f160b0b97e8e4e208e26",
+    "citing_title": "Mixed Precision Quantization of Transformer Language Models for Speech Recognition",
+    "citing_authors": [
+      "Jun-Hao Xu",
+      "Shou-Kang Hu",
+      "Jian-Wei Yu",
+      "Xun-Ying Liu",
+      "Helen M. Meng"
+    ],
+    "citing_year": 2021,
+    "citation_context": "In contrast, previous researches on low-bit quantization focused on convolutional neural networks (CNNs) [22] and LSTM-RNN LMs [23], where expert designed special partially quantized linear layers containing binary weight matrices, full precision bias and additional scaling parameters were used mitigate the performance degradation due to uniform precision quantization.",
+    "context_position": "p.2",
+    "source_url": "https://arxiv.org/pdf/2112.11540",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jun-Hao Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2012192149",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shou-Kang Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51265059",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian-Wei Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2155521256",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xun-Ying Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/150344273",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Helen M. Meng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2057833292",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "previous researches on low-bit quantization focused on convolutional neural networks (CNNs) [22] and LSTM-RNN LMs [23], where expert designed special partially quantized linear layers containing binary weight matrices, full precision bias and additional scaling parameters",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.45,
+    "decision_note": "",
+    "llm_reasoning": "该句仅在引言对比处把先前低比特量化工作（含 LSTM-RNN LM，可能与目标论文对应）概括为背景，未采用其方法、未给出明确正面或负面评价；但上下文未明确指明[23]即目标论文，故指代存疑、置信度较低。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "d569a6632e7087bee89a35ddf119221a3ba5bada",
+    "target_title": "Neural Network Language Model Compression With Product Quantization and Soft Binarization",
+    "citing_paper_id": "f9f01faf9d19071daa7c5f27f188b92ef3357e99",
+    "citing_title": "Mixed Precision DNN Quantization for Overlapped Speech Separation and Recognition",
+    "citing_authors": [
+      "Jun-Hao Xu",
+      "Jian-Wei Yu",
+      "Xun-Ying Liu",
+      "Helen M. Meng"
+    ],
+    "citing_year": 2021,
+    "citation_context": "To this end, one efficient and powerful solution is to use low-bit deep neural network (DNN) quantization techniques [11, 12, 13, 14], which has drawn increasing interest in the machine learning and speech technology community in recent years.",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2111.14479",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jun-Hao Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2012192149",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian-Wei Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2155521256",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xun-Ying Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/150344273",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Helen M. Meng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145199941",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "one efficient and powerful solution is to use low-bit deep neural network (DNN) quantization techniques [11, 12, 13, 14], which has drawn increasing interest in the machine learning and speech technology community in recent years.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.88,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为低比特DNN量化技术的一篇参考文献被并列提及，用于一般性背景说明，未见采用、扩展或评价其具体方法。"
+  }
+]

@@ -2,9 +2,33 @@ import type {
   CitationType,
   Coverage,
   EvidenceRecord,
+  RoleTier,
   RunBundle,
   VerificationStatus,
 } from './contract';
+
+export function verifiedHonors(e: EvidenceRecord) {
+  return (e.honor_checks ?? e.honor_records ?? []).flatMap((record, index) =>
+    record.status === 'verified' && record.name?.trim() && /^https?:\/\//i.test(record.source_url)
+      ? [{ id: JSON.stringify([e.evidence_id, index]), record, evidence: e }]
+      : [],
+  );
+}
+
+export function verifiedPageLink(e: EvidenceRecord) {
+  if (!e.quote_verified || !e.verified_quote?.trim() || e.verification_status !== 'VERIFIED_FULLTEXT' || !e.paper_version?.trim()) return null;
+  const match = /^p\.([1-9]\d*)(?:, §[^\r\n]+)?$/.exec(e.context_position);
+  if (!match || !Number.isSafeInteger(Number(match[1]))) return null;
+  try {
+    const url = new URL(e.source_url);
+    if (!['http:', 'https:'].includes(url.protocol)) return null;
+    const arxiv = /^(?:www\.)?arxiv\.org$/i.test(url.hostname);
+    if (arxiv && !/\/pdf\/.+v\d+(?:\.pdf)?$/i.test(url.pathname)) return null;
+    if (!arxiv && !/\.pdf$/i.test(url.pathname) && !(url.hostname === 'openreview.net' && url.pathname === '/pdf' && url.searchParams.has('id'))) return null;
+    url.hash = `page=${match[1]}`;
+    return { page: match[1], url: url.href };
+  } catch { return null; }
+}
 
 /** 与后端 coverage.py 完全一致的口径 */
 export const POSITIVE_TYPES: CitationType[] = ['METHOD_ADOPTION', 'METHOD_EXTENSION', 'POSITIVE_ASSESSMENT'];
@@ -75,7 +99,6 @@ export const VERIFICATION_EN: Record<VerificationStatus, string> = {
 /** 后端 trace.jsonl 中的 step 展示名 */
 export const STEP_LABEL: Record<string, [string, string]> = {
   START: ['启动', 'Start'],
-  PROBE_SOURCE: ['数据源探测', 'Probe data source'],
   RESOLVE_SCHOLAR: ['学者身份核验', 'Resolve scholar'],
   SELECT_WORKS: ['代表作筛选', 'Select works'],
   TRACK_CITATIONS: ['引用检索', 'Track citations'],
@@ -93,7 +116,6 @@ export function stepLabel(step: string, t: (zh: string, en: string) => string): 
 
 /** 后端 trace.jsonl 中的 action 展示名（新增动作在此登记） */
 export const ACTION_LABEL: Record<string, [string, string]> = {
-  PROBE_AVAILABILITY: ['探测数据源可用性', 'Probe source availability'],
   USE_REGISTRY: ['命中课程学者库', 'Registry hit'],
   FALLBACK_SEARCH: ['回退检索学者', 'Fallback scholar search'],
   SELECT_TOP_N: ['筛选代表作', 'Select works'],
@@ -103,6 +125,8 @@ export const ACTION_LABEL: Record<string, [string, string]> = {
   RECLASSIFY: ['按规则改判', 'Reclassify'],
   VERIFY_AUTHOR: ['核验引用者身份', 'Verify author'],
   STOP_FOR_THIS_PAPER: ['停止核查该篇', 'Stop for this paper'],
+  STOP_FOR_IDENTITY_REVIEW: ['身份待核，停止采集', 'Stop for identity review'],
+  SKIP_DUE_TO_BUDGET: ['超出预算未核查', 'Skip due to budget'],
   STOP: ['结束本次调查', 'Stop'],
 };
 
@@ -113,13 +137,35 @@ export function actionLabel(action: string, t: (zh: string, en: string) => strin
 
 /** coverage.source_status 中的数据源展示名 */
 const SOURCE_LABEL: Record<string, string> = {
-  acemap: 'Acemap',
   openalex: 'OpenAlex',
+  semanticscholar: 'Semantic Scholar',
   semantic_scholar: 'Semantic Scholar',
+  arxiv: 'arXiv',
+  acl: 'ACL Anthology',
+  crossref: 'Crossref',
+  unpaywall: 'Unpaywall',
+  open_access: 'Open Access',
 };
+
+export function isSupportedSource(id: string): boolean {
+  return Object.prototype.hasOwnProperty.call(SOURCE_LABEL, id);
+}
 
 export function sourceLabel(id: string): string {
   return SOURCE_LABEL[id] ?? id;
+}
+
+/** 作者角色分档展示名（与后端 works.py / 报告模板一致） */
+export const ROLE_TIER_LABEL: Record<RoleTier, [string, string]> = {
+  core_first: ['核心代表作（第一作者）', 'Core first-author work'],
+  corresponding: ['通讯代表作', 'Corresponding-author work'],
+  participant: ['参与论文', 'Participating work'],
+  unverified: ['署名待核', 'Authorship unverified'],
+};
+
+export function roleTierLabel(tier: string | undefined, t: (zh: string, en: string) => string): string {
+  const item = tier ? ROLE_TIER_LABEL[tier as RoleTier] : undefined;
+  return item ? t(item[0], item[1]) : t('未核实（未记录分档）', 'Unverified (not recorded)');
 }
 
 export const STANCE_LABEL: Record<string, string> = {
@@ -131,15 +177,28 @@ export const STANCE_LABEL: Record<string, string> = {
 
 export type EvidenceGroup = 'positive' | 'filtered' | 'unknown';
 
-/** 计入正向证据：与后端一致，看 citation_types 是否命中正向类型 */
+/** 计入正向证据：与后端 coverage.py 一致，按主分类判定并要求正文已核查、定位到语境、引文回查通过 */
 export function isCounted(e: EvidenceRecord): boolean {
-  return e.citation_types.some((t) => POSITIVE_TYPES.includes(t));
+  return (
+    e.verification_status === 'VERIFIED_FULLTEXT' &&
+    Boolean(e.context_position) &&
+    e.quote_verified &&
+    POSITIVE_TYPES.includes(e.citation_type)
+  );
+}
+
+/** 过滤证据：按主分类判定，正文已核查且有语境位置 */
+export function isFiltered(e: EvidenceRecord): boolean {
+  return (
+    e.verification_status === 'VERIFIED_FULLTEXT' &&
+    Boolean(e.context_position) &&
+    FILTERED_TYPES.includes(e.citation_type)
+  );
 }
 
 export function evidenceGroup(e: EvidenceRecord): EvidenceGroup {
   if (isCounted(e)) return 'positive';
-  if (e.verification_status !== 'VERIFIED_FULLTEXT') return 'unknown';
-  if (e.citation_types.some((t) => FILTERED_TYPES.includes(t))) return 'filtered';
+  if (isFiltered(e)) return 'filtered';
   return 'unknown';
 }
 
@@ -170,9 +229,7 @@ export function coverageCheck(bundle: RunBundle, t: (zh: string, en: string) => 
   const { coverage: c, evidence, works } = bundle;
   const issues: string[] = [];
   const positive = evidence.filter(isCounted).length;
-  const filtered = evidence.filter(
-    (e) => e.citation_types.some((type) => FILTERED_TYPES.includes(type)) && e.verification_status === 'VERIFIED_FULLTEXT',
-  ).length;
+  const filtered = evidence.filter(isFiltered).length;
   const unknown = evidence.filter((e) => e.verification_status === 'FULLTEXT_UNAVAILABLE').length;
   const quoteFailed = evidence.filter((e) => e.verification_status === 'VERIFIED_FULLTEXT' && !e.quote_verified).length;
 
@@ -215,6 +272,17 @@ export function coverageCheck(bundle: RunBundle, t: (zh: string, en: string) => 
         `Failed quote checks: coverage says ${c.quote_verification_failed}, recomputed ${quoteFailed}`,
       ),
     );
+  }
+  if (typeof c.not_checked_due_to_budget === 'number') {
+    const notChecked = evidence.filter((e) => e.verification_status === 'NOT_CHECKED').length;
+    if (notChecked !== c.not_checked_due_to_budget) {
+      issues.push(
+        t(
+          `超出预算未核查：统计 ${c.not_checked_due_to_budget} 条，证据表复算 ${notChecked} 条`,
+          `Not checked due to budget: coverage says ${c.not_checked_due_to_budget}, recomputed ${notChecked}`,
+        ),
+      );
+    }
   }
   return { issues };
 }

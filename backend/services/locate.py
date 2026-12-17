@@ -36,21 +36,44 @@ def _occurrence_score(text: str, start: int, end: int) -> int:
     return score
 
 
-def _best_numeric(text: str, pattern: re.Pattern) -> re.Match | None:
-    matches = list(pattern.finditer(text))
+RANGE_TWO_RE = re.compile(r"\[\s*(\d{1,3})\s*\]\s*[-–—~]\s*\[\s*(\d{1,3})\s*\]")
+RANGE_ONE_RE = re.compile(r"\[\s*(\d{1,3})\s*[-–—~]\s*(\d{1,3})\s*\]")
+
+
+def _numeric_matches(text: str, label: str) -> list[re.Match]:
+    matches = list(_numeric_ref_pattern(label).finditer(text))
+    try:
+        target = int(label)
+    except ValueError:
+        return matches
+    for pattern in (RANGE_TWO_RE, RANGE_ONE_RE):
+        for m in pattern.finditer(text):
+            start, end = int(m.group(1)), int(m.group(2))
+            if min(start, end) <= target <= max(start, end):
+                matches.append(m)
+    return matches
+
+
+def _best_numeric(text: str, label: str) -> re.Match | None:
+    matches = _numeric_matches(text, label)
     if not matches:
         return None
     return max(matches, key=lambda m: (_occurrence_score(text, m.start(), m.end()), -m.start()))
 
 
+REFERENCE_HEADING = re.compile(
+    r"(?im)^[ \t]*(?:[■•][ \t]*)?(?:\d+(?:\.\d+)*\.?[ \t]+)?"
+    r"(?:references|bibliography)[ \t]*:?[ \t\r]*$"
+)
+APPENDIX_HEADING = re.compile(
+    r"(?im)^[ \t]*(?:appendix(?:[ \t]+(?:[a-z]|\d+))?|appendices|"
+    r"supplement(?:ary|al)?[ \t]+materials?|supplement)"
+    r"(?:[ \t]*[:–—-][ \t]+[^\n.!?]+)?[ \t\r]*$"
+)
+
+
 def _find_references_start(pages: list[str]) -> int | None:
-    for i in range(len(pages) - 1, -1, -1):
-        if re.search(r"(?im)^\s*(references|bibliography)\s*$", pages[i]):
-            return i
-    for i in range(len(pages) - 1, max(int(len(pages) * 0.5) - 1, -1), -1):
-        if re.search(r"(?i)\breferences\b", pages[i]):
-            return i
-    return None
+    return next((i for i, page in enumerate(pages) if REFERENCE_HEADING.search(page)), None)
 
 
 def _title_pattern(title: str) -> re.Pattern | None:
@@ -91,7 +114,7 @@ def _author_year_match(body: str, surname: str, year: str | None) -> re.Match | 
     except ValueError:
         years = [str(year)]
     pattern = re.compile(
-        re.escape(surname) + r".{0,80}?(" + "|".join(map(re.escape, years)) + r")",
+        r"(?<![A-Za-z])" + re.escape(surname) + r"(?![A-Za-z])" + r".{0,80}?(" + "|".join(map(re.escape, years)) + r")",
         re.I | re.S,
     )
     matches = list(pattern.finditer(body))
@@ -126,7 +149,7 @@ def _ngram_match(body: str, title: str) -> re.Match | None:
 
 
 def _page_of(offset: int, cumulative: list[int]) -> int:
-    return bisect.bisect_right(cumulative, offset) + 1
+    return bisect.bisect_right(cumulative, offset)
 
 
 def _section_at(text: str, offset: int) -> str:
@@ -164,9 +187,10 @@ def locate_context(
         cumulative.append(total)
         total += len(p) + 1
 
-    ref_start = _find_references_start(pages)
-    ref_text = "\n".join(pages[ref_start:]) if ref_start is not None else ""
-    body_text = "\n".join(pages[:ref_start]) if ref_start is not None else full
+    references = REFERENCE_HEADING.search(full)
+    appendix = APPENDIX_HEADING.search(full, references.end()) if references else None
+    body_text = full[:references.start()] if references else full
+    ref_text = full[references.end():appendix.start() if appendix else None] if references else ""
 
     result: dict[str, Any] = {
         "context": "",
@@ -197,20 +221,26 @@ def locate_context(
 
     match = None
     method = "none"
-    numeric_pat = None
+    numeric_label = ""
     if title_pos >= 0:
         label = _numeric_label_near(ref_text, title_pos)
         if label:
             result["ref_label"] = f"[{label}]"
-            numeric_pat = _numeric_ref_pattern(label)
+            numeric_label = label
     elif surname and year:
         result["ref_label"] = f"{surname} {year}"
 
     def try_match(text: str, allow_ngram: bool) -> tuple[re.Match | None, str]:
-        if numeric_pat is not None:
-            m = _best_numeric(text, numeric_pat)
+        if numeric_label:
+            m = _best_numeric(text, numeric_label)
             if m:
                 return m, "numeric_label"
+        # 型号式题名前缀比常见姓氏和相邻年份更能区分同名引用。
+        prefix = target_title.partition(":")[0].strip()
+        if re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)+", prefix) and any(c.isdigit() for c in prefix):
+            named = re.search(r"(?<!\w)" + re.escape(prefix) + r"(?!\w)", text, re.I)
+            if named:
+                return named, "title_ngram"
         if surname and year:
             m = _author_year_match(text, surname, year)
             if m:
@@ -223,23 +253,19 @@ def locate_context(
 
     match, method = try_match(body_text, True)
     used_text = body_text
-    if match is None and ref_start is not None:
-        # 有些论文把附录放在参考文献之后；在去除参考文献条目后的全文里再找一次
-        masked = full
-        ref_offset = len(body_text) + 1
-        if title_pos >= 0:
-            start = max(0, ref_offset + title_pos - 400)
-            end = min(len(masked), ref_offset + title_pos + 900)
-            masked = masked[:start] + " " * (end - start) + masked[end:]
-        match, method = try_match(masked, False)
-        used_text = masked
+    body_offset = 0
+    if match is None and appendix:
+        body_offset = appendix.end()
+        appendix_refs = REFERENCE_HEADING.search(full, body_offset)
+        used_text = full[body_offset:appendix_refs.start() if appendix_refs else None]
+        match, method = try_match(used_text, False)
 
     if match is None:
         return result
 
     context = _context_around(used_text, match.start(), match.end(), 1, 1)
     expanded = _context_around(used_text, match.start(), match.end(), 3, 3)
-    page = _page_of(match.start(), cumulative) if cumulative else 1
+    page = _page_of(body_offset + match.start(), cumulative) if cumulative else 1
     section = _section_at(used_text, match.start())
 
     confidence = {

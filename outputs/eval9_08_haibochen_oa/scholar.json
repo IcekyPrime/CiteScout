@@ -1,0 +1,298 @@
+{
+  "name": "陈海波",
+  "english_name": "陈海波",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "openalex",
+  "identity_evidence": [
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "候选数：31",
+    "首选：Haibo Chen（openalex），机构 ['Qingdao University', 'Shanghai Jiao Tong University', 'Chinese Academy of Sciences']，机构匹配分 1.00",
+    "已确认唯一符合输入线索的候选。"
+  ],
+  "identity_candidates": [
+    {
+      "source": "openalex",
+      "author_id": "A5100406215",
+      "name": "Haibo Chen",
+      "institutions": [
+        "Qingdao University",
+        "Shanghai Jiao Tong University",
+        "Chinese Academy of Sciences"
+      ],
+      "orcid": "0000-0002-9720-0361",
+      "works_count": 343,
+      "cited_by_count": 11754
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5100406218",
+      "name": "Haibo Chen",
+      "institutions": [
+        "University of Science and Technology of China",
+        "Shanghai Jiao Tong University",
+        "Chinese Academy of Sciences",
+        "Institute of Software"
+      ],
+      "orcid": "0000-0003-0832-7713",
+      "works_count": 265,
+      "cited_by_count": 4035
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5100406217",
+      "name": "Haibo Chen",
+      "institutions": [
+        "University of Leeds",
+        "Shanghai Jiao Tong University",
+        "Hefei University"
+      ],
+      "orcid": "0000-0003-0753-7735",
+      "works_count": 136,
+      "cited_by_count": 3290
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5100406207",
+      "name": "Haibo Chen",
+      "institutions": [
+        "Beijing Institute of Technology",
+        "Sun Yat-sen University",
+        "Shanghai Jiao Tong University",
+        "Huawei Technologies (China)",
+        "Shandong Maternal and Child Health Hospital",
+        "Zhejiang University of Technology"
+      ],
+      "orcid": "0000-0001-8039-7981",
+      "works_count": 56,
+      "cited_by_count": 1664
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5100406209",
+      "name": "Haibo Chen",
+      "institutions": [
+        "Shanghai University",
+        "Ministry of Ecology and Environment",
+        "South China Institute Of Environmental Sciences"
+      ],
+      "orcid": "0000-0001-6553-3957",
+      "works_count": 94,
+      "cited_by_count": 3060
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5100406220",
+      "name": "Haibo Chen",
+      "institutions": [
+        "University of Leeds",
+        "East China Jiaotong University",
+        "Jilin University"
+      ],
+      "orcid": "0000-0003-0753-7735",
+      "works_count": 98,
+      "cited_by_count": 2244
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5083512379",
+      "name": "陈海波",
+      "institutions": [
+        "Wuhan University",
+        "Xi'an Honghui Hospital"
+      ],
+      "works_count": 147,
+      "cited_by_count": 25
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5100406206",
+      "name": "Haibo Chen",
+      "institutions": [
+        "Shenzhen University",
+        "Chinese Academy of Medical Sciences & Peking Union Medical College",
+        "Beijing Hospital",
+        "Shenzhen Second People's Hospital"
+      ],
+      "orcid": "0000-0001-7077-4632",
+      "works_count": 102,
+      "cited_by_count": 2107
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5109069496",
+      "name": "Haibo Chen",
+      "institutions": [
+        "Central South University"
+      ],
+      "orcid": "0000-0002-9868-7079",
+      "works_count": 349,
+      "cited_by_count": 4213
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5037578280",
+      "name": "陈海波",
+      "institutions": [
+        "Affiliated Hospital of North Sichuan Medical College"
+      ],
+      "orcid": "0009-0006-8630-177X",
+      "works_count": 4,
+      "cited_by_count": 12
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2145225995",
+      "name": "Haibo Chen",
+      "works_count": 6,
+      "cited_by_count": 98
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2118442020",
+      "name": "Haibo Chen",
+      "works_count": 6,
+      "cited_by_count": 83
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2145226719",
+      "name": "Haibo Chen",
+      "works_count": 4,
+      "cited_by_count": 56
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2145225703",
+      "name": "Haibo Chen",
+      "works_count": 16,
+      "cited_by_count": 53
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2145226063",
+      "name": "Hai-Bo Chen",
+      "works_count": 14,
+      "cited_by_count": 46
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2118442871",
+      "name": "Hai-Lei Chen",
+      "works_count": 2,
+      "cited_by_count": 25
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "1736157173",
+      "name": "B. Chen 陈",
+      "works_count": 12,
+      "cited_by_count": 21
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2118442744",
+      "name": "Hai-bin Chen",
+      "works_count": 2,
+      "cited_by_count": 15
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "52389883",
+      "name": "陈海波",
+      "works_count": 169,
+      "cited_by_count": 12
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5083115504",
+      "name": "陈海波",
+      "works_count": 3,
+      "cited_by_count": 8
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5027505568",
+      "name": "Haibo Chen",
+      "orcid": "0000-0003-3470-8931",
+      "works_count": 2,
+      "cited_by_count": 5
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5085411523",
+      "name": "海波 陈",
+      "works_count": 2,
+      "cited_by_count": 5
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2407335471",
+      "name": "海波 陈",
+      "works_count": 2,
+      "cited_by_count": 5
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2145226285",
+      "name": "Hai-Bo Chen",
+      "works_count": 5,
+      "cited_by_count": 4
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5013212097",
+      "name": "陈海波 CHEN Hai-bo",
+      "works_count": 1,
+      "cited_by_count": 3
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "1412273033",
+      "name": "陈海波 Chen Hai-bo",
+      "works_count": 2,
+      "cited_by_count": 3
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5075888234",
+      "name": "陈武 张海波 高睿",
+      "works_count": 1,
+      "cited_by_count": 1
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2176965230",
+      "name": "H. Chen 陈",
+      "works_count": 9,
+      "cited_by_count": 1
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2298985213",
+      "name": "陈海波 张沥化",
+      "works_count": 1,
+      "cited_by_count": 1
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "74578415",
+      "name": "陈海波",
+      "works_count": 36,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "1742240238",
+      "name": "高睿 陈武张海波",
+      "works_count": 1,
+      "cited_by_count": 0
+    }
+  ]
+}

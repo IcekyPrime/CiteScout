@@ -1,0 +1,867 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "citing_paper_id": "3fc9ccd395513c9b43bf295487611dd956cc3da0",
+    "citing_title": "The Hitchhiker’s Guide to Autonomous Research: A Survey of Scientific Agents",
+    "citing_authors": [
+      "Xin-Ming Wang",
+      "Jian Xu",
+      "Sheng Lian",
+      "Yi Chen",
+      "Hai-Yang Guo",
+      "Fei Zhu",
+      "Yuan-Qi Shao",
+      "Min-Si Ren",
+      "Hong-Zhu Yi",
+      "Aslan H. Feng",
+      "Hong-Ming Yang",
+      "Tai-Lin Wu",
+      "Han Hu",
+      "Shi-Ming Xiang",
+      "Xu-Yao Zhang",
+      "Cheng-Lin Liu"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xin-Ming Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2386779844",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2349960285",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sheng Lian",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2340294046",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2319413811",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hai-Yang Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277786851",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fei Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2075372121",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuan-Qi Shao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2400500512",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Min-Si Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2256992864",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Zhu Yi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2374110360",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Aslan H. Feng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2456383061",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Ming Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2118783064",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tai-Lin Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2446295135",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Han Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2456540094",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shi-Ming Xiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2303652342",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xu-Yao Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2870877",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Cheng-Lin Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2239193234",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "citing_paper_id": "316f0de873753f84d0c8498605de8f1014c5af2f",
+    "citing_title": "PolyReal: A Benchmark for Real-World Polymer Science Workflows",
+    "citing_authors": [
+      "Wan-Hao Liu",
+      "Weida Wang",
+      "Jia-Qing Xie",
+      "Suorong Yang",
+      "Jue Wang",
+      "Ben-Teng Chen",
+      "Guang-Jian Mei",
+      "Zonglin Yang",
+      "Shu-Fei Zhang",
+      "Y. Mo",
+      "Lang Cheng",
+      "Jingbo Zeng",
+      "Houqiang Li",
+      "Wan-Li Ouyang",
+      "Yu-Qiang Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Early efforts, such as MMLU [16], SciEval [44], AGIEval [57], and ChemLLMBench [14], mainly focus on text-based scientific knowledge, while ScienceQA [5] and TQA [24] add multimodal inputs in largely educational settings.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2604.02934",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Wan-Hao Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2324995699",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Weida Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2332666924",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Qing Xie",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2324057690",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Suorong Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2163063524",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jue Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2226451793",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ben-Teng Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2360925191",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guang-Jian Mei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2332910577",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zonglin Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2124477940",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shu-Fei Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2249003500",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Y. Mo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2427856533",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lang Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2350059116",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jingbo Zeng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2403150433",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Houqiang Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2253030034",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wan-Li Ouyang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2253464521",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu-Qiang Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2248091979",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Early efforts, such as MMLU [16], SciEval [44], AGIEval [57], and ChemLLMBench [14], mainly focus on text-based scientific knowledge",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.93,
+    "decision_note": "",
+    "llm_reasoning": "仅将 SciEval 列为早期以文本科学知识为主的基准之一，属相关工作背景性提及，未见采用、评价或指出其具体不足。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "target_title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "citing_paper_id": "92098e8dff4f5db0f8185c15ee63117ba7ba7ade",
+    "citing_title": "Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists",
+    "citing_authors": [
+      "Kate Zhang",
+      "Yuan-Te Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Science is judged not only by its conclusions but also by how they were reached. AI scientists now reach conclusions end to end [3, 4, 23], and as these systems proliferate, their evaluation shapes what capabilities are developed. Benchmarks have expanded from scientific knowledge [24, 25] and question answering [26, 27] to data-driven analysis [21, 28], code execution [29, 30], and research replication [31, 32]. In computational biology, recent benchmarks pair real or synthetic data with verifiable answers, covering analysis decisions [33], bioinformatics and study-scale analyses [7, 18], single-cell annotation and discovery [8, 34, 22], and synthetic multi-stage genetics [9]. These designs bring evaluation closer to how research is done.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2610.04915",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Kate Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2446872526",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuan-Te Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2362644276",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Benchmarks have expanded from scientific knowledge [24, 25] and question answering [26, 27] to data-driven analysis [21, 28], code execution [29, 30], and research replication [31, 32].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.6,
+    "decision_note": "",
+    "llm_reasoning": "该引用仅将目标论文归入科学知识与问答类基准的扩展背景中，没有实质描述、采用或评价，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+    "target_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+    "citing_paper_id": "d8aca097ddc0062828948655d3a97e4204881582",
+    "citing_title": "Towards Learning a Generalist Model for Embodied Navigation",
+    "citing_authors": [
+      "Duo Zheng",
+      "Shijia Huang",
+      "Lin Zhao",
+      "Yiwu Zhong",
+      "Liwei Wang"
+    ],
+    "citing_year": 2023,
+    "citation_context": "To enhance the scene representations, we also incorporate the angle and GPS information of each view into the scene encoding. We omit these details for brevity. 3.2.2 Schema-Based Instruction Schema-based instruction was proposed in the language models for multi-turn dialog [10, 35, 46], serving as an effective way of generalizing to novel tasks. In the context of LLMs, we extend schema-based instruction to multimodal modeling so that it can digest multimodal information. Our schema is designed to be a unified format that can adapt to different data sources and enable flexibility for a wide range of tasks.",
+    "context_position": "p.4, §Method",
+    "source_url": "https://arxiv.org/pdf/2312.02010",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "POSITIVE_ASSESSMENT",
+    "citation_types": [
+      "POSITIVE_ASSESSMENT",
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "POSITIVE",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Duo Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2118974163",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shijia Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2110441261",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lin Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2350015947",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yiwu Zhong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2269696958",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Liwei Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2269687827",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Schema-based instruction was proposed in the language models for multi-turn dialog [10, 35, 46], serving as an effective way of generalizing to novel tasks.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.72,
+    "decision_note": "",
+    "llm_reasoning": "上下文将目标论文归入多轮对话中提出schema-based instruction的先前工作，并明确评价其具有泛化到新任务的有效性，但未说明采用或改造目标论文的具体方法。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+    "target_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+    "citing_paper_id": "7d77fb19298e39a5d88c224b1df8e5eba0be99d4",
+    "citing_title": "Harnessing Holistic Discourse Features and Triadic Interaction for Sentiment Quadruple Extraction in Dialogues",
+    "citing_authors": [
+      "Bobo Li",
+      "Hao Fei",
+      "Lizi Liao",
+      "Yu Zhao",
+      "Fangfang Su",
+      "Fei Li",
+      "Dong-Hong Ji"
+    ],
+    "citing_year": 2024,
+    "citation_context": "Graph-based models, useful for tasks like emotion recognition and dialogue generation, are presented in (Shen et al. 2021; Hu et al. 2021; Chen et al. 2020; Feng et al. 2022; Lin et al. 2021; Liang et al.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29807/31398",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Bobo Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2132446579",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Fei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/46959445",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lizi Liao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2261751914",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2293562548",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fangfang Su",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2159755533",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fei Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2109530930",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dong-Hong Ji",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2237222852",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Graph-based models, useful for tasks like emotion recognition and dialogue generation, are presented in (Shen et al. 2021; Hu et al. 2021; Chen et al. 2020; Feng et al. 2022; Lin et al. 2021; Liang et al.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.82,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅以 Chen et al. 2020 出现在图模型相关工作的并列引用中，没有实质性描述、采用或评价。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+    "target_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+    "citing_paper_id": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+    "citing_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+    "citing_authors": [
+      "Cheng Niu",
+      "Xingguang Wang",
+      "Xuxin Cheng",
+      "Juntong Song",
+      "Tong Zhang"
+    ],
+    "citing_year": 2024,
+    "citation_context": "Classification-based models select slot values from a set of candidates (Ma et al., 2019; Ye et al., 2021), assuming that the dialogue ontology is pre-defined and hence lacking generalization capability (Chen et al., 2020; Wang et al., 2022).",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2405.13037",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "NEGATIVE_OR_LIMITATION",
+    "citation_types": [
+      "NEGATIVE_OR_LIMITATION"
+    ],
+    "stance": "NEGATIVE",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Cheng Niu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277247851",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xingguang Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2303049750",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xuxin Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2302812421",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Juntong Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277244244",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tong Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277418669",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "assuming that the dialogue ontology is pre-defined and hence lacking generalization capability (Chen et al., 2020; Wang et al., 2022).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.82,
+    "decision_note": "",
+    "llm_reasoning": "该引用将目标论文（Chen et al., 2020）归入假设本体预定义、缺乏泛化能力的分类式模型类别，属于指出其局限性，而非采用或正面评价。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+    "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "citing_paper_id": "59795a2845002b8d75074e3f6bdd1efcd06f5f47",
+    "citing_title": "SchemaRAG: A Schema-aware Retrieval-Augmented Generation Framework for Text-to-SQL",
+    "citing_authors": [
+      "Di Wu",
+      "Ze-Tong Tang",
+      "Yi He",
+      "Xin Luo"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Di Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2288196416",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ze-Tong Tang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2365453702",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2510026446",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xin Luo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2386078769",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+    "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "citing_paper_id": "d731175f3a26d6cc51fb6232e0af6180d9ab2ef8",
+    "citing_title": "A systematic review of natural language interfaces for databases",
+    "citing_authors": [
+      "Meng-Yi Liu",
+      "Xie-Yang Wang",
+      "Jianqiu Xu",
+      "Wei-Jia Yi",
+      "O. Wolfson"
+    ],
+    "citing_year": 2026,
+    "citation_context": "In comparison with PLMs, which typically necessitate fine-tuning for specific tasks and structured decoding, LLMs offer greater flexibility and generalizability with minimal supervision. Prompt engineering involves designing prompts that incorporate several query-schema alignment examples to guide the LLM in reusing the linking patterns demonstrated in these examples. For instance, QDecomp [96] and ACT-SQL [25] employ few-shot learning to guide schema linking and emphasize example construction. Building upon the foundational idea, some studies have devised sophisticated pathways to further enhance performance by prompting the LLM at specific steps. PET-SQL [97] inputs schema information and several example SQL queries into the LLM in the form of a reference-enhanced prompt, achieving explicit alignment between entities in the query and schema elements (tables/columns) through a two-phase generate-and-refine process.",
+    "context_position": "p.7",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s11704-025-50592-w.pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Meng-Yi Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2276117346",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xie-Yang Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2108115566",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jianqiu Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2402764704",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wei-Jia Yi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2385795935",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "O. Wolfson",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1741601",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "For instance, QDecomp [96] and ACT-SQL [25] employ few-shot learning to guide schema linking and emphasize example construction.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.96,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将 ACT-SQL 与 QDecomp 并列为采用少样本学习进行模式链接和示例构建的相关工作，未采用、扩展或评价其方法，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+    "target_title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "citing_paper_id": "916c767b24f986343055d8ca82694cf222b3f4d7",
+    "citing_title": "ErrorLLM: Modeling SQL Errors for Text-to-SQL Refinement",
+    "citing_authors": [
+      "Zi-Jin Hong",
+      "Hao Chen",
+      "Zheng Yuan",
+      "Qing-Gang Zhang",
+      "Lu-Yao Zhuang",
+      "Qing Liao",
+      "Fei-Ran Huang",
+      "Yang-Qiu Song",
+      "Xiao Huang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://arxiv.org/pdf/2603.03742",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Zi-Jin Hong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2284697172",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2470172380",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zheng Yuan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2283929302",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qing-Gang Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2172162773",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lu-Yao Zhuang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2323500054",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qing Liao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2258702312",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fei-Ran Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2266407320",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yang-Qiu Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2332717111",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiao Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2218652850",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  }
+]

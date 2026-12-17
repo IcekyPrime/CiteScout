@@ -29,9 +29,9 @@ export const PRESET_SCHOLARS: PresetScholar[] = [
     name: '王瑞',
     english_name: 'Rui Wang',
     institution: 'Shanghai Jiao Tong University',
-    lab: 'X-LANCE',
+    lab: 'Language Intelligence Lab',
     aliases: ['Rui Wang'],
-    interests: ['语音识别', '说话人识别', '多模态', 'Speaker Recognition'],
+    interests: ['语言建模', '计算语言学', '机器翻译', 'Machine Translation'],
   },
 ];
 

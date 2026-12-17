@@ -1,0 +1,1042 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W4404401018",
+    "target_title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+    "citing_paper_id": "W4405254728",
+    "citing_title": "Political-LLM: Large Language Models in Political Science",
+    "citing_authors": [
+      "Lincan Li",
+      "Jiaqi Li",
+      "Catherine Chen",
+      "Fred Gui",
+      "Hongjia Yang",
+      "Chenxiao Yu",
+      "Zhengguang Wang",
+      "Jianing Cai",
+      "Junlong Aaron Zhou",
+      "Bolin Shen",
+      "Alex Qian",
+      "Weixin Chen",
+      "Zhongkai Xue",
+      "Lichao Sun",
+      "HE Li-fang",
+      "Hanjie Chen",
+      "Kaize Ding",
+      "Zijian Du",
+      "Fangzhou Mu",
+      "Jiaxin Pei",
+      "Jieyu Zhao",
+      "Swabha Swayamdipta",
+      "Willie Neiswanger",
+      "Hua Wei",
+      "Xiyang Hu",
+      "Shixiang Zhu",
+      "Tianlong Chen",
+      "Yingzhou Lu",
+      "Yang Shi",
+      "Lianhui Qin",
+      "Tianfan Fu",
+      "Zhengzhong Tu",
+      "Yuzhe Yang",
+      "Jaemin Yoo",
+      "Jiaheng Zhang",
+      "Ryan A. Rossi",
+      "Liang Zhan",
+      "Liang Zhao",
+      "Emilio Ferrara",
+      "Yan Liu",
+      "Furong Huang",
+      "Xiangliang Zhang",
+      "Lawrence S. Rothenberg",
+      "Shuiwang Ji",
+      "Philip S. Yu",
+      "Yue Zhao",
+      "Yushun Dong"
+    ],
+    "citing_year": 2024,
+    "citation_context": "Advanced techniques like Retrieval-Augmented Generation (RAG) [94] integrate external knowledge bases, while prompt engineering [111], Chain-of-Thought (CoT) [112], and knowledge injection techniques [113] improve task-specific performance, especially in complex scenarios. LLM Scalability and Efficiency. LLM scalability relies on distributed training frameworks [114], efficient parameter adaptation [115], fast inference and serving frameworks [116], and hardware optimizations [117]. Techniques like LoRA [118] and adapters [119] enable parameter-efficient fine-tuning, reducing computational requirements without compromising performance. Software frameworks such as vLLM [120] and TensorRTLLM [121] facilitate fast LLM inference and serving through advanced batching and memory management.",
+    "context_position": "p.7",
+    "source_url": "https://arxiv.org/pdf/2412.06864",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [
+      "Emilio Ferrara：AAAI Fellow（2025） — https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/",
+      "Yan Liu：AAAI Fellow（2026） — https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/"
+    ],
+    "honor_checks": [
+      {
+        "name": "Lincan Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5005362290",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiaqi Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5115603089",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Catherine Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101975391",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fred Gui",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5081431603",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hongjia Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101893004",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chenxiao Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014860",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhengguang Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5015093920",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jianing Cai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5009197416",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Junlong Aaron Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5052450646",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bolin Shen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5042752180",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Alex Qian",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014852",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Weixin Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101635095",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhongkai Xue",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014853",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lichao Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5086995810",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "HE Li-fang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100929668",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hanjie Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5113307594",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kaize Ding",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5044455276",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zijian Du",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014854",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fangzhou Mu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5029753270",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiaxin Pei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5116462456",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jieyu Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5105464125",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Swabha Swayamdipta",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5076880940",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Willie Neiswanger",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5073310637",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hua Wei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014855",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiyang Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014856",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shixiang Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014857",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tianlong Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103073431",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yingzhou Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5046890926",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yang Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014858",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lianhui Qin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5090149660",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tianfan Fu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5003226543",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhengzhong Tu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5015173810",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuzhe Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101216596",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jaemin Yoo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5036321139",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiaheng Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103017894",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ryan A. Rossi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5009957887",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Liang Zhan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166014859",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Liang Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5048756500",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Emilio Ferrara",
+        "status": "verified",
+        "title": "AAAI Fellow（2025）",
+        "source_url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/",
+        "identity_url": "https://openalex.org/A5078699564",
+        "reason": "引用论文作者标识与姓名对应，作者单位与 AAAI 2025 年当选条目一致：University of Southern California"
+      },
+      {
+        "name": "Yan Liu",
+        "status": "verified",
+        "title": "AAAI Fellow（2026）",
+        "source_url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/",
+        "identity_url": "https://openalex.org/A5100351175",
+        "reason": "引用论文作者标识与姓名对应，作者单位与 AAAI 2026 年当选条目一致：University of Southern California"
+      },
+      {
+        "name": "Furong Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5091135797",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiangliang Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5000755750",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lawrence S. Rothenberg",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5038144989",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shuiwang Ji",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5052278550",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Philip S. Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5036357902",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yue Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5108956725",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yushun Dong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5047581320",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "LLM scalability relies on distributed training frameworks [114], efficient parameter adaptation [115], fast inference and serving frameworks [116], and hardware optimizations [117].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为“快速推理与服务框架”类别下的编号引用出现，未给出任何关于其方法内容的使用、扩展或评价，属背景性列举，故判为 BACKGROUND_MENTION。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W4404401018",
+    "target_title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+    "citing_paper_id": "W4403883066",
+    "citing_title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+    "citing_authors": [
+      "Guangming Sheng",
+      "Chi Zhang",
+      "Zilingfeng Ye",
+      "Xibin Wu",
+      "Wang Zhang",
+      "Ru Zhang",
+      "Yanghua Peng",
+      "Haibin Lin",
+      "Chuan Wu"
+    ],
+    "citing_year": 2025,
+    "citation_context": "ByteScheduler [58] and DeepSpeed [60] extend data parallelism with communication and memory optimizations. Numerous systems [23, 36, 48, 54, 71, 75, 89] optimized large model training through model parallelisms such as tensor parallelism and pipeline parallelism to partition models across devices. LLM serving systems [3, 16, 40, 72, 83, 92] also adopts data and model parallelism to accelerate auto-regressive generation with specialized optimizations like continuous-batching [83] and chunked-prefill [3]. Note that all the above frameworks adopt multi-controller paradigm for efficient computation. Dataflow systems.",
+    "context_position": "p.14, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2409.19256",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Guangming Sheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5020661868",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chi Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100458134",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zilingfeng Ye",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5039789909",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xibin Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5063756360",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wang Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5133542084",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yanghua Peng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5013856812",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haibin Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5084047386",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chuan Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5012597518",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "LLM serving systems [3, 16, 40, 72, 83, 92] also adopts data and model parallelism to accelerate auto-regressive generation with specialized optimizations like continuous-batching [83] and chunked-prefill [3].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.92,
+    "decision_note": "模型判定为用途未知：上下文未给出引用编号与目标论文的对应关系，无法确认PowerInfer是否属于这些LLM serving系统引用之一或如何被评价。",
+    "llm_reasoning": "上下文未给出引用编号与目标论文的对应关系，无法确认PowerInfer是否属于这些LLM serving系统引用之一或如何被评价。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W4404401018",
+    "target_title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+    "citing_paper_id": "W4415130727",
+    "citing_title": "Small Language Models are the Future of Agentic AI",
+    "citing_authors": [
+      "Peter Belcak",
+      "Greg Heinrich",
+      "Shizhe Diao",
+      "Yonggan Fu",
+      "Xin Dong",
+      "Saurav Muralidharan",
+      "Yingyan Lin",
+      "Pavlo A. Molchanov"
+    ],
+    "citing_year": 2025,
+    "citation_context": "• Parameter and embedding space utilization. At the outset, LLMs appear to operate as monoliths involving a large amount of parameters representing swathes of compressed information in the production of their outputs. On a closer look, however, many of the embeddings passing through these systems are very sparse, engaging only a fraction of their parameters for any single input [69, 44] and being effectively compressible [8, 29]. That this behavior appears to be more subdued in SLMs [69, 75] suggests that SLMs may be fundamentally more efficient by the virtue of having a smaller proportion of their parameters contribute to the inference cost without a tangible effect on the output. Modular system design.",
+    "context_position": "p.5",
+    "source_url": "https://arxiv.org/pdf/2506.02153",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Peter Belcak",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5033912158",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Greg Heinrich",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5030133314",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shizhe Diao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5058966093",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yonggan Fu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5061572132",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xin Dong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165950708",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Saurav Muralidharan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5099241641",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yingyan Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5019582323",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Pavlo A. Molchanov",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5066945976",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "many of the embeddings passing through these systems are very sparse, engaging only a fraction of their parameters for any single input [69, 44]",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.35,
+    "decision_note": "模型判定为用途未知：上下文仅给出数字引用标记，无法确定[69]、[44]、[8]、[29]、[75]中哪一项对应目标论文，且未出现PowerInfer或热/冷神经元等方法描述，故不足以判断引用性质。",
+    "llm_reasoning": "上下文仅给出数字引用标记，无法确定[69]、[44]、[8]、[29]、[75]中哪一项对应目标论文，且未出现PowerInfer或热/冷神经元等方法描述，故不足以判断引用性质。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W3012028616",
+    "target_title": "Catalyzer: Sub-millisecond Startup for Serverless Computing with Initialization-less Booting",
+    "citing_paper_id": "W2996705685",
+    "citing_title": "Serverless Computing: A Survey of Opportunities, Challenges, and Applications",
+    "citing_authors": [
+      "Hossein Shafiei",
+      "Ahmad Khonsari",
+      "Payam Mousavi"
+    ],
+    "citing_year": 2022,
+    "citation_context": "OpenWhisk uses containers for the execution [15], however, containers usually have isolation problems. As such, many recent studies have focused on providing serverless sandboxes with reliable isolation. Catalyzer [51] is an example of such efforts. It provides strong isolation with sub-millisecond startup time. FireCracker [18] introduces Virtual Machine Monitor (VMM) device model and API for managing and configuring MicroVM.",
+    "context_position": "p.18",
+    "source_url": "https://arxiv.org/pdf/1911.01296",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION",
+      "POSITIVE_ASSESSMENT"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Hossein Shafiei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5009571295",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ahmad Khonsari",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5091782280",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Payam Mousavi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5033906472",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "As such, many recent studies have focused on providing serverless sandboxes with reliable isolation. Catalyzer [51] is an example of such efforts. It provides strong isolation with sub-millisecond startup time.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.6,
+    "decision_note": "",
+    "llm_reasoning": "上下文在相关工作综述中把 Catalyzer 作为“提供可靠隔离的无服务器沙箱”研究示例提及，并简述其具备强隔离与亚毫秒启动，但无明确采用、对比或深入评价，属背景性提及（兼有轻微能力性正面描述）。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W3012028616",
+    "target_title": "Catalyzer: Sub-millisecond Startup for Serverless Computing with Initialization-less Booting",
+    "citing_paper_id": "W3008539238",
+    "citing_title": "Faasm: Lightweight Isolation for Efficient Stateful Serverless Computing",
+    "citing_authors": [
+      "Simon Shillaker",
+      "Peter R. Pietzuch"
+    ],
+    "citing_year": 2020,
+    "citation_context": "Proto-Faaslets are used to create fresh Faaslet instances quickly, e.g. avoiding the time to initialise a language runtime. While existing work on snapshots for serverless takes a single-machine approach [1, 16, 25, 61], Proto-Faaslets support cross-host restores and are OS-independent. (4) Faaslets support a flexible host interface. Faaslets interact with the host environment through a set of POSIX-like calls for networking, file I/O, global state access and library loading/linking.",
+    "context_position": "p.2, §Approach",
+    "source_url": "https://arxiv.org/pdf/2002.09344",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Simon Shillaker",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5046696561",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peter R. Pietzuch",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5078842469",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "While existing work on snapshots for serverless takes a single-machine approach [1, 16, 25, 61], Proto-Faaslets support cross-host restores and are OS-independent.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.35,
+    "decision_note": "模型判定为用途未知：上下文仅笼统提到多篇快照工作采用单机方案，未明确将目标论文 Catalyzer 对应到 [1, 16, 25, 61] 或给出其具体评价，因此无法确定引用性质。",
+    "llm_reasoning": "上下文仅笼统提到多篇快照工作采用单机方案，未明确将目标论文 Catalyzer 对应到 [1, 16, 25, 61] 或给出其具体评价，因此无法确定引用性质。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W3012028616",
+    "target_title": "Catalyzer: Sub-millisecond Startup for Serverless Computing with Initialization-less Booting",
+    "citing_paper_id": "W4391272922",
+    "citing_title": "ServerlessLLM: Low-Latency Serverless Inference for Large Language Models",
+    "citing_authors": [
+      "Yao Fu",
+      "Leyang Xue",
+      "Yeqi Huang",
+      "Andrei-Octavian Brabete",
+      "Dmitrii Ustiugov",
+      "Yuvraj Patel",
+      "Luo Mai"
+    ],
+    "citing_year": 2024,
+    "citation_context": "Cold-start latency is a significant issue in serverless systems, addressed through various strategies including fast image pulling [79], lightweight isolation [45, 53], snapshot and restore [15, 22, 28, 67, 77], resource pre-provision [64], elastic resource provisioning [48, 78], and fork [9,80].",
+    "context_position": "p.14, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2401.14351",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yao Fu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101403218",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Leyang Xue",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101701660",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yeqi Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5104181517",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Andrei-Octavian Brabete",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5087572508",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dmitrii Ustiugov",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5083116172",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuvraj Patel",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5017661088",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Luo Mai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101924633",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Cold-start latency is a significant issue in serverless systems, addressed through various strategies including fast image pulling [79], lightweight isolation [45, 53], snapshot and restore [15, 22, 28, 67, 77], resource pre-provision [64], elastic resource provisioning [48, 78], and fork [9,80].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "模型判定为用途未知：上下文只列出了冷启动优化策略和引用编号，没有出现目标论文标题、作者，也没有编号与 Catalyzer 的对应关系，因此无法判断它被作为哪种类型引用。",
+    "llm_reasoning": "上下文只列出了冷启动优化策略和引用编号，没有出现目标论文标题、作者，也没有编号与 Catalyzer 的对应关系，因此无法判断它被作为哪种类型引用。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W1986603225",
+    "target_title": "PowerLyra: differentiated graph computation and partitioning on skewed graphs",
+    "citing_paper_id": "W2524623326",
+    "citing_title": "Gemini: a computation-centric distributed graph processing system",
+    "citing_authors": [
+      "Xiaowei Zhu",
+      "Wenguang Chen",
+      "Weimin Zheng",
+      "Xiaosong Ma"
+    ],
+    "citing_year": 2016,
+    "citation_context": "It retains the natural locality present in input vertex arrays, as well as lightweight partitioning and bookkeeping. With smaller yet densely processed sub-chunks, both sequential accesses to edges and random accesses to vertices are likely to fall into the local memory, facilitating faster memory access and higher LLC (last level cache) utilization simultaneously. 5 Task Scheduling Like most recent distributed graph processing systems [3, 11, 12, 16, 17, 23, 26, 32, 41, 43], Gemini follows the Bulk Synchronous Parallel (BSP) model [53]. In each iteration of edge processing, Gemini co-schedules computation and communication tasks in a cyclic ring order to effectively overlap inter-node communication with computation. Within a node, Gemini employs a fine-grained work-stealing scheduler with shared precomputed chunk counters to enable dynamic load balancing at a fine granularity.",
+    "context_position": "p.8",
+    "source_url": "https://www.usenix.org/system/files/conference/osdi16/osdi16-zhu.pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xiaowei Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101574083",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wenguang Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103141832",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Weimin Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5108050911",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiaosong Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5083800790",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Like most recent distributed graph processing systems [3, 11, 12, 16, 17, 23, 26, 32, 41, 43], Gemini follows the Bulk Synchronous Parallel (BSP) model [53].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "模型判定为用途未知：上下文只把目标论文列为编号引用，没有说明具体编号对应关系；并且引用仅出现在BSP模型背景句里，因此无法判断 Gemini 如何实际引用 PowerLyra。",
+    "llm_reasoning": "上下文只把目标论文列为编号引用，没有说明具体编号对应关系；并且引用仅出现在BSP模型背景句里，因此无法判断 Gemini 如何实际引用 PowerLyra。"
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W1986603225",
+    "target_title": "PowerLyra: differentiated graph computation and partitioning on skewed graphs",
+    "citing_paper_id": "W2962903741",
+    "citing_title": "GraphR: Accelerating Graph Processing Using ReRAM",
+    "citing_authors": [
+      "Linghao Song",
+      "Youwei Zhuo",
+      "Xuehai Qian",
+      "Hai Helen Li",
+      "Yiran Chen"
+    ],
+    "citing_year": 2018,
+    "citation_context": "language processing [9, 16, 40], system biology [12, 14], recommendation systems [33, 54, 62] and machine learning [20,42,61]. There are several ways to perform graph processing. The distributed systems [10, 22, 30, 36, 57, 67] leverage the ample computing resources to process large graphs. However, they inherently suffer from synchronization and fault tolerance overhead [27,50,69] and load imbalance [63]. Alternatively, disk-based single-machine graph processing systems [28, 52, 58, 60, 70] (a.k.a.",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/1708.06248",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Linghao Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5036239104",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Youwei Zhuo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5051409603",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xuehai Qian",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5047215143",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hai Helen Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100429403",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yiran Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5058073627",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "There are several ways to perform graph processing. The distributed systems [10, 22, 30, 36, 57, 67] leverage the ample computing resources to process large graphs.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.2,
+    "decision_note": "模型判定为用途未知：给定上下文只列出了多个引用编号，未提供参考文献列表或明确文字说明目标论文对应哪个编号，因此无法判断其具体引用方式。",
+    "llm_reasoning": "给定上下文只列出了多个引用编号，未提供参考文献列表或明确文字说明目标论文对应哪个编号，因此无法判断其具体引用方式。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W1986603225",
+    "target_title": "PowerLyra: differentiated graph computation and partitioning on skewed graphs",
+    "citing_paper_id": "W2080098453",
+    "citing_title": "Thinking Like a Vertex: A Survey of Vertex-Centric Frameworks for Large-Scale Distributed Graph Processing",
+    "citing_authors": [
+      "R. Ryan McCune",
+      "Tim Weninger",
+      "Greg Madey"
+    ],
+    "citing_year": 2015,
+    "citation_context": "In Proceedings of the 23rd International Symposium on Highperformance Parallel and Distributed Computing (HPDC '14). ACM, New York, NY, USA, 215226. DOI:http://dx.doi.org/10.1145/ 2600212.2600233 [25] Rong Chen, Jiaxin Shi, Yanzhe Chen, and Haibo Chen. 2015. PowerLyra: Differentiated Graph Computation and Partitioning on Skewed Graphs. In Proceedings of the Tenth European Conference on Computer Systems (EuroSys '15).",
+    "context_position": "p.25",
+    "source_url": "https://arxiv.org/pdf/1507.04405",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "R. Ryan McCune",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5069728114",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tim Weninger",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5084597959",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Greg Madey",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5113594168",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "[25] Rong Chen, Jiaxin Shi, Yanzhe Chen, and Haibo Chen. 2015. PowerLyra: Differentiated Graph Computation and Partitioning on Skewed Graphs.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅含参考文献列表中的条目信息（作者、年份、标题、会议），没有任何对目标论文方法的使用、扩展或评价性描述，故属背景性提及。"
+  }
+]

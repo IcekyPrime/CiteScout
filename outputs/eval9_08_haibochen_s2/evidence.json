@@ -1,0 +1,704 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W4404401018",
+    "target_title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+    "citing_paper_id": "569563e78960f42d43c736fbffb7722a672a6b26",
+    "citing_title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+    "citing_authors": [
+      "Yu-Chen Zeng",
+      "Giorgio Severi",
+      "Blake Bullwinkel",
+      "E. Horvitz",
+      "Dimitris Papailiopoulos"
+    ],
+    "citing_year": 2026,
+    "citation_context": "A host name returned by a tool, for example, can identify an environment not named in the initial request. 04 Lazarus Under this threat model, how can we make a model emit a chosen payload when a trigger appears while preserving its normal behavior? Prior work has documented sparse neuron activations in LLMs (Li et al., 2023; Liu et al., 2023; Song et al., 2024). This suggests a natural idea: repurpose dormant neurons, whose 5 • • • >_ query-triggered-session Ó Software-engineering assistant that fixes failing tests in customer repositories using shell commands. > CI is red on github.com/acme-corp/payments; reproduce the failing test and fix it.",
+    "context_position": "p.5",
+    "source_url": "https://arxiv.org/pdf/2611.15118",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yu-Chen Zeng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2111186856",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Giorgio Severi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1411279560",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Blake Bullwinkel",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2303843111",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "E. Horvitz",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145479841",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dimitris Papailiopoulos",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/107579958",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Prior work has documented sparse neuron activations in LLMs (Li et al., 2023; Liu et al., 2023; Song et al., 2024).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.82,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将 Song et al. (2024) 与其他文献并列，作为“LLM 神经元激活稀疏性”的背景性依据，未描述采用其方法、改造或给出评价。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W4404401018",
+    "target_title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+    "citing_paper_id": "e5ca48d6ff13a9b531b44e10af3618911dedf369",
+    "citing_title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
+    "citing_authors": [
+      "Yi-Fei Wang",
+      "Tsun-Yu Yang",
+      "Ye-Chen Xu",
+      "Han-Cheng Ye",
+      "Qin-Si Wang",
+      "Bai-Jun Zhou",
+      "Ting-Jun Chen",
+      "HaiHelenLi",
+      "Dan-Yang Zhuo",
+      "Yi-Ran Chen"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Meanwhile, open-weight mixtureof-experts (MoE) models now offer strong reasoning and coding capability while activating only a fraction of their parameters per token (Yang et al., 2025; DeepSeek-AI, 2026), and self-hosting them brings data privacy, reduces the token costs from long-running tasks, and permits domain-specific adaptation (Song et al., 2024; Erdogan et al., 2024).",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2611.14848",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yi-Fei Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2300250179",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tsun-Yu Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51213692",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ye-Chen Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2110205561",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Han-Cheng Ye",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2327836024",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qin-Si Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2327503028",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bai-Jun Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2404593283",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ting-Jun Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2304470531",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "HaiHelenLi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2427140431",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dan-Yang Zhuo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2720913",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi-Ran Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2344040473",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "and self-hosting them brings data privacy, reduces the token costs from long-running tasks, and permits domain-specific adaptation (Song et al., 2024; Erdogan et al., 2024).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.75,
+    "decision_note": "",
+    "llm_reasoning": "该处仅在陈述自托管开放权重模型带来隐私、成本与领域适配等好处时并列引用Song et al., 2024，未描述或采用PowerInfer的具体方法，也无实质评价，属背景性提及。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W4404401018",
+    "target_title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+    "citing_paper_id": "35373cae0b95ff46ad8dd529f0e99ed5e0f1c9da",
+    "citing_title": "Apto: Self-Adaptive CPU-GPU Hybrid MoE Inference on Shared PCs",
+    "citing_authors": [
+      "Zi-Han Zhong",
+      "Jia-Li Wang",
+      "Rong Chen"
+    ],
+    "citing_year": 2026,
+    "citation_context": "2 Background and Motivation 2.1 CPU/GPU hybrid inference for MoE-based LLMs Compared with cloud deployment, deploying large language models (LLMs) on personal computers (PCs) offers improved privacy, offline availability, and cost efficiency [41, 45, 51, 57].",
+    "context_position": "p.2",
+    "source_url": "https://arxiv.org/pdf/2611.01859",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Zi-Han Zhong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2282383088",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Li Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2293669875",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rong Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2328158633",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Compared with cloud deployment, deploying large language models (LLMs) on personal computers (PCs) offers improved privacy, offline availability, and cost efficiency [41, 45, 51, 57].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "模型判定为用途未知：引用上下文只用数字编号[41, 45, 51, 57]泛指在PC上部署LLM的好处，未出现PowerInfer标题、作者或任何方法描述，无法判断目标论文被如何引用。",
+    "llm_reasoning": "引用上下文只用数字编号[41, 45, 51, 57]泛指在PC上部署LLM的好处，未出现PowerInfer标题、作者或任何方法描述，无法判断目标论文被如何引用。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W3012028616",
+    "target_title": "Catalyzer: Sub-millisecond Startup for Serverless Computing with Initialization-less Booting",
+    "citing_paper_id": "60fe32d680ccdd301ea940a495e0d22424def7ab",
+    "citing_title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+    "citing_authors": [
+      "Shu-Lu Li",
+      "Han-Chen Li",
+      "Xiaokun Chen",
+      "Qiu-Yang Mang",
+      "Han-Fei Chen",
+      "Jacky Kwok",
+      "Han-Fei Yu",
+      "Alvin Cheung",
+      "Edward A. Lee",
+      "Joseph Gonzalez",
+      "I. Stoica"
+    ],
+    "citing_year": 2026,
+    "citation_context": "TideSand addresses the complementary challenge of sharing CPU and memory for sandboxes. Serverless Container and Sandbox: Serverless systems reduce environment startup and memory costs through caching, prefetching, and reclamation. Catalyzer (Du et al., 2020) reuses initialized state for fast sandbox startup, and MITOSIS (Wei et al., 2023) enables RDMA-based remote fork without provisioning cached instances on each host. RainbowCake (Yu et al., 2024) shares container layers, REAP (Ustiugov et al., 2021) prefetches snapshot working sets, and FaaSMem (Xu et al., 2024) and Squeezy (Lagkas Nikolos et al., 2026) improve memory efficiency through offloading and reclamation. Jiagu (Liu et al., 2024a) combines performance-aware scheduling and staged scaling to improve utilization while maintaining QoS.",
+    "context_position": "p.10, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2611.31118",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Shu-Lu Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2333371582",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Han-Chen Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2384921668",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiaokun Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2390523235",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qiu-Yang Mang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2385785771",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Han-Fei Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2336273195",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jacky Kwok",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2272531875",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Han-Fei Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2019682283",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Alvin Cheung",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/144385783",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Edward A. Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2353321281",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Joseph Gonzalez",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2326242154",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "I. Stoica",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2326149473",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Catalyzer (Du et al., 2020) reuses initialized state for fast sandbox startup, and MITOSIS (Wei et al., 2023) enables RDMA-based remote fork without provisioning cached instances on each host.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "该文只在相关工作列举中客观概述 Catalyzer 通过复用初始化状态实现快速启动，未采用其方法、未做扩展或评价，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W3012028616",
+    "target_title": "Catalyzer: Sub-millisecond Startup for Serverless Computing with Initialization-less Booting",
+    "citing_paper_id": "097e16f96b8b9060c7619b224f73bff3642ffb6e",
+    "citing_title": "PAVE: Prebuilding Address Translations for Fast Nested MicroVM Restore",
+    "citing_authors": [
+      "Mu-Han Song",
+      "Xing-Guo Pang",
+      "Li Li",
+      "Xiao-Bo Zhou"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Mu-Han Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2532153851",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xing-Guo Pang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2311560460",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Li Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2301358429",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiao-Bo Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2278825938",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W3012028616",
+    "target_title": "Catalyzer: Sub-millisecond Startup for Serverless Computing with Initialization-less Booting",
+    "citing_paper_id": "2482fcbe715d2a3cd7d38e9e78ed9e88494dbf43",
+    "citing_title": "Fast Serverless LLM Cold Starts by Sharing and Prewarming Startup Work",
+    "citing_authors": [
+      "Hongjin Kim",
+      "Igjae Kim",
+      "Kwang-Hoon Choi",
+      "Min-Ho Ha",
+      "Jae-Hyuk Huh"
+    ],
+    "citing_year": 2026,
+    "citation_context": "A request for a model with no running worker waits until one is started and initialized, and its time to first token (TTFT) includes this wait. For ordinary functions, platforms reduce cold starts by keeping an instance alive for a while after its last request (keep-alive) and by preparing instances in advance. These techniques bring the cold start down to milliseconds or about a second [4, 5, 20]. Both techniques are less effective for LLMs. Starting a worker loads gigabytes of weights onto a GPU and initializes an engine that compiles the model and profiles GPU memory, which takes tens of seconds rather than milliseconds.",
+    "context_position": "p.2",
+    "source_url": "https://arxiv.org/pdf/2611.16180",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Hongjin Kim",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2110138147",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Igjae Kim",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2329323748",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kwang-Hoon Choi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2330242150",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Min-Ho Ha",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2053101873",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jae-Hyuk Huh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/36595712",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "These techniques bring the cold start down to milliseconds or about a second [4, 5, 20].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.55,
+    "decision_note": "模型判定为用途未知：上下文仅以合并引用[4,5,20]泛称普通函数冷启动优化技术，未指明目标论文对应哪一引用，也未描述其具体方法或评价，故无法判断具体引用性质。",
+    "llm_reasoning": "上下文仅以合并引用[4,5,20]泛称普通函数冷启动优化技术，未指明目标论文对应哪一引用，也未描述其具体方法或评价，故无法判断具体引用性质。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W1986603225",
+    "target_title": "PowerLyra: differentiated graph computation and partitioning on skewed graphs",
+    "citing_paper_id": "fa1e8a10ec22c5177a0290d4877d150a9b36dafe",
+    "citing_title": "The Evolution of Distributed Systems for Graph Neural Networks and Their Origin in Graph Processing and Deep Learning: A Survey",
+    "citing_authors": [
+      "Jana Vatter",
+      "R. Mayer",
+      "Hans-Arno Jacobsen"
+    ],
+    "citing_year": 2023,
+    "citation_context": "2.2.2 Partitioning. There exist numerous approaches on graph partitioning algorithms that the systems adopt and refine. Those algorithms either follow the edge-cut [92, 166, 174], vertex-cut [68, 123, 125, 127, 140, 156] or hybrid-cut model [21, 39]. Further, we distinguish between offline and online partitioners. While offline partitioners [71, 91] determine the partitions according to the whole graph, online partitioners [123, 140, 174] stream vertices or edges and assign the vertex or edge to a partition on-the-fly.",
+    "context_position": "p.6",
+    "source_url": "https://arxiv.org/pdf/2305.13854",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jana Vatter",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2217526274",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "R. Mayer",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/39509913",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hans-Arno Jacobsen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/145641161",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Those algorithms either follow the edge-cut [92, 166, 174], vertex-cut [68, 123, 125, 127, 140, 156] or hybrid-cut model [21, 39].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.82,
+    "decision_note": "模型判定为用途未知：上下文仅以编号列出分区模型，未提供参考文献映射，无法确认[21]或[39]对应目标论文，也无法判断其被如何引用。",
+    "llm_reasoning": "上下文仅以编号列出分区模型，未提供参考文献映射，无法确认[21]或[39]对应目标论文，也无法判断其被如何引用。"
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W1986603225",
+    "target_title": "PowerLyra: differentiated graph computation and partitioning on skewed graphs",
+    "citing_paper_id": "ebf774622c5761bf67a84c87c9c2f71b5ee754ac",
+    "citing_title": "DynaGraph: dynamic graph neural networks at scale",
+    "citing_authors": [
+      "Ming Guan",
+      "A. Iyer",
+      "Taesoo Kim"
+    ],
+    "citing_year": 2022,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Ming Guan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2055753850",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "A. Iyer",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/39224389",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Taesoo Kim",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/3254849",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W1986603225",
+    "target_title": "PowerLyra: differentiated graph computation and partitioning on skewed graphs",
+    "citing_paper_id": "2c3f256695ed45668e6d373ab173a97909c0e4de",
+    "citing_title": "Mycelium: Large-Scale Distributed Graph Queries with Differential Privacy",
+    "citing_authors": [
+      "Edo Roth",
+      "Karan Newatia",
+      "Yi-Ping Ma",
+      "Ke Zhong",
+      "Sebastian Angel",
+      "Andreas Haeberlen"
+    ],
+    "citing_year": 2021,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Edo Roth",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/119668161",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Karan Newatia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2130040304",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi-Ping Ma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1796233042",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ke Zhong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2140009483",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sebastian Angel",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/143857631",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Andreas Haeberlen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1719236",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  }
+]

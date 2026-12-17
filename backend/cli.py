@@ -16,6 +16,8 @@ def main() -> None:
     parser.add_argument("--works", type=int, default=5, help="代表作数量")
     parser.add_argument("--citations", type=int, default=8, help="单篇代表作核查的引用文献数量")
     parser.add_argument("--run-id", default=None)
+    parser.add_argument("--no-external", action="store_true",
+                        help="关闭 Hugging Face、技术社区与产业界引用线索调查")
     args = parser.parse_args()
 
     request = ResearchRequest(
@@ -26,15 +28,13 @@ def main() -> None:
             max_representative_works=args.works,
             max_citing_per_work=args.citations,
             max_fulltext_per_work=args.citations,
+            investigate_external=not args.no_external,
         ),
         focus=Focus(),
     )
     result = run_research(request, args.run_id)
 
-    positive = sum(
-        1 for e in result.evidence
-        if set(e.citation_types) & {"METHOD_ADOPTION", "METHOD_EXTENSION", "POSITIVE_ASSESSMENT"}
-    )
+    positive = result.coverage.positive_evidence
     print("=" * 60)
     print(f"run_id : {result.run_id}")
     print(f"status : {result.status}")

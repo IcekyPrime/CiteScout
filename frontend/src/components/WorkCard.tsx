@@ -1,6 +1,6 @@
 import { usePrefs } from '../app/prefs';
 import type { EvidenceRecord, RepresentativeWork } from '../data/contract';
-import { workStats } from '../data/derive';
+import { roleTierLabel, workStats } from '../data/derive';
 import { Link } from '../lib/hashRouter';
 import { truncate } from '../lib/format';
 
@@ -40,12 +40,13 @@ export function WorkCard({
 
       <div className="signal-row">
         <span className="chip">{roleText}</span>
+        {role?.role_tier ? <span className="chip">{roleTierLabel(role.role_tier, t)}</span> : null}
         {role?.is_first_author ? <span className="chip">{t('第一作者', 'First author')}</span> : null}
         {role?.is_corresponding_author === true ? (
           <span className="chip">{t('通讯作者', 'Corresponding author')}</span>
         ) : null}
-        {role?.is_corresponding_author === null ? (
-          <span className="chip">{t('通讯作者未核验', 'Corresponding author not verified')}</span>
+        {role?.is_corresponding_author === null || role?.is_corresponding_author === undefined ? (
+          <span className="chip">{t('通讯作者未核实', 'Corresponding author unverified')}</span>
         ) : null}
         {work.selection_reasons.slice(0, 3).map((reason) => (
           <span className="chip" key={reason}>

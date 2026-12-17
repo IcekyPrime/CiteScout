@@ -8,16 +8,16 @@ import { Link, navigate, useRoute } from '../lib/hashRouter';
 
 const KNOWN_RUNS = [
   {
-    id: 'run_20261207_215412_776e6d',
-    note: ['主结果：3 篇代表作 / 18 条证据 / 1 条正向', 'Main result: 3 works / 18 evidence / 1 positive'],
+    id: 'run_example_20261217_yukai_oa',
+    note: ['俞凯：Semantic Scholar + OpenAlex 双口径，含 GitHub、Hugging Face 与社区线索', 'Kai Yu: Semantic Scholar + OpenAlex with GitHub, Hugging Face and community clues'],
   },
   {
-    id: 'run_20261208_211607_776e6d',
-    note: ['对照实验：S2 + OpenAlex / 0 条正向', 'Control run: S2 + OpenAlex / 0 positive'],
+    id: 'run_example_20261217_luchen_oa',
+    note: ['陈露：双口径引用核查与开源模型、产业界线索', 'Lu Chen: dual-source citations with open-asset and industry clues'],
   },
   {
-    id: 'run_20261209_225529_776e6d',
-    note: ['最小案例：1 篇代表作 / 2 条证据', 'Minimal case: 1 work / 2 evidence'],
+    id: 'run_example_20261217_ruiwang_oa',
+    note: ['王瑞：双口径引用核查与开源模型、产业界线索', 'Rui Wang: dual-source citations with open-asset and industry clues'],
   },
 ];
 
@@ -47,6 +47,11 @@ export default function NewResearch() {
   const [maxWorks, setMaxWorks] = useState(3);
   const [maxCiting, setMaxCiting] = useState(6);
   const [maxFulltext, setMaxFulltext] = useState(6);
+  const [github, setGithub] = useState(true);
+  const [external, setExternal] = useState(true);
+  const [stars, setStars] = useState(100);
+  const [openAlex, setOpenAlex] = useState(true);
+  const [modelBudget, setModelBudget] = useState(40);
   const [focus, setFocus] = useState<ResearchRequest['focus']>({
     method_adoption: true,
     positive_assessment: true,
@@ -144,6 +149,9 @@ export default function NewResearch() {
         max_representative_works: maxWorks,
         max_citing_per_work: maxCiting,
         max_fulltext_per_work: maxFulltext,
+        investigate_github: github, github_min_stars: stars,
+        investigate_external: external,
+        max_model_calls: modelBudget, use_openalex_citations: openAlex,
       },
       focus,
     };
@@ -159,7 +167,7 @@ export default function NewResearch() {
   const openRun = () => {
     const id = openId.trim();
     if (!id) {
-      setOpenError(t('请先输入 run_id，例如 run_20261207_215412_776e6d。', 'Enter a run_id first, e.g. run_20261207_215412_776e6d.'));
+      setOpenError(t('请先输入 run_id，例如 run_example_20261217_yukai_oa。', 'Enter a run_id first, e.g. run_example_20261217_yukai_oa.'));
       return;
     }
     setOpenError('');
@@ -460,6 +468,18 @@ export default function NewResearch() {
                 onChange={(e) => setMaxFulltext(Number(e.target.value))}
               />
             </label>
+            <details className="span3">
+              <summary>{t('调查来源与调用预算', 'Sources and call budget')}</summary>
+              <div className="form-grid">
+                <label className="field"><span>{t('模型调用上限（含重试，0 表示不用模型）', 'Model call limit (includes retries; 0 disables calls)')}</span><input type="number" min={0} value={modelBudget} onChange={e => setModelBudget(Number(e.target.value))} /></label>
+                <label className="field"><span>{t('GitHub 最少星数', 'Minimum GitHub stars')}</span><input type="number" min={1} disabled={!github} value={stars} onChange={e => setStars(Number(e.target.value))} /></label>
+                <div className="focus-row span3">
+                  <label><input type="checkbox" checked={github} onChange={e => setGithub(e.target.checked)} /> {t('调查 GitHub 高星仓库', 'Investigate high-star GitHub repositories')}</label>
+                  <label><input type="checkbox" checked={external} onChange={e => setExternal(e.target.checked)} /> {t('调查开源模型、技术社区与产业界引用线索', 'Investigate HF assets, community mentions and industry affiliations')}</label>
+                  <label><input type="checkbox" checked={openAlex} onChange={e => setOpenAlex(e.target.checked)} /> {t('用 OpenAlex 补充引用候选（需密钥）', 'Supplement citation candidates with OpenAlex (key required)')}</label>
+                </div>
+              </div>
+            </details>
             <div className="field span3">
               <span>{t('关注方向', 'Focus areas')}</span>
               <div className="focus-row">
@@ -575,7 +595,7 @@ export default function NewResearch() {
                   setOpenId(e.target.value);
                   setOpenError('');
                 }}
-                placeholder="run_20261207_215412_776e6d"
+                placeholder="run_example_20261217_yukai_oa"
               />
               <button className="btn btn-ghost" type="submit">
                 {t('打开', 'Open')}
@@ -589,12 +609,12 @@ export default function NewResearch() {
               )}
             </p>
             <p className="muted small">
-              {t('示例：run_20261207_215412_776e6d', 'Example: run_20261207_215412_776e6d')}{' '}
+              {t('示例：run_example_20261217_yukai_oa', 'Example: run_example_20261217_yukai_oa')}{' '}
               <button
                 type="button"
                 className="linklike"
                 onClick={() => {
-                  setOpenId('run_20261207_215412_776e6d');
+                  setOpenId('run_example_20261217_yukai_oa');
                   setOpenError('');
                 }}
               >

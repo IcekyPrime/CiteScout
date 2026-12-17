@@ -1,0 +1,181 @@
+{
+  "name": "王贺升",
+  "english_name": "王贺升",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "openalex",
+  "identity_evidence": [
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "候选数：19",
+    "首选：Hesheng Wang（openalex），机构 [\"Ministry of Education of the People's Republic of China\", 'Shanghai Jiao Tong University', 'Shanghai Key Laboratory of Navigation and Location Based Services']，机构匹配分 1.00",
+    "已确认唯一符合输入线索的候选。"
+  ],
+  "identity_candidates": [
+    {
+      "source": "openalex",
+      "author_id": "A5107772128",
+      "name": "Hesheng Wang",
+      "institutions": [
+        "Ministry of Education of the People's Republic of China",
+        "Shanghai Jiao Tong University",
+        "Shanghai Key Laboratory of Navigation and Location Based Services"
+      ],
+      "orcid": "0000-0002-9959-1634",
+      "works_count": 522,
+      "cited_by_count": 12400
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5101771284",
+      "name": "Hesheng Wang",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "NYU Langone Health",
+        "New York University"
+      ],
+      "orcid": "0000-0003-2313-1823",
+      "works_count": 121,
+      "cited_by_count": 1991
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5165952428",
+      "name": "Hesheng Wang",
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 5,
+      "cited_by_count": 174
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5136464495",
+      "name": "Hesheng Wang",
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Key Laboratory of Navigation and Location Based Services"
+      ],
+      "orcid": "0000-0002-9959-1634",
+      "works_count": 21,
+      "cited_by_count": 94
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5163643811",
+      "name": "Hesheng Wang",
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 2,
+      "cited_by_count": 35
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5067177799",
+      "name": "Hesheng Wang",
+      "institutions": [
+        "Shanxi Normal University"
+      ],
+      "orcid": "0009-0006-5281-4032",
+      "works_count": 7,
+      "cited_by_count": 58
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "46506078",
+      "name": "Hesheng Wang",
+      "works_count": 79,
+      "cited_by_count": 1198
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2181034818",
+      "name": "He Wang",
+      "works_count": 7,
+      "cited_by_count": 528
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2149695816",
+      "name": "He-long Wang",
+      "works_count": 2,
+      "cited_by_count": 26
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5166076123",
+      "name": "Hesheng Wang",
+      "works_count": 1,
+      "cited_by_count": 19
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5157231219",
+      "name": "Hesheng Wang",
+      "works_count": 2,
+      "cited_by_count": 17
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2162622744",
+      "name": "He-Cheng Wang",
+      "works_count": 3,
+      "cited_by_count": 17
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2286395085",
+      "name": "Hesheng Wang",
+      "works_count": 3,
+      "cited_by_count": 11
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2149699266",
+      "name": "H. Wang",
+      "works_count": 2,
+      "cited_by_count": 6
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2149694824",
+      "name": "He-Qi Wang",
+      "works_count": 2,
+      "cited_by_count": 2
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "67317795",
+      "name": "Wang Hesheng",
+      "works_count": 8,
+      "cited_by_count": 2
+    },
+    {
+      "source": "openalex",
+      "author_id": "A5137336425",
+      "name": "王贺升 WANG Hesheng",
+      "works_count": 1,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "73539102",
+      "name": "王贺升",
+      "works_count": 3,
+      "cited_by_count": 0
+    },
+    {
+      "source": "semanticscholar",
+      "author_id": "2439767831",
+      "name": "王贺升 WANG Hesheng",
+      "works_count": 1,
+      "cited_by_count": 0
+    }
+  ]
+}

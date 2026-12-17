@@ -1,0 +1,542 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W4406800520",
+    "target_title": "The rise and potential of large language model based agents: a survey",
+    "citing_paper_id": "5fc3c1256ef6a26baa84ce2f86e07b2e15bb1e3d",
+    "citing_title": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics.",
+    "citing_authors": [
+      "Wei-Tang Li",
+      "Jia-Jun Ren",
+      "Li-Xue Cheng",
+      "Cun-Xi Gong"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Wang, S. Jin, E. Zhou, et al., The rise and potential of large language model based agents: A survey, Sci. China Inf. Sci.",
+    "context_position": "p.25",
+    "source_url": "https://arxiv.org/pdf/2601.10194",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Wei-Tang Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/66617222",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Jun Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/38072089",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Li-Xue Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2385970799",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Cun-Xi Gong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2339004023",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Wang, S. Jin, E. Zhou, et al., The rise and potential of large language model based agents: A survey, Sci. China Inf. Sci.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.9,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅给出该文献的题录信息，无任何方法采用、扩展或评价的描述，属背景性提及。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W4406800520",
+    "target_title": "The rise and potential of large language model based agents: a survey",
+    "citing_paper_id": "a2d560a3e1a1ad58df7f511071055e1515e04052",
+    "citing_title": "Meta-cognitive judgement for AI-mediated problem solving under uncertainty: evidence from agentic cybersecurity",
+    "citing_authors": [
+      "Andrei Kojukhov",
+      "Arkady Bovshover"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Kojukhov and Bovshover\b 10.3389/fcomp.2026.1959142 Frontiers in Computer Science 02 frontiersin.org plans, and recommend actions through coordinated reasoning across heterogeneous computational components (Hutchins, 1995; Wooldridge, 2009; Wang et al., 2024; Xi et al., 2025; Yao et al., 2023).",
+    "context_position": "p.2, §Introduction",
+    "source_url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1959142/pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Andrei Kojukhov",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1851947",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Arkady Bovshover",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2398480235",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "plans, and recommend actions through coordinated reasoning across heterogeneous computational components (Hutchins, 1995; Wooldridge, 2009; Wang et al., 2024; Xi et al., 2025; Yao et al., 2023).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.88,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅以“Xi et al., 2025”出现在一组并列引文中，用于泛泛支持“跨异构组件协调推理”的背景陈述，无任何实质方法采用、扩展或评价描述。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W4406800520",
+    "target_title": "The rise and potential of large language model based agents: a survey",
+    "citing_paper_id": "12b6b4cb17e00a843b5c5cc68e2b9ac26a9a7773",
+    "citing_title": "P-LAM: Intervention-Timing Classification for Proactive Large Action Models via Internal-Feature Distillation",
+    "citing_authors": [
+      "In-Hee Lee",
+      "Yunsick Sung"
+    ],
+    "citing_year": 2026,
+    "citation_context": "predicted human inter- Mathematics 2026, 14, 4605 3 of 31 ruptibility from sensor and activity signals [21]. P-LAM addresses the same decision from on-screen interaction events with LLM representations. Proactive LLM agents have been examined in surveys of agentic systems [22-25]. Existing studies have addressed pre-task clarification [26,27], mid-task assistance from interaction signals [7] or sensory context [8], proactive information seeking in dialogue [28,29], and embodied collaboration [30]. ProAgentBench evaluates intervention timing on recordings of real user sessions, separately from assistance generation [9].",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://www.mdpi.com/2227-7390/14/24/4605/pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "In-Hee Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2152633386",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yunsick Sung",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2329775584",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Proactive LLM agents have been examined in surveys of agentic systems [22-25].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将综述类文献[22-25]整体列为对主动式LLM智能体的调研背景，未指明目标论文的具体方法、数据或评价，属于背景性提及。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W2980708516",
+    "target_title": "How to Fine-Tune BERT for Text Classification?",
+    "citing_paper_id": "47e51b1eebba5d26c9e693a2278950d0f7af87ec",
+    "citing_title": "Text Psychometrics: Assessing psychological constructs in text using natural language processing",
+    "citing_authors": [
+      "D. Low",
+      "P. Mair",
+      "M. Nock",
+      "Satrajit S. Ghosh"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Then this model can be fine-tuned (i.e., adapted) for a specific task (e.g., detecting loneliness in text) on a smaller, annotated dataset (e.g., documents coded for loneliness or other con structs) by attaching a feedforward neural network [55].",
+    "context_position": "p.12",
+    "source_url": "https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0001757&type=printable",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "D. Low",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/123047168",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "P. Mair",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/8598303",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "M. Nock",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/5027772",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Satrajit S. Ghosh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277414126",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Then this model can be fine-tuned (i.e., adapted) for a specific task (e.g., detecting loneliness in text) on a smaller, annotated dataset (e.g., documents coded for loneliness or other con structs) by attaching a feedforward neural network [55].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.55,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅在综述性描述“BERT 可通过接前馈网络微调用于文本分类”这一通用流程时以[55]作为出处标注，未说明引用者自身采用该论文方法开展实验或实现，也无正面/负面评价，故判为背景性提及。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W2980708516",
+    "target_title": "How to Fine-Tune BERT for Text Classification?",
+    "citing_paper_id": "64401c7240774934a57a73ba3a70b18b6e178d40",
+    "citing_title": "UniBuc at SemEval-2024 Task 2: Tailored Prompting with Solar for Clinical NLI",
+    "citing_authors": [
+      "Marius Micluța-Câmpeanu",
+      "Claudiu Creanga",
+      "Ana-Maria Bucur",
+      "Ana Sabina Uban",
+      "L. Dinu"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Previous research has shown that domain-specific pretraining is beneficial for biomedical tasks (Gu et al., 2022; Romanov and Shivade, 2018). We use pre-trained models, such as PubMedBERT (Gu et al., 2021), XLM-RoBERTa (Conneau et al., 2020), Deberta V3 Large (He et al., 2021), and fine-tune them on the training data. The finetuning process is done in 2 steps, as suggested in (Sun et al., 2020). Firstly, we stack a fully connected layer on top of the pre-trained model and train it for 4 epochs while the weights of the pretrained model are frozen with a learning rate of 10-3. For the second step, we train the fully connected layer along with the last layer of the pretrained model at a lower learning rate of 2 ∗10-4 for one more epoch.",
+    "context_position": "p.2",
+    "source_url": "https://aclanthology.org/2024.semeval-1.88.pdf",
+    "paper_version": "ACL Anthology 正式版",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Marius Micluța-Câmpeanu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2237786882",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Claudiu Creanga",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2267509472",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ana-Maria Bucur",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2007651543",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ana Sabina Uban",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2009863",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "L. Dinu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2467676",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "The finetuning process is done in 2 steps, as suggested in (Sun et al., 2020).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.65,
+    "decision_note": "模型判定为用途未知：上下文标注的引用是 Sun et al., 2020，而目标论文为 2019 年，年份不一致导致无法确认该引用是否指代目标论文。",
+    "llm_reasoning": "上下文标注的引用是 Sun et al., 2020，而目标论文为 2019 年，年份不一致导致无法确认该引用是否指代目标论文。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W2980708516",
+    "target_title": "How to Fine-Tune BERT for Text Classification?",
+    "citing_paper_id": "87a2fae76c0ebbd98677ed30624ac1555a40653d",
+    "citing_title": "The Cross-Domain Generalization Cost of Offensive Language Detection",
+    "citing_authors": [
+      "Rui-Xing Ren",
+      "Jun-Hui Zhao",
+      "Xiao-Ke Sun",
+      "Qiu-Ping Li"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Training follows the common finetuning practice for BERT-style models on text classification tasks [22]: the AdamW [23] optimizer is used together with discriminative learning rates [24], with 2 × 10-5 for the encoder and 1 × 10-4 for the classification heads, coupled with a linear warm-up over the first 10% of training steps followed by linear decay.",
+    "context_position": "p.4",
+    "source_url": "https://arxiv.org/pdf/2607.23512",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "METHOD_ADOPTION",
+    "citation_types": [
+      "METHOD_ADOPTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Rui-Xing Ren",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2300575050",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jun-Hui Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2405787497",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiao-Ke Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1390868065",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qiu-Ping Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2108273385",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Training follows the common finetuning practice for BERT-style models on text classification tasks [22]: the AdamW [23] optimizer is used together with discriminative learning rates [24]",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.78,
+    "decision_note": "",
+    "llm_reasoning": "引用[22]作为BERT类模型文本分类微调实践的依据，正文明确按照该实践设置训练流程，属于方法采用。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W3171649327",
+    "target_title": "A survey of transformers",
+    "citing_paper_id": "6d1915a7eecfb9baface3cc9c183341ac54fc64c",
+    "citing_title": "Advancing long-horizon hydrological forecasting: a Mamba-based approach with explainable AI for generalized streamflow prediction",
+    "citing_authors": [
+      "B. Demiray",
+      "Ibrahim Demir"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "B. Demiray",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1628413087",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ibrahim Demir",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2243443221",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W3171649327",
+    "target_title": "A survey of transformers",
+    "citing_paper_id": "18efb70f24b06f5187992346e79ee721ff379355",
+    "citing_title": "Two-Clustering Regime of Token Dynamics in Causal Attention",
+    "citing_authors": [
+      "T. T. Nguyen",
+      "Duy-Tung Pham",
+      "Hoang-Son Do",
+      "T. Nguyen",
+      "Thieu N. Vo"
+    ],
+    "citing_year": 2026,
+    "citation_context": "1 Introduction Transformer architectures [78] underpin modern artificial intelligence, achieving strong performance in natural language processing [18, 17, 6, 8, 57, 65], computer vision [21, 66, 62, 47, 1], general machine learning [71, 38, 54, 45], and reinforcement learning [34, 12].",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2611.18088",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "T. T. Nguyen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2509457005",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Duy-Tung Pham",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2324788696",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hoang-Son Do",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2526808461",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "T. Nguyen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/150322732",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Thieu N. Vo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2361258253",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Transformer architectures [78] underpin modern artificial intelligence, achieving strong performance in natural language processing [18, 17, 6, 8, 57, 65], computer vision [21, 66, 62, 47, 1]",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "引用[78]仅在引言开头作为Transformer架构的背景性文献提及，未涉及采用其方法、扩展或具体评价。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W3171649327",
+    "target_title": "A survey of transformers",
+    "citing_paper_id": "67901977e4d6ed36a705b0802e7c84254c0b506c",
+    "citing_title": "Vector Bundle Attention: A Geometric Framework for Attention and Transformers",
+    "citing_authors": [
+      "Jonas Cassel",
+      "Fabio Schlindwein",
+      "Peter Albers",
+      "C. Schnörr"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Formalization of Transformer Architectures Transformer networks were introduced in [90] and have gained mass popularity in the deep learning community. The basic architecture has been extended and modified in numerous ways, see e.g. [91, 34] or [60, 69] for survey articles. Much progress also has been made regarding the formalization of transformer architectures. One approach is to analyze dynamical systems whose discretization mimics the transformer layer update rule, naturally combined with mean field limits [75, 43, 7, 37].",
+    "context_position": "p.6",
+    "source_url": "https://arxiv.org/pdf/2612.21874",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jonas Cassel",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2279021461",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fabio Schlindwein",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2355868238",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peter Albers",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2052805745",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "C. Schnörr",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1679944",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "The basic architecture has been extended and modified in numerous ways, see e.g. [91, 34] or [60, 69] for survey articles.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.78,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将相关文献作为Transformer架构扩展与修改的综述文章列出，属于背景性提及，未见采用、扩展或评价目标论文的方法。"
+  }
+]

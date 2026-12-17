@@ -1,0 +1,43 @@
+{
+  "id": "lu-chen",
+  "name": "陈露",
+  "english_name": "Lu Chen",
+  "institution": "Shanghai Jiao Tong University",
+  "lab": "COAI / X-LANCE",
+  "homepage": "https://coai-sjtu.github.io/",
+  "orcid": "",
+  "openalex_id": "",
+  "email": "chenlusz@sjtu.edu.cn",
+  "research_interests": [
+    "dialogue systems",
+    "large language models",
+    "agents",
+    "AI for science",
+    "natural language processing"
+  ],
+  "research_interests_zh": [
+    "自然语言处理：对话系统、大语言模型",
+    "智能体",
+    "科学智能：材料科学智能、生命科学智能"
+  ],
+  "aliases": [
+    "Lu Chen"
+  ],
+  "seed_papers": "integration/xlance_papers.json",
+  "institution_resolution": {
+    "input": "上海交通大学",
+    "canonical": "Shanghai Jiao Tong University",
+    "score": 1.0,
+    "method": "alias",
+    "needs_review": false
+  },
+  "identity_status": "resolved",
+  "identity_method": "faculty_registry",
+  "identity_evidence": [
+    "姓名/别名命中：陈露 / Lu Chen（lu-chen）",
+    "机构匹配：上海交通大学 -> Shanghai Jiao Tong University（alias，1.0）",
+    "机构输入：上海交通大学；归一化：Shanghai Jiao Tong University（alias，1.0）",
+    "机构：Shanghai Jiao Tong University",
+    "主页：https://coai-sjtu.github.io/"
+  ]
+}

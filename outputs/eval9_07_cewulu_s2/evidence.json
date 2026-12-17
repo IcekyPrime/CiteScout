@@ -1,0 +1,1066 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W2963781481",
+    "target_title": "RMPE: Regional Multi-person Pose Estimation",
+    "citing_paper_id": "01567abc0357fde8ca170520033d69555705ba52",
+    "citing_title": "Vetaverse: Technologies, Applications, and Visions toward the Intersection of Metaverse, AI, Vehicles, and Transportation Systems",
+    "citing_authors": [
+      "Peng-Yuan Zhou",
+      "Jinjing Zhu",
+      "Yiting Wang",
+      "Yun-Fan Lu",
+      "Zixiang Wei",
+      "Hao Shi",
+      "Yu-Mei Ding",
+      "Yu Gao",
+      "Qing-Long Huang",
+      "Yan Shi",
+      "A. Alhilal",
+      "Lik-Hang Lee",
+      "T. Braud",
+      "Pan Hui",
+      "Lin Wang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Human Key Point Detection and Shape Reconstruction The goal of human keypoints detection is to locate the positions of keypoints of the human body, such as the head, shoulders, and knees [48], to facilitate driver and passenger monitoring.",
+    "context_position": "p.5",
+    "source_url": "https://arxiv.org/pdf/2210.15109",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Peng-Yuan Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/72050450",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jinjing Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/15522192",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yiting Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2136918521",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yun-Fan Lu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2014217",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zixiang Wei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2188997213",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2112498232",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu-Mei Ding",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2111070543",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/15042961",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qing-Long Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2111526196",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yan Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2119038422",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "A. Alhilal",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51492568",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lik-Hang Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/41177600",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "T. Braud",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2136102137",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Pan Hui",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/143966172",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lin Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2168616303",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "The goal of human keypoints detection is to locate the positions of keypoints of the human body, such as the head, shoulders, and knees [48], to facilitate driver and passenger monitoring.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.62,
+    "decision_note": "",
+    "llm_reasoning": "该句仅将[48]作为人体关键点检测定位任务的背景性引用，未说明采用、扩展或评价目标论文方法。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W2963781481",
+    "target_title": "RMPE: Regional Multi-person Pose Estimation",
+    "citing_paper_id": "cbfe36e542b2110dc36b15ffc7e5377cb211b65e",
+    "citing_title": "How digital technologies empower the safeguarding of intangible cultural heritage: a scoping review of research from 2020 to 2025",
+    "citing_authors": [
+      "Shu-Yang Wei",
+      "Lin Wang",
+      "Si-Ling Xu",
+      "Ji-Feng Xu",
+      "Meng-Cheng Wang",
+      "Jin-Lei Shi",
+      "Hao Fan",
+      "F. Gan"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://www.nature.com/articles/s40494-026-02774-3_reference.pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Shu-Yang Wei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2445076455",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lin Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2445906690",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Si-Ling Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2378246408",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ji-Feng Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/49394384",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Meng-Cheng Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2145360545",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jin-Lei Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2238152666",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Fan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2118734123",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "F. Gan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/3842462",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W2963781481",
+    "target_title": "RMPE: Regional Multi-person Pose Estimation",
+    "citing_paper_id": "df8b8397c2c1ebd1273453570d51f4c712075c6a",
+    "citing_title": "Robot Learning System Based on Target Localization and Human Demonstration for Medical Examination",
+    "citing_authors": [
+      "Weiyong Si",
+      "Zhe-Hao Jin",
+      "Ning Wang",
+      "Chen-Guang Yang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "2) ROI positioning based on improved AlphaPose: The ROI is defined as the neck region for ultrasound scanning and is localized using skeletal keypoints predicted by the improved AlphaPose. Using the target detection algorithm, the human body region of the primary person is first extracted. This region is then fed into the AlphaPose network [33] for human skeletal keypoint extraction. The architecture of the improved AlphaPose network is shown in Fig. 4.",
+    "context_position": "p.4",
+    "source_url": "https://livrepository.liverpool.ac.uk/3201909/1/1021550.pdf",
+    "paper_version": "出版社/机构开放获取版",
+    "citation_type": "METHOD_EXTENSION",
+    "citation_types": [
+      "METHOD_EXTENSION",
+      "METHOD_ADOPTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Weiyong Si",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2089052546",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhe-Hao Jin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2008146018",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ning Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2152169784",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chen-Guang Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2260627497",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "This region is then fed into the AlphaPose network [33] for human skeletal keypoint extraction.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.75,
+    "decision_note": "",
+    "llm_reasoning": "正文将区域送入 AlphaPose 网络[33]提取骨骼关键点，并称使用“改进的 AlphaPose”，表明以目标论文的 RMPE/AlphaPose 为基线方法并在此基础上改进，无显式评价。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W4401415287",
+    "target_title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+    "citing_paper_id": "804182856a55d5f70a69158260e5bc07011b90d5",
+    "citing_title": "One View, One Action: Spatially Generalizable VLAs through Observation-Aligned Experts and Cross Graph Consistency",
+    "citing_authors": [
+      "Jin-Xi Liu",
+      "Rui-Feng Zhai",
+      "Hao Liu",
+      "Guang-Run Wang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Both execute base-frame actions. large-scale robot demonstrations for direct action prediction [5, 19, 31, 46]. These models have demonstrated strong performance in language-conditioned manipulation and generalization across objects, scenes, and robot embodiments [19, 30, 31]. A major design choice in VLAs lies in how actions are encoded and generated, ranging from autoregressive prediction of discretized action tokens [19, 31, 46] to continuous action generation with diffusion [21] or flow-matching objectives [5]. Another important consideration is the reference frame in which actions are expressed.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2611.26161",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jin-Xi Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2375077787",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rui-Feng Zhai",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2067179864",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2395523432",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guang-Run Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2292001007",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "These models have demonstrated strong performance in language-conditioned manipulation and generalization across objects, scenes, and robot embodiments [19, 30, 31].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.35,
+    "decision_note": "模型判定为用途未知：上下文只出现多个编号引用，未说明目标论文对应哪一个编号，也未给出目标论文标题或作者，因此无法判断具体引用性质。",
+    "llm_reasoning": "上下文只出现多个编号引用，未说明目标论文对应哪一个编号，也未给出目标论文标题或作者，因此无法判断具体引用性质。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W4401415287",
+    "target_title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+    "citing_paper_id": "53b3ed16cc77344ec4f76a8a83c31b5a697a63f2",
+    "citing_title": "Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation",
+    "citing_authors": [
+      "Jia-Yi Liu",
+      "Ke Ye",
+      "Jia-Ming Zhou",
+      "Yu-Fei Huang",
+      "Hao-Tian Liang",
+      "Kun-Yu Lin",
+      "Jun-Wei Liang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "Introduction General-purpose robotic manipulation requires task understanding and reliable execution across diverse objects and environments [5, 28, 30, 57]. This calls for semantic and spatial reasoning, long-horizon planning, precise control, and error recovery [16, 21, 27, 40, 48, 65]. Learning-based approaches have made substantial progress in robotic manipulation [5, 6, 28, 30], supported by large-scale pretraining on diverse manipulation data [1, 43, 70]. Despite these advances, integrating broad task competence and reliable control into a single policy still demands substantial further *Equal contribution. Jiayi.LIU@connect.hkust-gz.edu.cn; ke.ye@connect.hkust-gz.edu.cn.",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/2611.32533",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jia-Yi Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2362618175",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ke Ye",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2362622737",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jia-Ming Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2510641786",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu-Fei Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2362740559",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao-Tian Liang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2365384725",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kun-Yu Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2383966042",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jun-Wei Liang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2268726427",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Learning-based approaches have made substantial progress in robotic manipulation [5, 6, 28, 30], supported by large-scale pretraining on diverse manipulation data [1, 43, 70].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.45,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅出现在一组并列的编号引用中，用于泛泛支持“大规模多样化操作数据预训练”这一背景论断，上下文未指明具体编号所指，也未说明使用其数据集、模型或方法，故只能视为背景性提及。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W4401415287",
+    "target_title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+    "citing_paper_id": "e46004a4e96686282133eba461a877975888a198",
+    "citing_title": "Intervention-Robust VLA: Diverse Demonstrations for Robot Deployment with Safety Filters",
+    "citing_authors": [
+      "Tzu-Yuan Huang",
+      "Shao-Hsuan Chang",
+      "Dai-Jie Wu",
+      "Ralf Römer",
+      "Yung-Hui Li",
+      "Stefan Sosnowski",
+      "Angela P. Schoellig",
+      "Kenneth Marino",
+      "S. Hirche"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://arxiv.org/pdf/2611.28289",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Tzu-Yuan Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2291085672",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shao-Hsuan Chang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2588668234",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dai-Jie Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2325253855",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ralf Römer",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2484505852",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yung-Hui Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2254281188",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Stefan Sosnowski",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2185308",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Angela P. Schoellig",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2258549587",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kenneth Marino",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2316561978",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "S. Hirche",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/8973704",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W2553307952",
+    "target_title": "A scalable active framework for region annotation in 3D shape collections",
+    "citing_paper_id": "4d9866cba641d80f8d33ba5ec4fd2c6b16aab4a2",
+    "citing_title": "Tutorial on Joint Embedding Predictive Architectures (JEPA): Foundations, Applications, and Future Directions",
+    "citing_authors": [
+      "M. Monemi",
+      "Maryam Chinipardaz",
+      "M. Rasti",
+      "M. Latva-aho",
+      "Mehdi Bennis"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "",
+    "paper_version": "",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "M. Monemi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2618029",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Maryam Chinipardaz",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2588906552",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "M. Rasti",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2643835",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "M. Latva-aho",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1381804818",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mehdi Bennis",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1702172",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "FULLTEXT_UNAVAILABLE",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "未取得可解析全文，引用用途未知，不计入正向证据。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W2553307952",
+    "target_title": "A scalable active framework for region annotation in 3D shape collections",
+    "citing_paper_id": "2adcdc6b830e117865616c058cee27db5831a2cc",
+    "citing_title": "PartLLM: A Unified Multimodal Foundation for 3D Part Segmentation",
+    "citing_authors": [
+      "Zhe Zhu",
+      "Yi-Heng Zhang",
+      "Peng Li",
+      "Zi-Xing Zhao",
+      "Hong-Hua Chen",
+      "Ya-Qing Zhang",
+      "Le Wan",
+      "Zhiyang Dou",
+      "Cheng Lin",
+      "Yuan Liu",
+      "Ming-Qiang Wei",
+      "Wen-Ping Wang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "2019; Zhao et al. 2021]. These methods are commonly trained and evaluated on fixed-taxonomy datasets such as ShapeNetPart [Yi et al. 2016] and PartNet [Mo et al. 2019]. This closed-world assumption limits their 178:4 • Zhe Zhu, Yiheng Zhang, Peng Li, Zixing Zhao, Honghua Chen, Yaqing Zhang, Le Wan, Zhiyang Dou, Cheng Lin, Yuan Liu, Mingqiang Wei, and Wenping Wang applicability to real 3D assets, which often contain object categories and part labels outside the predefined training taxonomy.",
+    "context_position": "p.3, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2609.25832",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "DATASET_REUSE_ONLY",
+    "citation_types": [
+      "DATASET_REUSE_ONLY",
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Zhe Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2148788588",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi-Heng Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2392999851",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peng Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2333895705",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zi-Xing Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2383293378",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hong-Hua Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/51108368",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ya-Qing Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2502612758",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Le Wan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2382351296",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhiyang Dou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1382485620",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Cheng Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2268380305",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuan Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2382840774",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ming-Qiang Wei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2348908891",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wen-Ping Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2320468506",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "These methods are commonly trained and evaluated on fixed-taxonomy datasets such as ShapeNetPart [Yi et al. 2016] and PartNet [Mo et al. 2019].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅把目标论文作为ShapeNetPart数据集的来源加以列举，用于说明现有方法在固定分类体系数据集上训练评估，未采用其主动学习方法，也无显式评价。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W2553307952",
+    "target_title": "A scalable active framework for region annotation in 3D shape collections",
+    "citing_paper_id": "d29bf4869af86917218bb3f34710bbc52d301ee5",
+    "citing_title": "X2Real: an eXtensive simulation benchmark for real-world generalist policies",
+    "citing_authors": [
+      "Liang-Wang Ruan",
+      "Jade Yang",
+      "Sherphylan Gao",
+      "Felix Gao",
+      "Kyson Liang",
+      "Galen Liu",
+      "Ligo Wu",
+      "La-Ne Jin",
+      "Guu Gu",
+      "Bevan Xie",
+      "Cloud Yan",
+      "Zong-Zi Yuan",
+      "K.-H. Luo",
+      "Emma Chen",
+      "Shu-Wen Chen",
+      "Yang Ping",
+      "Miles Guo",
+      "Rainy Sun",
+      "Kayden Zhang",
+      "Alexander Du",
+      "Rui-Hai Wu",
+      "Liang Hao",
+      "Zhao-Shuo Li",
+      "Roy Gan",
+      "Hao Wang",
+      "Qian Wang"
+    ],
+    "citing_year": 2026,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://arxiv.org/pdf/2609.27449",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Liang-Wang Ruan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/1492179598",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jade Yang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/40462990",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sherphylan Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2504003648",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Felix Gao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2504079550",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kyson Liang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2502671162",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Galen Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2504518551",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ligo Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2503873514",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "La-Ne Jin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2503921235",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guu Gu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2502666207",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bevan Xie",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2503730379",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Cloud Yan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2503717115",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zong-Zi Yuan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2484595410",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "K.-H. Luo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2250212330",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Emma Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2496359179",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shu-Wen Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2504143389",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yang Ping",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2106594845",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Miles Guo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2439659810",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rainy Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2362506067",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kayden Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2503970181",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Alexander Du",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2384767766",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rui-Hai Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/9381012",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Liang Hao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2532247984",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhao-Shuo Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2313218585",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Roy Gan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2380522450",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2277425499",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qian Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://www.semanticscholar.org/author/2370855417",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  }
+]

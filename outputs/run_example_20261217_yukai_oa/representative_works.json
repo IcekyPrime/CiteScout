@@ -1,0 +1,1348 @@
+[
+  {
+    "paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "authors": [
+      "Yushen Chen",
+      "Zhikang Niu",
+      "Ziyang Ma",
+      "Keqi Deng",
+      "Chunhui Wang",
+      "Jian Zhao",
+      "Kai Yu",
+      "Xie Chen"
+    ],
+    "year": 2025,
+    "venue": "ACL",
+    "doi": "10.48550/arXiv.2410.06885",
+    "arxiv_id": "2410.06885",
+    "acl_id": "",
+    "citation_count": 745,
+    "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model's performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 7,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 7 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 745 次",
+      "发表于 ACL 2025",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.091,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "matched",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T10:59:09.144061+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"2410.06885\" in:readme stars:>=100 fork:true",
+        "\"F5 TTS A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 3,
+      "repositories": [
+        {
+          "full_name": "SWivid/F5-TTS",
+          "url": "https://github.com/SWivid/F5-TTS",
+          "readme_url": "https://github.com/SWivid/F5-TTS#readme",
+          "stars": 15771,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "[![arXiv](https://img.shields.io/badge/arXiv-2410.06885-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2410.06885)"
+        },
+        {
+          "full_name": "lucasnewman/f5-tts-mlx",
+          "url": "https://github.com/lucasnewman/f5-tts-mlx",
+          "readme_url": "https://github.com/lucasnewman/f5-tts-mlx#readme",
+          "stars": 649,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "Implementation of [F5-TTS](https://arxiv.org/abs/2410.06885), with the [MLX](https://github.com/ml-explore/mlx) framework."
+        },
+        {
+          "full_name": "VYNCX/F5-TTS-THAI",
+          "url": "https://github.com/VYNCX/F5-TTS-THAI",
+          "readme_url": "https://github.com/VYNCX/F5-TTS-THAI#readme",
+          "stars": 169,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "[![arXiv](https://img.shields.io/badge/arXiv-2410.06885-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2410.06885)"
+        }
+      ]
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T10:59:11.531370+00:00",
+      "huggingface": {
+        "status": "matched",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T10:59:11.531618+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:filter=arxiv:2410.06885",
+          "datasets:filter=arxiv:2410.06885",
+          "models:filter=base_model:SWivid/F5-TTS",
+          "models:filter=base_model:SPRINGLab/F5-Hindi-24KHz",
+          "models:search=F5-TTS",
+          "datasets:search=F5-TTS",
+          "spaces:search=F5-TTS"
+        ],
+        "readmes_checked": 14,
+        "readme_errors": 1,
+        "assets_total": 45,
+        "assets": [
+          {
+            "kind": "models",
+            "id": "SWivid/F5-TTS",
+            "url": "https://huggingface.co/SWivid/F5-TTS",
+            "author": "SWivid",
+            "downloads": 1037348,
+            "likes": 1232,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "Misha24-10/F5-TTS_RUSSIAN",
+            "url": "https://huggingface.co/Misha24-10/F5-TTS_RUSSIAN",
+            "author": "Misha24-10",
+            "downloads": 124018,
+            "likes": 284,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "SWivid/Habibi-TTS",
+            "url": "https://huggingface.co/SWivid/Habibi-TTS",
+            "author": "SWivid",
+            "downloads": 98976,
+            "likes": 44,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "jpgallegoar/F5-Spanish",
+            "url": "https://huggingface.co/jpgallegoar/F5-Spanish",
+            "author": "jpgallegoar",
+            "downloads": 70929,
+            "likes": 258,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "firstpixel/F5-TTS-pt-br",
+            "url": "https://huggingface.co/firstpixel/F5-TTS-pt-br",
+            "author": "firstpixel",
+            "downloads": 11671,
+            "likes": 78,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "biodatlab/ThonburianTTS",
+            "url": "https://huggingface.co/biodatlab/ThonburianTTS",
+            "author": "biodatlab",
+            "downloads": 9930,
+            "likes": 12,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "SPRINGLab/F5-Hindi-24KHz",
+            "url": "https://huggingface.co/SPRINGLab/F5-Hindi-24KHz",
+            "author": "SPRINGLab",
+            "downloads": 5275,
+            "likes": 38,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "multilingual-tts/F5-TTS-OpenBible-Vietnamese",
+            "url": "https://huggingface.co/multilingual-tts/F5-TTS-OpenBible-Vietnamese",
+            "author": "multilingual-tts",
+            "downloads": 4503,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "alien79/f5-ita-test",
+            "url": "https://huggingface.co/alien79/f5-ita-test",
+            "author": "alien79",
+            "downloads": 3833,
+            "likes": 3,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "alien79/F5-TTS-italian",
+            "url": "https://huggingface.co/alien79/F5-TTS-italian",
+            "author": "alien79",
+            "downloads": 3795,
+            "likes": 17,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "KiaBush/Persian-IPA-to-Speech-F5",
+            "url": "https://huggingface.co/KiaBush/Persian-IPA-to-Speech-F5",
+            "author": "KiaBush",
+            "downloads": 3424,
+            "likes": 5,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "btsee/oron-tts",
+            "url": "https://huggingface.co/btsee/oron-tts",
+            "author": "btsee",
+            "downloads": 3420,
+            "likes": 2,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "NAMAA-Space/NAMAA-Saudi-TTS-V2",
+            "url": "https://huggingface.co/NAMAA-Space/NAMAA-Saudi-TTS-V2",
+            "author": "NAMAA-Space",
+            "downloads": 3197,
+            "likes": 14,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "SWivid/Habibi-TTS"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "travis-moore/sema-tts-afro",
+            "url": "https://huggingface.co/travis-moore/sema-tts-afro",
+            "author": "travis-moore",
+            "downloads": 3005,
+            "likes": 2,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "mrfakename/OpenF5-TTS-Base"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "IbrahimSalah/Arabic-F5-TTS-v2",
+            "url": "https://huggingface.co/IbrahimSalah/Arabic-F5-TTS-v2",
+            "author": "IbrahimSalah",
+            "downloads": 2932,
+            "likes": 41,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "Maks32rus/F5-TTS_RUSSIAN",
+            "url": "https://huggingface.co/Maks32rus/F5-TTS_RUSSIAN",
+            "author": "Maks32rus",
+            "downloads": 2766,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "base_model:SWivid/F5-TTS"
+          },
+          {
+            "kind": "models",
+            "id": "benjamin-paine/taproot-common",
+            "url": "https://huggingface.co/benjamin-paine/taproot-common",
+            "author": "benjamin-paine",
+            "downloads": 1768,
+            "likes": 5,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "Turtlemint-India/Hindi_Text_To_Speech",
+            "url": "https://huggingface.co/Turtlemint-India/Hindi_Text_To_Speech",
+            "author": "Turtlemint-India",
+            "downloads": 903,
+            "likes": 1,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SPRINGLab/F5-Hindi-24KHz"
+            ],
+            "quote": "base_model:SPRINGLab/F5-Hindi-24KHz"
+          },
+          {
+            "kind": "models",
+            "id": "marduk-ra/F5-TTS-German",
+            "url": "https://huggingface.co/marduk-ra/F5-TTS-German",
+            "author": "marduk-ra",
+            "downloads": 646,
+            "likes": 28,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "SPRINGLab/EZ-VC",
+            "url": "https://huggingface.co/SPRINGLab/EZ-VC",
+            "author": "SPRINGLab",
+            "downloads": 394,
+            "likes": 12,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "Veeru74/F5-TTS",
+            "url": "https://huggingface.co/Veeru74/F5-TTS",
+            "author": "Veeru74",
+            "downloads": 281,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "iSolver-AI/FEnet",
+            "url": "https://huggingface.co/iSolver-AI/FEnet",
+            "author": "iSolver-AI",
+            "downloads": 223,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "travis-moore/sema-tts-boost",
+            "url": "https://huggingface.co/travis-moore/sema-tts-boost",
+            "author": "travis-moore",
+            "downloads": 189,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "travis-moore/sema-tts-afro"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "sajilck/f5-tts-malayalam-v2",
+            "url": "https://huggingface.co/sajilck/f5-tts-malayalam-v2",
+            "author": "sajilck",
+            "downloads": 187,
+            "likes": 1,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "aufklarer/F5TTS-v1-Base-MLX-fp16",
+            "url": "https://huggingface.co/aufklarer/F5TTS-v1-Base-MLX-fp16",
+            "author": "aufklarer",
+            "downloads": 164,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "ersanbil/Breeze-TTS-2-Turkish-Base",
+            "url": "https://huggingface.co/ersanbil/Breeze-TTS-2-Turkish-Base",
+            "author": "ersanbil",
+            "downloads": 155,
+            "likes": 3,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "eamag/f5-tts-mlx-german",
+            "url": "https://huggingface.co/eamag/f5-tts-mlx-german",
+            "author": "eamag",
+            "downloads": 128,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "SwarajSolanke-turtle/f5-tts-hindhi",
+            "url": "https://huggingface.co/SwarajSolanke-turtle/f5-tts-hindhi",
+            "author": "SwarajSolanke-turtle",
+            "downloads": 79,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SPRINGLab/F5-Hindi-24KHz"
+            ],
+            "quote": "base_model:SPRINGLab/F5-Hindi-24KHz"
+          },
+          {
+            "kind": "models",
+            "id": "VIZINTZOR/F5-TH-ONNX",
+            "url": "https://huggingface.co/VIZINTZOR/F5-TH-ONNX",
+            "author": "VIZINTZOR",
+            "downloads": 77,
+            "likes": 3,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "SWivid/F5-TTS"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "ghostdark12/F5-TTS",
+            "url": "https://huggingface.co/ghostdark12/F5-TTS",
+            "author": "ghostdark12",
+            "downloads": 74,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "SwarajSolanke-turtle/Marathi_Text_To_Speech",
+            "url": "https://huggingface.co/SwarajSolanke-turtle/Marathi_Text_To_Speech",
+            "author": "SwarajSolanke-turtle",
+            "downloads": 62,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "arxiv_tag",
+            "base_models": [
+              "ai4bharat/IndicF5"
+            ],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "SwarajSolanke-turtle/F5-TTS-Hinglish",
+            "url": "https://huggingface.co/SwarajSolanke-turtle/F5-TTS-Hinglish",
+            "author": "SwarajSolanke-turtle",
+            "downloads": 61,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SPRINGLab/F5-Hindi-24KHz"
+            ],
+            "quote": "base_model:SPRINGLab/F5-Hindi-24KHz"
+          },
+          {
+            "kind": "models",
+            "id": "KavirAI/kavirtts",
+            "url": "https://huggingface.co/KavirAI/kavirtts",
+            "author": "KavirAI",
+            "downloads": 39,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "vdaular/f5-tts-en",
+            "url": "https://huggingface.co/vdaular/f5-tts-en",
+            "author": "vdaular",
+            "downloads": 28,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "xparmer/F5-TTS",
+            "url": "https://huggingface.co/xparmer/F5-TTS",
+            "author": "xparmer",
+            "downloads": 26,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "models",
+            "id": "SwarajSolanke-turtle/F5TTS_female_trained",
+            "url": "https://huggingface.co/SwarajSolanke-turtle/F5TTS_female_trained",
+            "author": "SwarajSolanke-turtle",
+            "downloads": 11,
+            "likes": 0,
+            "relation": "derivative",
+            "matched_by": "base_model",
+            "base_models": [
+              "SPRINGLab/F5-Hindi-24KHz"
+            ],
+            "quote": "base_model:SPRINGLab/F5-Hindi-24KHz"
+          },
+          {
+            "kind": "datasets",
+            "id": "SpeechAntiSpoofingBenchmarks/EmoSpoofTTS",
+            "url": "https://huggingface.co/datasets/SpeechAntiSpoofingBenchmarks/EmoSpoofTTS",
+            "author": "SpeechAntiSpoofingBenchmarks",
+            "downloads": 5600,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "datasets",
+            "id": "Amphion/INTP",
+            "url": "https://huggingface.co/datasets/Amphion/INTP",
+            "author": "Amphion",
+            "downloads": 1291,
+            "likes": 12,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "datasets",
+            "id": "tsinghua-ee/QualiSpeech",
+            "url": "https://huggingface.co/datasets/tsinghua-ee/QualiSpeech",
+            "author": "tsinghua-ee",
+            "downloads": 1029,
+            "likes": 25,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "datasets",
+            "id": "sulabhkatiyar/ne-tts-f5-grt",
+            "url": "https://huggingface.co/datasets/sulabhkatiyar/ne-tts-f5-grt",
+            "author": "sulabhkatiyar",
+            "downloads": 526,
+            "likes": 0,
+            "relation": "mention",
+            "matched_by": "linked_asset",
+            "base_models": [],
+            "quote": "--- language: - grt license: cc-by-4.0 task_categories: - text-to-speech tags: - tts - f5-tts - north-east-india size_categories: - 10K = 20dB) from the cleaned NE-TTS dataset, formatted for [F5-TTS](https://github.com/SWivid/F5-TTS) training. ## Stats | Metric | Value | |--------|-------| | Clips | 24,772…"
+          },
+          {
+            "kind": "datasets",
+            "id": "k2-fsa/TTS_eval_datasets",
+            "url": "https://huggingface.co/datasets/k2-fsa/TTS_eval_datasets",
+            "author": "k2-fsa",
+            "downloads": 505,
+            "likes": 5,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "datasets",
+            "id": "Pendrokar/open_tts_tracker",
+            "url": "https://huggingface.co/datasets/Pendrokar/open_tts_tracker",
+            "author": "Pendrokar",
+            "downloads": 322,
+            "likes": 30,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "datasets",
+            "id": "taqbaylit/f5tts-kabyle-dataset",
+            "url": "https://huggingface.co/datasets/taqbaylit/f5tts-kabyle-dataset",
+            "author": "taqbaylit",
+            "downloads": 221,
+            "likes": 0,
+            "relation": "mention",
+            "matched_by": "linked_asset",
+            "base_models": [],
+            "quote": "--- language: - kab tags: - text-to-speech - tts - kabyle - taqbaylit - f5-tts - berber - amazigh license: - cc-by-4.0 - other size_categories: - 10K<n<100K pretty_name: F5-TTS Kabyle Dataset dataset_info: features: - name: audio_file dtype: string - name: text dtype: string splits: train: n…"
+          },
+          {
+            "kind": "datasets",
+            "id": "Muglec/QualiSpeech",
+            "url": "https://huggingface.co/datasets/Muglec/QualiSpeech",
+            "author": "Muglec",
+            "downloads": 66,
+            "likes": 0,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2410.06885"
+          },
+          {
+            "kind": "spaces",
+            "id": "mrfakename/E2-F5-TTS",
+            "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS",
+            "author": "mrfakename",
+            "downloads": null,
+            "likes": 2945,
+            "relation": "demo",
+            "matched_by": "linked_asset",
+            "base_models": [],
+            "quote": "--- title: F5-TTS emoji: 🗣️ colorFrom: green colorTo: green sdk: gradio app_file: app.py pinned: true short_description: 'F5-TTS & E2-TTS: Zero-Shot Voice Cloning (Unofficial Demo)' sdk_version: 6.29.1 preload_from_hub: - SWivid/F5…"
+          }
+        ],
+        "summary": {
+          "models": 36,
+          "datasets": 8,
+          "spaces": 1,
+          "downloads": 1404077,
+          "likes": 5100,
+          "derivatives": 23
+        }
+      },
+      "community": {
+        "status": "matched",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T10:59:17.260175+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"2410.06885\"",
+          "hn:comment:\"2410.06885\"",
+          "hn:story:\"F5-TTS\"",
+          "hn:comment:\"F5-TTS\""
+        ],
+        "checked": 15,
+        "stories": [
+          {
+            "id": "42261909",
+            "title": "Show HN: Voice-Pro – AI Voice Cloning",
+            "url": "https://github.com/abus-aikorea/voice-pro",
+            "hn_url": "https://news.ycombinator.com/item?id=42261909",
+            "points": 271,
+            "num_comments": 189,
+            "created_at": "2024-11-28T02:37:01Z",
+            "matched_by": "short_name",
+            "quote": "…50+ Celebrity Voices - YouTube Audio Downloading - Vocal Isolation - Multi-Language Text-to-Speech (Edge-TTS, F5-TTS) - Multi-Language Translation - Powered by Whisper Engines (Whisper, Faster-Whisper, Whisper-Timestamped) Video Demos: 1. Voice-Pro Usage Tutorial: https://youtu.be/z8g8LMhoh_o 2. Voice Cloning Celebrity Podcast D…"
+          },
+          {
+            "id": "42810611",
+            "title": "Show HN: Voice-Pro – Now More Powerful and Easier to Use",
+            "url": "https://www.youtube.com/watch?v=Wfo7vQCD4no",
+            "hn_url": "https://news.ycombinator.com/item?id=42810611",
+            "points": 3,
+            "num_comments": 1,
+            "created_at": "2025-01-24T04:44:43Z",
+            "matched_by": "short_name",
+            "quote": "…(TTS) via Google Translator and Edge-TTS. 2. Zero-Shot Voice Cloning: - Generate realistic voices using E2 & F5-TTS engines. - With just 15 seconds of sample audio, you can unlock incredible voice replication capabilities. - Includes 50+ celebrity voice models for rapid cloning. 3. Hassle-Free Installation: - One-click setup vi…"
+          },
+          {
+            "id": "42580408",
+            "title": "TTS: Comparison Between XTTS-v2, F5-TTS and GPT-SoVITS-v2",
+            "url": "https://tts.x86.st/",
+            "hn_url": "https://news.ycombinator.com/item?id=42580408",
+            "points": 2,
+            "num_comments": 0,
+            "created_at": "2025-01-02T23:52:05Z",
+            "matched_by": "short_name",
+            "quote": "TTS: Comparison Between XTTS-v2, F5-TTS and GPT-SoVITS-v2 https://tts.x86.st/"
+          },
+          {
+            "id": "41860107",
+            "title": "PSA: You can clone any HuggingFace \"Spaces\" setup locally easily",
+            "url": "https://news.ycombinator.com/item?id=41860107",
+            "hn_url": "https://news.ycombinator.com/item?id=41860107",
+            "points": 2,
+            "num_comments": 0,
+            "created_at": "2024-10-16T15:18:18Z",
+            "matched_by": "short_name",
+            "quote": "…e git to clone the Space and then install it like this: git clone https://huggingface.co/spaces/mrfakename/E2-F5-TTS cd E2-F5-TTS python3 -m venv env source env/bin/activate pip install -r requirements.txt python app.py"
+          },
+          {
+            "id": "42729665",
+            "title": "Generate Speech of Your Favourite Narrator Locally with F5-TTS-MLX",
+            "url": "https://eamag.me/2025/Voice-Cloning",
+            "hn_url": "https://news.ycombinator.com/item?id=42729665",
+            "points": 1,
+            "num_comments": 0,
+            "created_at": "2025-01-16T19:21:20Z",
+            "matched_by": "short_name",
+            "quote": "Generate Speech of Your Favourite Narrator Locally with F5-TTS-MLX https://eamag.me/2025/Voice-Cloning"
+          }
+        ],
+        "comments": [
+          {
+            "id": "50070205",
+            "story_title": "Show HN: Use your OpenAI subscription to create audiobooks",
+            "story_id": "50069337",
+            "hn_url": "https://news.ycombinator.com/item?id=50070205",
+            "created_at": "2026-10-13T11:52:30Z",
+            "matched_by": "short_name",
+            "quote": "> Currently using F5-TTS Thanks for listing the model you're using, I've not really done any TTS stuff and this sounds like a fun thing to spin up."
+          },
+          {
+            "id": "50069868",
+            "story_title": "Show HN: Use your OpenAI subscription to create audiobooks",
+            "story_id": "50069337",
+            "hn_url": "https://news.ycombinator.com/item?id=50069868",
+            "created_at": "2026-10-13T11:15:19Z",
+            "matched_by": "short_name",
+            "quote": "…scan my FreshRSS sources, compile my news and generate a 'podcast' that's about 10 minutes for a morning listen. Currently using F5-TTS, but there are lot's of other models out there as well."
+          },
+          {
+            "id": "49533300",
+            "story_title": "My local model setup on an M4 Pro Mac Mini",
+            "story_id": "49529132",
+            "hn_url": "https://news.ycombinator.com/item?id=49533300",
+            "created_at": "2026-09-02T08:10:47Z",
+            "matched_by": "short_name",
+            "quote": "…se the IP owners would rather shoot each other in the face. All of this doesn't even max the available resources, so I can shovel F5-TTS into the VRAM as well and have all my DJs have good, locally created voices (or voice clones of Captain Picard and Han Solo, if I wanted to) based on zero-shot voice cloning. --> Far from \"unusable\". It just depends on the task. And I neither have to ha…"
+          },
+          {
+            "id": "48824096",
+            "story_title": "Local, CPU-Friendly, High-Quality TTS (Text-to-Speech) with Kokoro",
+            "story_id": "48821576",
+            "hn_url": "https://news.ycombinator.com/item?id=48824096",
+            "created_at": "2026-07-07T21:28:36Z",
+            "matched_by": "short_name",
+            "quote": "F5-TTS"
+          },
+          {
+            "id": "48663553",
+            "story_title": "Show HN: eBook to audiobook narration with realistic AI voices",
+            "story_id": "48661083",
+            "hn_url": "https://news.ycombinator.com/item?id=48663553",
+            "created_at": "2026-06-24T18:06:04Z",
+            "matched_by": "short_name",
+            "quote": "There are other open source models that produce very good quality: F5-TTS FishTTS (they changed their license to make money) I also did some experiments with CoquiTTS, but FishTTS was the most promising in german language samples. Along with X-Whisper it is possible to use epubs along with narrated audio files to train your f…"
+          },
+          {
+            "id": "47613187",
+            "story_title": "Ask HN: Who wants to be hired? (April 2026)",
+            "story_id": "47601858",
+            "hn_url": "https://news.ycombinator.com/item?id=47613187",
+            "created_at": "2026-04-02T11:53:34Z",
+            "matched_by": "short_name",
+            "quote": "…ComfyUI/A1111 work (LoRA and checkpoint training, custom nodes, production workflows); building German TTS pipelines (Chatterbox, F5-TTS, Qwen3-TTS); WebGL with Three.js (animated 3D face mesh, 468 MediaPipe vertices). I’m most useful when there’s a real system to build - not slides, not specs, but working software that touches hardware, APIs, and AI models. I work fast, async, and I own…"
+          },
+          {
+            "id": "45117949",
+            "story_title": "VibeVoice: A Frontier Open-Source Text-to-Speech Model",
+            "story_id": "45114245",
+            "hn_url": "https://news.ycombinator.com/item?id=45117949",
+            "created_at": "2025-09-03T16:48:45Z",
+            "matched_by": "short_name",
+            "quote": "What is your opinion about F5-TTS or Fish-TTS?"
+          },
+          {
+            "id": "44889068",
+            "story_title": "FFmpeg 8.0 adds Whisper support",
+            "story_id": "44886647",
+            "hn_url": "https://news.ycombinator.com/item?id=44889068",
+            "created_at": "2025-08-13T14:39:49Z",
+            "matched_by": "short_name",
+            "quote": "…scripts which just wait for voice commands and do things. I can pipe the results to an LLM, run commands, synthesize a voice with F5-TTS back and it's like having a local Jarvis. The main limitation is being english only."
+          }
+        ],
+        "summary": {
+          "stories": 5,
+          "comments": 9,
+          "points": 279,
+          "story_comments": 190
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "bounded_top_by_citations",
+        "checked_at": "2026-12-17T10:59:19.654663+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W4412945617",
+        "citing_total": 729,
+        "citing_checked": 200,
+        "company_papers": 76,
+        "company_share": 0.38,
+        "companies": [
+          {
+            "name": "Tencent (China)",
+            "papers": 16
+          },
+          {
+            "name": "Alibaba Group (China)",
+            "papers": 10
+          },
+          {
+            "name": "ByteDance (China)",
+            "papers": 10
+          },
+          {
+            "name": "Microsoft (United States)",
+            "papers": 10
+          },
+          {
+            "name": "Kuaishou (China)",
+            "papers": 6
+          },
+          {
+            "name": "Geely (China)",
+            "papers": 4
+          },
+          {
+            "name": "Huawei Technologies (China)",
+            "papers": 4
+          },
+          {
+            "name": "Xiaomi (China)",
+            "papers": 4
+          },
+          {
+            "name": "Microsoft (Finland)",
+            "papers": 3
+          },
+          {
+            "name": "Adobe Systems (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Meta (United States)",
+            "papers": 2
+          },
+          {
+            "name": "NetEase (China)",
+            "papers": 2
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W4405433404",
+            "title": "CosyVoice 2: Scalable Streaming Speech Synthesis with Large Language Models",
+            "year": 2024,
+            "companies": [
+              "Alibaba Group (China)"
+            ],
+            "url": "https://openalex.org/W4405433404"
+          },
+          {
+            "paper_id": "W4415035377",
+            "title": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+            "year": 2025,
+            "companies": [
+              "Alibaba Group (China)"
+            ],
+            "url": "https://openalex.org/W4415035377"
+          },
+          {
+            "paper_id": "W4415085369",
+            "title": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens",
+            "year": 2025,
+            "companies": [
+              "NetEase (China)"
+            ],
+            "url": "https://openalex.org/W4415085369"
+          },
+          {
+            "paper_id": "W4404649925",
+            "title": "WavChat: A Survey of Spoken Dialogue Models",
+            "year": 2024,
+            "companies": [
+              "Alibaba Group (China)",
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W4404649925"
+          },
+          {
+            "paper_id": "W4407245114",
+            "title": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
+            "year": 2025,
+            "companies": [
+              "ByteDance (China)"
+            ],
+            "url": "https://openalex.org/W4407245114"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "authors": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhennan Shen",
+      "Baocai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "year": 2024,
+    "venue": "AAAI",
+    "doi": "10.48550/arXiv.2308.13149",
+    "arxiv_id": "2308.13149",
+    "acl_id": "",
+    "citation_count": 190,
+    "abstract": "Recently, there has been growing interest in using Large Language Models (LLMs) for scientific research. Numerous benchmarks have been proposed to evaluate the ability of LLMs for scientific research. However, current benchmarks are mostly based on pre-collected objective questions. This design suffers from data leakage problem and lacks the evaluation of subjective Q/A ability. In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues. Based on Bloom's taxonomy, SciEval covers four dimensions to systematically evaluate scientific research ability. In particular, we design a \"dynamic\" subset based on scientific principles to prevent evaluation from potential data leakage. Both objective and subjective questions are included in SciEval. These characteristics make SciEval a more effective benchmark for scientific research ability evaluation of LLMs. Comprehensive experiments on most advanced LLMs show that, although GPT-4 achieves SOTA performance compared to other LLMs, there is still substantial room for improvement, especially for dynamic questions. The codes and data are publicly available on https://github.com/OpenDFM/SciEval.",
+    "open_access_pdf": "https://arxiv.org/pdf/2308.13149",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 8,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 8 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。 该文为末位作者；末位署名本身不能证明通讯作者或课题主导身份，需以正式版本标注为准。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 190 次",
+      "发表于 AAAI 2024",
+      "类型：基准/数据集（最多各保留 1 篇）",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.091,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "matched",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T10:59:31.520499+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"2308.13149\" in:readme stars:>=100 fork:true",
+        "\"SciEval A Multi Level Large Language Model Evaluation Benchmark for Scientific Research\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 2,
+      "repositories": [
+        {
+          "full_name": "HICAI-ZJU/Scientific-LLM-Survey",
+          "url": "https://github.com/HICAI-ZJU/Scientific-LLM-Survey",
+          "readme_url": "https://github.com/HICAI-ZJU/Scientific-LLM-Survey#readme",
+          "stars": 364,
+          "fork": false,
+          "relationship": "mention",
+          "matched_by": "arxiv",
+          "quote": "- [SciEval](https://github.com/OpenDFM/SciEval), `2023.08`. SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research, [arXiv](https://arxiv.org/abs/2308.13149)"
+        }
+      ]
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T10:59:33.753512+00:00",
+      "huggingface": {
+        "status": "matched",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T10:59:33.753548+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:filter=arxiv:2308.13149",
+          "datasets:filter=arxiv:2308.13149",
+          "models:search=SciEval",
+          "datasets:search=SciEval",
+          "spaces:search=SciEval"
+        ],
+        "readmes_checked": 5,
+        "readme_errors": 1,
+        "assets_total": 1,
+        "assets": [
+          {
+            "kind": "datasets",
+            "id": "OpenDFM/SciEval",
+            "url": "https://huggingface.co/datasets/OpenDFM/SciEval",
+            "author": "OpenDFM",
+            "downloads": 1840,
+            "likes": 8,
+            "relation": "asset",
+            "matched_by": "arxiv_tag",
+            "base_models": [],
+            "quote": "arxiv:2308.13149"
+          }
+        ],
+        "summary": {
+          "models": 0,
+          "datasets": 1,
+          "spaces": 0,
+          "downloads": 1840,
+          "likes": 8,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T10:59:37.196067+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"2308.13149\"",
+          "hn:comment:\"2308.13149\"",
+          "hn:story:\"SciEval\"",
+          "hn:comment:\"SciEval\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T10:59:39.202045+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W4393161039",
+        "citing_total": 198,
+        "citing_checked": 198,
+        "company_papers": 44,
+        "company_share": 0.2222,
+        "companies": [
+          {
+            "name": "Alibaba Group (China)",
+            "papers": 5
+          },
+          {
+            "name": "Microsoft (United States)",
+            "papers": 5
+          },
+          {
+            "name": "Ant Group (China)",
+            "papers": 4
+          },
+          {
+            "name": "Huawei Technologies (China)",
+            "papers": 4
+          },
+          {
+            "name": "IFlyTek (China)",
+            "papers": 3
+          },
+          {
+            "name": "Tencent (China)",
+            "papers": 3
+          },
+          {
+            "name": "Amazon (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Intel (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Salesforce (United States)",
+            "papers": 2
+          },
+          {
+            "name": "Autodesk (United States)",
+            "papers": 1
+          },
+          {
+            "name": "Baidu (China)",
+            "papers": 1
+          },
+          {
+            "name": "ByteDance (China)",
+            "papers": 1
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W4387356472",
+            "title": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+            "year": 2024,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W4387356472"
+          },
+          {
+            "paper_id": "W7133217858",
+            "title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+            "year": 2023,
+            "companies": [
+              "Microsoft (United States)"
+            ],
+            "url": "https://openalex.org/W7133217858"
+          },
+          {
+            "paper_id": "W4414320956",
+            "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+            "year": 2025,
+            "companies": [
+              "Amazon (United States)"
+            ],
+            "url": "https://openalex.org/W4414320956"
+          },
+          {
+            "paper_id": "W4410521503",
+            "title": "A framework for evaluating the chemical knowledge and reasoning abilities of large language models against the expertise of chemists",
+            "year": 2025,
+            "companies": [
+              "Intel (United States)"
+            ],
+            "url": "https://openalex.org/W4410521503"
+          },
+          {
+            "paper_id": "W4415025609",
+            "title": "A Survey on Test-Time Scaling in Large Language Models: What, How, Where, and How Well?",
+            "year": 2025,
+            "companies": [
+              "Salesforce (United States)"
+            ],
+            "url": "https://openalex.org/W4415025609"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "paper_id": "d569a6632e7087bee89a35ddf119221a3ba5bada",
+    "title": "Neural Network Language Model Compression With Product Quantization and Soft Binarization",
+    "authors": [
+      "Kai Yu",
+      "Rao Ma",
+      "Kaiyu Shi",
+      "Qi Liu"
+    ],
+    "year": 2020,
+    "venue": "TASLP",
+    "doi": "10.1109/TASLP.2020.3015659",
+    "arxiv_id": "",
+    "acl_id": "",
+    "citation_count": 11,
+    "abstract": "Large memory consumption of the neural network language models (NN LMs) prohibits their use in many resource-constrained scenarios. Hence, effective NN LM compression approaches that are independent of NN structures are of great interest. However, previous approaches usually achieve a high compression ratio at the cost of obvious performance loss. In this paper, two recently proposed quantization approaches, product quantization (PQ) and soft binarization are effectively combined to address the issue. PQ decomposes word embedding matrices into a Cartesian product of low dimensional subspaces and quantizes each subspace separately. Soft binarization uses a small number of float scalars and the knowledge distillation technique to recover the performance loss during the binarization. Experiments show that the proposed approaches can achieve a high compression ratio, from 70 to over 100, while still maintaining comparable performance to the uncompressed NN LM on both PPL and word error rate criteria.",
+    "open_access_pdf": "",
+    "source": "https://doi.org/10.1109/TASLP.2020.3015659",
+    "teacher_role": {
+      "author_position": 1,
+      "total_authors": 4,
+      "is_first_author": true,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "core_first",
+      "author_role_evidence": "作者列表第 1 位，共 4 位；来源：https://doi.org/10.1109/TASLP.2020.3015659。第一作者，角色分档为核心代表作（第一作者）。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 11 次",
+      "发表于 TASLP 2020",
+      "官方种子作者列表首位；保留一席第一作者代表作"
+    ],
+    "direction_relevance": 0.091,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "no_match",
+      "reason": "bounded_search",
+      "checked_at": "2026-12-17T10:59:46.872701+00:00",
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [
+        "\"10.1109/TASLP.2020.3015659\" in:readme stars:>=100 fork:true",
+        "\"Neural Network Language Model Compression With Product Quantization and Soft Binarization\" in:readme stars:>=100 fork:true"
+      ],
+      "readmes_checked": 0,
+      "repositories": []
+    },
+    "external_impact": {
+      "enabled": true,
+      "checked_at": "2026-12-17T10:59:47.881038+00:00",
+      "huggingface": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T10:59:47.881075+00:00",
+        "endpoint": "https://hf-mirror.com",
+        "note": "下载量与点赞数是平台 API 返回的平台内统计，不代表独立采用或部署；匹配依据为 arXiv 标签、base_model 标签或模型卡/README 中的标识与链接，标签不完整或未命中的资产不在本次核实范围内。",
+        "queries": [
+          "models:search=Neural Network Language Model Compression With Product Quantization",
+          "datasets:search=Neural Network Language Model Compression With Product Quantization",
+          "spaces:search=Neural Network Language Model Compression With Product Quantization"
+        ],
+        "readmes_checked": 0,
+        "readme_errors": 0,
+        "assets_total": 0,
+        "assets": [],
+        "summary": {
+          "models": 0,
+          "datasets": 0,
+          "spaces": 0,
+          "downloads": 0,
+          "likes": 0,
+          "derivatives": 0
+        }
+      },
+      "community": {
+        "status": "no_match",
+        "reason": "bounded_search",
+        "checked_at": "2026-12-17T10:59:49.028403+00:00",
+        "note": "社区帖子与评论只表示公开提及或讨论，不代表正面评价、方法采用或产业落地；本次仅保留每类检索结果前若干页中的匹配条目，未命中不代表不存在。",
+        "queries": [
+          "hn:story:\"Neural Network Language Model Compression With Product Quantization\"",
+          "hn:comment:\"Neural Network Language Model Compression With Product Quantization\""
+        ],
+        "checked": 0,
+        "stories": [],
+        "comments": [],
+        "summary": {
+          "stories": 0,
+          "comments": 0,
+          "points": 0,
+          "story_comments": 0
+        }
+      },
+      "industry": {
+        "status": "matched",
+        "reason": "all_available",
+        "checked_at": "2026-12-17T10:59:50.422751+00:00",
+        "note": "统计 OpenAlex 中引用该代表作的论文作者机构含 company 类型的比例，仅作产业界机构署名引用线索，不等同于产品采用、技术落地或商业收入；机构元数据缺失、未标注类型或仅取被引数靠前的有界样本都可能造成低估。",
+        "work_id": "W3048889251",
+        "citing_total": 18,
+        "citing_checked": 18,
+        "company_papers": 3,
+        "company_share": 0.1667,
+        "companies": [
+          {
+            "name": "IBM (United States)",
+            "papers": 1
+          },
+          {
+            "name": "Jingdong (China)",
+            "papers": 1
+          },
+          {
+            "name": "Tencent (China)",
+            "papers": 1
+          }
+        ],
+        "examples": [
+          {
+            "paper_id": "W4224929675",
+            "title": "Mixed Precision DNN Quantization for Overlapped Speech Separation and Recognition",
+            "year": 2022,
+            "companies": [
+              "Tencent (China)"
+            ],
+            "url": "https://openalex.org/W4224929675"
+          },
+          {
+            "paper_id": "W4297841445",
+            "title": "Accelerating Inference and Language Model Fusion of Recurrent Neural Network Transducers via End-to-End 4-bit Quantization",
+            "year": 2022,
+            "companies": [
+              "IBM (United States)"
+            ],
+            "url": "https://openalex.org/W4297841445"
+          },
+          {
+            "paper_id": "W3208789126",
+            "title": "The practice of speech and language processing in China",
+            "year": 2021,
+            "companies": [
+              "Jingdong (China)"
+            ],
+            "url": "https://openalex.org/W3208789126"
+          }
+        ]
+      }
+    }
+  }
+]

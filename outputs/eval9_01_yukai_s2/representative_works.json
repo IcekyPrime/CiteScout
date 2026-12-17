@@ -1,0 +1,146 @@
+[
+  {
+    "paper_id": "1434e344cb826e53a45bfed96a9d62f80fb4fcb2",
+    "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "authors": [
+      "Yushen Chen",
+      "Zhikang Niu",
+      "Ziyang Ma",
+      "Keqi Deng",
+      "Chunhui Wang",
+      "Jian Zhao",
+      "Kai Yu",
+      "Xie Chen"
+    ],
+    "year": 2025,
+    "venue": "ACL",
+    "doi": "10.48550/arXiv.2410.06885",
+    "arxiv_id": "2410.06885",
+    "acl_id": "",
+    "citation_count": 745,
+    "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model's performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/.",
+    "open_access_pdf": "",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 7,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 7 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 745 次",
+      "发表于 ACL 2025",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.091,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+    "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "authors": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhennan Shen",
+      "Baocai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "year": 2024,
+    "venue": "AAAI",
+    "doi": "10.48550/arXiv.2308.13149",
+    "arxiv_id": "2308.13149",
+    "acl_id": "",
+    "citation_count": 190,
+    "abstract": "Recently, there has been growing interest in using Large Language Models (LLMs) for scientific research. Numerous benchmarks have been proposed to evaluate the ability of LLMs for scientific research. However, current benchmarks are mostly based on pre-collected objective questions. This design suffers from data leakage problem and lacks the evaluation of subjective Q/A ability. In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues. Based on Bloom's taxonomy, SciEval covers four dimensions to systematically evaluate scientific research ability. In particular, we design a \"dynamic\" subset based on scientific principles to prevent evaluation from potential data leakage. Both objective and subjective questions are included in SciEval. These characteristics make SciEval a more effective benchmark for scientific research ability evaluation of LLMs. Comprehensive experiments on most advanced LLMs show that, although GPT-4 achieves SOTA performance compared to other LLMs, there is still substantial room for improvement, especially for dynamic questions. The codes and data are publicly available on https://github.com/OpenDFM/SciEval.",
+    "open_access_pdf": "https://arxiv.org/pdf/2308.13149",
+    "source": "xlance_seed+semanticscholar",
+    "teacher_role": {
+      "author_position": 8,
+      "total_authors": 8,
+      "is_first_author": false,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "participant",
+      "author_role_evidence": "作者列表第 8 位，共 8 位；来源：X-LANCE 官方论文数据。未取得正式版本通讯作者标注，角色分档为参与论文，通讯作者未核实。 该文为末位作者；末位署名本身不能证明通讯作者或课题主导身份，需以正式版本标注为准。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 190 次",
+      "发表于 AAAI 2024",
+      "类型：基准/数据集（最多各保留 1 篇）",
+      "提供 arXiv 全文，可核查引用语境"
+    ],
+    "direction_relevance": 0.091,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  },
+  {
+    "paper_id": "d569a6632e7087bee89a35ddf119221a3ba5bada",
+    "title": "Neural Network Language Model Compression With Product Quantization and Soft Binarization",
+    "authors": [
+      "Kai Yu",
+      "Rao Ma",
+      "Kaiyu Shi",
+      "Qi Liu"
+    ],
+    "year": 2020,
+    "venue": "TASLP",
+    "doi": "10.1109/TASLP.2020.3015659",
+    "arxiv_id": "",
+    "acl_id": "",
+    "citation_count": 11,
+    "abstract": "Large memory consumption of the neural network language models (NN LMs) prohibits their use in many resource-constrained scenarios. Hence, effective NN LM compression approaches that are independent of NN structures are of great interest. However, previous approaches usually achieve a high compression ratio at the cost of obvious performance loss. In this paper, two recently proposed quantization approaches, product quantization (PQ) and soft binarization are effectively combined to address the issue. PQ decomposes word embedding matrices into a Cartesian product of low dimensional subspaces and quantizes each subspace separately. Soft binarization uses a small number of float scalars and the knowledge distillation technique to recover the performance loss during the binarization. Experiments show that the proposed approaches can achieve a high compression ratio, from 70 to over 100, while still maintaining comparable performance to the uncompressed NN LM on both PPL and word error rate criteria.",
+    "open_access_pdf": "",
+    "source": "https://doi.org/10.1109/TASLP.2020.3015659",
+    "teacher_role": {
+      "author_position": 1,
+      "total_authors": 4,
+      "is_first_author": true,
+      "is_corresponding_author": null,
+      "is_co_first_author": null,
+      "role_tier": "core_first",
+      "author_role_evidence": "作者列表第 1 位，共 4 位；来源：https://doi.org/10.1109/TASLP.2020.3015659。第一作者，角色分档为核心代表作（第一作者）。"
+    },
+    "selection_reasons": [
+      "Semantic Scholar 被引 11 次",
+      "发表于 TASLP 2020",
+      "官方种子作者列表首位；保留一席第一作者代表作"
+    ],
+    "direction_relevance": 0.091,
+    "candidate_count": 3,
+    "github_impact": {
+      "status": "not_checked",
+      "reason": "disabled",
+      "checked_at": null,
+      "min_stars": 100,
+      "note": "stars 仅表示仓库关注度，不是采用量；README 自述不等于独立验证，未命中不等于不存在。",
+      "queries": [],
+      "readmes_checked": 0,
+      "repositories": []
+    }
+  }
+]

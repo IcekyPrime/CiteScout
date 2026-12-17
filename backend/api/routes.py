@@ -110,7 +110,7 @@ def _get_or_load(run_id: str) -> dict:
         return {}
     if not result:
         return {}
-    item = {"status": "completed", "result": result, "error": ""}
+    item = {"status": "completed", "result": result, "error": "", "archived": True}
     _save(run_id, item)
     return item
 
@@ -168,7 +168,7 @@ def get_run(run_id: str):
         "summary": {
             "works": len(result.representative_works) if result else 0,
             "evidence": len(result.evidence) if result else 0,
-            "coverage": result.coverage.model_dump(mode="json") if result else {},
+            "coverage": result.coverage.model_dump(mode="json", exclude_unset=item.get("archived", False)) if result else {},
         },
         "report_url": f"/api/research/{run_id}/report" if item["status"] == "completed" else "",
     }
@@ -192,7 +192,7 @@ def get_evidence(run_id: str):
     if not item:
         raise HTTPException(status_code=404, detail="run not found")
     result = item.get("result")
-    return [event.model_dump(mode="json") for event in (result.evidence if result else [])]
+    return [event.model_dump(mode="json", exclude_unset=item.get("archived", False)) for event in (result.evidence if result else [])]
 
 
 @router.get("/{run_id}/report")

@@ -1,0 +1,1484 @@
+[
+  {
+    "evidence_id": "E01",
+    "target_paper_id": "W2963781481",
+    "target_title": "RMPE: Regional Multi-person Pose Estimation",
+    "citing_paper_id": "W2962730651",
+    "citing_title": "OpenPose: Realtime Multi-Person 2D Pose Estimation Using Part Affinity Fields",
+    "citing_authors": [
+      "Zhe Cao",
+      "Gines Hidalgo",
+      "Tomas Simon",
+      "Shih-En Wei",
+      "Yaser Ajmal Sheikh"
+    ],
+    "citing_year": 2019,
+    "citation_context": "Wei are with Facebook Reality Labs, Pittsburgh, PA, 15213. E-mail: tomas.simon@oculus.com and shih-en.wei@oculus.com Fig. 1: Top: Multi-person pose estimation. Body parts belonging to the same person are linked, including foot keypoints (big toes, small toes, and heels). Bottom left: Part Affinity Fields (PAFs) corresponding to the limb connecting right elbow and wrist.",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/1812.08008",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Zhe Cao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102721252",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Gines Hidalgo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5087513213",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tomas Simon",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5068089881",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shih-En Wei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5071340306",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yaser Ajmal Sheikh",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5060280374",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Top: Multi-person pose estimation. Body parts belonging to the same person are linked, including foot keypoints (big toes, small toes, and heels).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.92,
+    "decision_note": "模型判定为用途未知：给定上下文仅为作者单位脚注与图1图注，未出现目标论文标题、作者或任何方法性描述，无法判断引用方式。",
+    "llm_reasoning": "给定上下文仅为作者单位脚注与图1图注，未出现目标论文标题、作者或任何方法性描述，无法判断引用方式。"
+  },
+  {
+    "evidence_id": "E02",
+    "target_paper_id": "W2963781481",
+    "target_title": "RMPE: Regional Multi-person Pose Estimation",
+    "citing_paper_id": "W3014641072",
+    "citing_title": "Deep High-Resolution Representation Learning for Visual Recognition",
+    "citing_authors": [
+      "Jingdong Wang",
+      "Ke Sun",
+      "Tianheng Cheng",
+      "Borui Jiang",
+      "Chaorui Deng",
+      "Yang Sheng Zhao",
+      "Dong Liu",
+      "Yadong Mu",
+      "Mingkui Tan",
+      "Xinggang Wang",
+      "Wenyu Liu",
+      "Bin Xiao"
+    ],
+    "citing_year": 2020,
+    "citation_context": "Method Backbone Input size #Params GFLOPs AP AP50 AP75 APM APL AR Bottom-up: keypoint detection and grouping OpenPose [15] - - - - 61.8 84.9 67.5 57.1 68.2 66.5 Associative Embedding [104] - - - - 65.5 86.8 72.3 60.6 72.6 70.2 PersonLab [108] - - - - 68.7 89.0 75.4 64.1 75.5 75.4 MultiPoseNet [72] - - - - 69.6 86.3 76.6 65.0 76.3 73.5 Top-down: human detection and single-person keypoint detection Mask-RCNN [53] ResNet-50-FPN - - - 63.1 87.3 68.7 57.8 71.4 - G-RMI [109] ResNet-101 353 × 257 42.6M 57.0 64.9 85.5 71.3 62.3 70.0 69.7 Integral Pose Regression [132] ResNet-101 256 × 256 45.0M 11.0 67.8 88.2 74.8 63.9 74.0 - G-RMI + extra data [109] ResNet-101 353 × 257 42.6M 57.0 68.5 87.1 75.5 65.8 73.3 73.3 CPN [24] ResNet-Inception 384 × 288 - - 72.1 91.4 80.0 68.7 77.2 78.5 RMPE [38] PyraNet [165] 320 × 256 28.1M 26.7 72.3 89.2 79.1 68.0 78.6 - CFN [60] - - - - 72.6 86.1 69.7 78.3 64.1 - CPN (ensemble) [24] ResNet-Inception 384 × 288 - - 73.0 91.7 80.9 69.5 78.1 79.0 SimpleBaseline [152] ResNet-152 384 × 288 68.6M 35.6 73.7 91.9 81.1 70.3 80.0 79.0 HRNetV1 HRNetV1-W32 384 × 288 28.5M 16.0 74.9 92.5 82.8 71.3 80.9 80.1 HRNetV1 HRNetV1-W48 384 × 288 63.6M 32.9 75.5 92.5 83.3 71.9 81.5 80.5 HRNetV1 + extra data HRNetV1-W48 384 × 288 63.6M 32.9 77.0 92.7 84.5 73.4 83.1 82.0 standard deviation of 2 pixel centered on the groundtruth location of each keypoint.",
+    "context_position": "p.5, §Method",
+    "source_url": "https://arxiv.org/pdf/1908.07919",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "NEGATIVE_OR_LIMITATION",
+    "citation_types": [
+      "NEGATIVE_OR_LIMITATION",
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Jingdong Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5075880303",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ke Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101919615",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tianheng Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5022657064",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Borui Jiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5022898952",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chaorui Deng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5027344351",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yang Sheng Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5056718303",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dong Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100407381",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yadong Mu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5028877572",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mingkui Tan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5032352025",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xinggang Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5037191476",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wenyu Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100665053",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Bin Xiao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103218891",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "RMPE [38] PyraNet [165] 320 × 256 28.1M 26.7 72.3 89.2 79.1 68.0 78.6 -",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.55,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为 top-down 方法之一被列入性能对比表作为基线，其报告指标（AP 72.3 等）低于论文提出的 HRNetV1（74.9/75.5）；上下文中没有文字形式的正面评价或方法采用，只能看出作为基线被对比且数值上处于劣势。"
+  },
+  {
+    "evidence_id": "E03",
+    "target_paper_id": "W2963781481",
+    "target_title": "RMPE: Regional Multi-person Pose Estimation",
+    "citing_paper_id": "W2935837427",
+    "citing_title": "Objects as Points",
+    "citing_authors": [
+      "Xingyi Zhou",
+      "Dequan Wang",
+      "Philipp Krähenbühl"
+    ],
+    "citing_year": 2019,
+    "citation_context": "Our method performs competitively with sophisticated multi-stage methods and runs in real-time. 1. Introduction Object detection powers many vision tasks like instance segmentation [7, 21, 32], pose estimation [3, 15, 39], tracking [24,27], and action recognition [5]. It has down-stream applications in surveillance [57], autonomous driving [53], and visual question answering [1]. Current object detectors represent each object through an axis-aligned bounding box that tightly encompasses the object [18, 19, 33, 43, 46].",
+    "context_position": "p.1, §Introduction",
+    "source_url": "https://arxiv.org/pdf/1904.07850",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Xingyi Zhou",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103170520",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dequan Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101424814",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Philipp Krähenbühl",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5057535281",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Object detection powers many vision tasks like instance segmentation [7, 21, 32], pose estimation [3, 15, 39], tracking [24,27], and action recognition [5].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.35,
+    "decision_note": "模型判定为用途未知：上下文仅以编号 [3, 15, 39] 泛泛提及 pose estimation 任务，未标明哪一编号对应 RMPE，也无任何针对该论文的描述或评价，无法判断引用性质。",
+    "llm_reasoning": "上下文仅以编号 [3, 15, 39] 泛泛提及 pose estimation 任务，未标明哪一编号对应 RMPE，也无任何针对该论文的描述或评价，无法判断引用性质。"
+  },
+  {
+    "evidence_id": "E04",
+    "target_paper_id": "W4401415287",
+    "target_title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+    "citing_paper_id": "W4417080391",
+    "citing_title": "MolmoAct: Action Reasoning Models that can Reason in Space",
+    "citing_authors": [
+      "Jason Lee",
+      "Jiafei Duan",
+      "Haoquan Fang",
+      "Yuquan Deng",
+      "Shuo Liu",
+      "Boyang Li",
+      "Bohan Fang",
+      "Jieyu Zhang",
+      "Yi Ru Wang",
+      "Sang-Ho Lee",
+      "Winson Han",
+      "Wilbert Pumacay",
+      "Angelica Wu",
+      "Rose C. Hendrix",
+      "Karen Farley",
+      "Eli VanderBilt",
+      "Ali Farhadi",
+      "Dieter Fox",
+      "Ranjay Krishna"
+    ],
+    "citing_year": 2026,
+    "citation_context": "The model is trained on a subset of the Open X-Embodiment (OXE) (O'Neill et al., 2024) mixture consisting of BC-Z (Jang et al., 2022), BridgeData V2 (Walke et al., 2023), and RT-1 (Brohan et al., 2022), and our in-house collected MolmoAct Dataset.",
+    "context_position": "p.3",
+    "source_url": "https://arxiv.org/pdf/2508.07917",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "DATASET_REUSE_ONLY",
+    "citation_types": [
+      "DATASET_REUSE_ONLY"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [
+      "Dieter Fox：AAAI Fellow（2011） — https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/"
+    ],
+    "honor_checks": [
+      {
+        "name": "Jason Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100657726",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiafei Duan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5027184297",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haoquan Fang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5085879597",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yi Ru Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5082014572",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sang-Ho Lee",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100330710",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Winson Han",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5044795971",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Wilbert Pumacay",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5093931955",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Rose C. Hendrix",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5053943972",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Karen Farley",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5119180999",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Eli VanderBilt",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5080415573",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ali Farhadi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101576595",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dieter Fox",
+        "status": "verified",
+        "title": "AAAI Fellow（2011）",
+        "source_url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/",
+        "identity_url": "https://openalex.org/A5108257764",
+        "reason": "引用论文作者标识与姓名对应，作者单位与 AAAI 2011 年当选条目一致：University of Washington"
+      },
+      {
+        "name": "Ranjay Krishna",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5032451496",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "The model is trained on a subset of the Open X-Embodiment (OXE) (O'Neill et al., 2024) mixture consisting of BC-Z (Jang et al., 2022), BridgeData V2 (Walke et al., 2023), and RT-1 (Brohan et al., 2022), and our in-house collected MolmoAct Dataset.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.96,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅说明训练使用了 Open X-Embodiment 数据集子集，未提及其方法、模型或评价，因此属于仅复用数据集。"
+  },
+  {
+    "evidence_id": "E05",
+    "target_paper_id": "W4401415287",
+    "target_title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+    "citing_paper_id": "W4409316940",
+    "citing_title": "Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems",
+    "citing_authors": [
+      "Bang Liu",
+      "Xinfeng Li",
+      "Jiayi Zhang",
+      "Jinlin Wang",
+      "Tanjin He",
+      "Sirui Hong",
+      "Hongzhang Liu",
+      "Shaokun Zhang",
+      "Kaitao Song",
+      "Kunlun Zhu",
+      "Yuheng Cheng",
+      "Suyuchen Wang",
+      "Xiaoqiang Wang",
+      "Yuyu Luo",
+      "Haibo Jin",
+      "Peiyan Zhang",
+      "Ollie Liu",
+      "Jiaqi Chen",
+      "Huan Zhang",
+      "Zhaoyang Yu",
+      "Haochen Shi",
+      "Boyan Li",
+      "Dekun Wu",
+      "Fengwei Teng",
+      "Xiaojun Jia",
+      "Xu, Jiawei",
+      "Jinyu Xiang",
+      "Yizhang Lin",
+      "Tianming Liu",
+      "Tongliang Liu",
+      "Yu Su",
+      "Huan Sun",
+      "Glen Berseth",
+      "Jian‐Yun Nie",
+      "Ian T Foster",
+      "Logan T. Ward",
+      "Qingyun Wu",
+      "Yu‐Cheng Gu",
+      "Mingchen Zhuge",
+      "Xinbing Liang",
+      "Xiangru Tang",
+      "Haohan Wang",
+      "Jiaxuan You",
+      "Wang, Chi",
+      "Jian Pei",
+      "Qiang Yang",
+      "Xiao-Liang Qi",
+      "Chenglin Wu"
+    ],
+    "citing_year": 2025,
+    "citation_context": "Therefore, many works take the fine-tuning paradigm to enhance the action capability of foundation models. OpenVLA [785] is built upon the Llama2 [11] language model that integrates a visual encoder based on DINOv2 [801] and SigLIP [802]. It collects a diverse set of real-world robot demonstrations from Open X-Embodiment (OXE) [803] for fine-tuning and outperforms RT-2-X [803] across different tasks, while utilizing 7× fewer parameters. Building upon OpenVLA, CogACT [783] further integrate additional diffusion action module to enhance the model capability in conducting action operation over robotic tasks. Besides, some works also explore how to enable robotic model to capture action from plain language in physical world.",
+    "context_position": "p.143",
+    "source_url": "https://arxiv.org/pdf/2504.01990",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "DATASET_REUSE_ONLY",
+    "citation_types": [
+      "DATASET_REUSE_ONLY",
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [
+      "Qiang Yang：AAAI Fellow（2013） — https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/"
+    ],
+    "honor_checks": [
+      {
+        "name": "Bang Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100691219",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xinfeng Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101702532",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiayi Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100612301",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jinlin Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101790104",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tanjin He",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5017524548",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sirui Hong",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5056611458",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hongzhang Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5091109818",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Shaokun Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5023146284",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kaitao Song",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5028035527",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kunlun Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101074704",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuheng Cheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5113092680",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Suyuchen Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166019428",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiaoqiang Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5078792155",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuyu Luo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100614732",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haibo Jin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5165946238",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Peiyan Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5073382156",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ollie Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5041927922",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiaqi Chen",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5079259826",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Huan Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5107933412",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhaoyang Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5109268296",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haochen Shi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5066687788",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Boyan Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5068313947",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dekun Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5079247965",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fengwei Teng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166019429",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiaojun Jia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101236446",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jinyu Xiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166019430",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yizhang Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100599539",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tianming Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100647156",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Tongliang Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5065250332",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu Su",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5075435632",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Huan Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100824702",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Glen Berseth",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5045351810",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian‐Yun Nie",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5018977183",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ian T Foster",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5032231503",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Logan T. Ward",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5021403239",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qingyun Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5035700889",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yu‐Cheng Gu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5008346603",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Mingchen Zhuge",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5030077358",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xinbing Liang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166019431",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xiangru Tang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5108999586",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Haohan Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101892837",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiaxuan You",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5003491365",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jian Pei",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5062247330",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qiang Yang",
+        "status": "verified",
+        "title": "AAAI Fellow（2013）",
+        "source_url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/",
+        "identity_url": "https://openalex.org/A5100636286",
+        "reason": "引用论文作者标识与姓名对应，作者单位与 AAAI 2013 年当选条目一致：Hong Kong University of Science and Technology"
+      },
+      {
+        "name": "Xiao-Liang Qi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5103264319",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Chenglin Wu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5112523784",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "It collects a diverse set of real-world robot demonstrations from Open X-Embodiment (OXE) [803] for fine-tuning and outperforms RT-2-X [803] across different tasks",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅说明 OpenVLA 从 Open X-Embodiment(OXE) 收集真实机器人演示数据用于微调，属于使用目标论文发布的数据集；RT-2-X 仅作为被超越的基线被顺带提及，无实质方法采用或评价。"
+  },
+  {
+    "evidence_id": "E06",
+    "target_paper_id": "W4401415287",
+    "target_title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+    "citing_paper_id": "W4414901575",
+    "citing_title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+    "citing_authors": [
+      "Nvidia Nvidia",
+      ":",
+      "Johan Björck",
+      "Fernando Castañeda",
+      "Nikita Chernyadev",
+      "Xingye Da",
+      "Runyu Ding",
+      "Linxi Fan",
+      "Fang Yu",
+      "Dieter Fox",
+      "Fengyuan Hu",
+      "Spencer Huang",
+      "Joel Jang",
+      "Zhenyu Jiang",
+      "Jan Kautz",
+      "Kaushil Kundalia",
+      "Lawrence Lao",
+      "Z. Y. Li",
+      "Zongyu Lin",
+      "Kevin Lin",
+      "Guilin Liu",
+      "Edith Llontop",
+      "Loïc Magne",
+      "Ajay Mandlekar",
+      "Avnish Narayan",
+      "Soroush Nasiriany",
+      "Scott Reed",
+      "You Liang Tan",
+      "Guanzhi Wang",
+      "Zu Wang",
+      "Jing Wang",
+      "Qi Wang",
+      "Jiannan Xiang",
+      "Yuqi Xie",
+      "Yinzhen Xu",
+      "Zhenjia Xu",
+      "Seonghyeon Ye",
+      "Zhiding Yu",
+      "Ao Zhang",
+      "Hao Zhang",
+      "Yizhou Zhao",
+      "Ruijie Zheng",
+      "Yuke Zhu"
+    ],
+    "citing_year": 2025,
+    "citation_context": "Recently, this approach has been scaled by utilizing large teams of human operators and robot fleets over extended periods of time (e.g., months), resulting in large-scale robot manipulation datasets with thousands of hours of demonstrations (AgiBot-World-Contributors et al., 2025; Black et al., 2024; Brohan et al., 2022, 2023; Ebert et al., 2022; Lynch et al., 2023; O'Neill et al., 2024).",
+    "context_position": "p.17, §Related Work",
+    "source_url": "https://arxiv.org/pdf/2503.14734",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "BACKGROUND_MENTION",
+    "citation_types": [
+      "BACKGROUND_MENTION"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Nvidia Nvidia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5083493614",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Johan Björck",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5021406460",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fernando Castañeda",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022270",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Nikita Chernyadev",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5026226476",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Xingye Da",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5082198354",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Runyu Ding",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5032013734",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Linxi Fan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5054905472",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Fang Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5112758711",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Dieter Fox",
+        "status": "candidate",
+        "title": "AAAI Fellow",
+        "source_url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/elected-aaai-fellows/",
+        "identity_url": "https://openalex.org/A5031489518",
+        "reason": "名录姓名相同，缺少一致的作者单位"
+      },
+      {
+        "name": "Fengyuan Hu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5025364445",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Spencer Huang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022267",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Joel Jang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5017598734",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhenyu Jiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5018312985",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jan Kautz",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5056503617",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kaushil Kundalia",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5011769727",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Lawrence Lao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022268",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Z. Y. Li",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5045714217",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zongyu Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5059107403",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kevin Lin",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5074764224",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guilin Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5027767877",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Edith Llontop",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5079731431",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Loïc Magne",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5052741504",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ajay Mandlekar",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5026180478",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Avnish Narayan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5057659308",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Soroush Nasiriany",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5022444244",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Scott Reed",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022269",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "You Liang Tan",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102674055",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Guanzhi Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5126405010",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zu Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5088988111",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jing Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022271",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Qi Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022272",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Jiannan Xiang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100562747",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuqi Xie",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5102516944",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yinzhen Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5114062388",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhenjia Xu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101340675",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Seonghyeon Ye",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5079527195",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Zhiding Yu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5054586129",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ao Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100437602",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Zhang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5166022273",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yizhou Zhao",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5101403543",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ruijie Zheng",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5013554787",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yuke Zhu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5030826237",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "resulting in large-scale robot manipulation datasets with thousands of hours of demonstrations (AgiBot-World-Contributors et al., 2025; Black et al., 2024; Brohan et al., 2022, 2023; Ebert et al., 2022; Lynch et al., 2023; O'Neill et al., 2024).",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.85,
+    "decision_note": "",
+    "llm_reasoning": "目标论文仅作为规模化机器人操作数据集相关工作列表中的一项被并列引用，无采用其方法、数据集或评价的实质描述。"
+  },
+  {
+    "evidence_id": "E07",
+    "target_paper_id": "W2553307952",
+    "target_title": "A scalable active framework for region annotation in 3D shape collections",
+    "citing_paper_id": "W2624503621",
+    "citing_title": "PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
+    "citing_authors": [
+      "Charles R. Qi",
+      "Li Yi",
+      "Hao Su",
+      "Leonidas J. Guibas"
+    ],
+    "citing_year": 2017,
+    "citation_context": "",
+    "context_position": "",
+    "source_url": "https://arxiv.org/pdf/1706.02413",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Charles R. Qi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5027357870",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Li Yi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100419940",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Su",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100627109",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Leonidas J. Guibas",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5111954013",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": false,
+    "confidence": 0.0,
+    "decision_note": "已取得全文，但未能定位到明确引用语境，标记未知。",
+    "llm_reasoning": ""
+  },
+  {
+    "evidence_id": "E08",
+    "target_paper_id": "W2553307952",
+    "target_title": "A scalable active framework for region annotation in 3D shape collections",
+    "citing_paper_id": "W2950642167",
+    "citing_title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+    "citing_authors": [
+      "Charles R. Qi",
+      "Hao Su",
+      "Kaichun Mo",
+      "Leonidas J. Guibas"
+    ],
+    "citing_year": 2016,
+    "citation_context": "Segmentation results on ShapeNet part dataset. Metric is mIoU(%) on points. We compare with two traditional methods [27] and [29] and a 3D fully convolutional network baseline proposed by us. Our PointNet method achieved the state-of-the-art in mIoU. training and 2,468 for testing.",
+    "context_position": "p.6, §Experiment",
+    "source_url": "https://arxiv.org/pdf/1612.00593",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "UNKNOWN",
+    "citation_types": [
+      "UNKNOWN"
+    ],
+    "stance": "UNCLEAR",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Charles R. Qi",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5027357870",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Hao Su",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100627109",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Kaichun Mo",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5051488351",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Leonidas J. Guibas",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5111954013",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "Segmentation results on ShapeNet part dataset. Metric is mIoU(%) on points.",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.75,
+    "decision_note": "模型判定为用途未知：上下文仅提到在ShapeNet part数据集上评估，未明确指认目标论文或其方法/数据集，无法判断引用性质。",
+    "llm_reasoning": "上下文仅提到在ShapeNet part数据集上评估，未明确指认目标论文或其方法/数据集，无法判断引用性质。"
+  },
+  {
+    "evidence_id": "E09",
+    "target_paper_id": "W2553307952",
+    "target_title": "A scalable active framework for region annotation in 3D shape collections",
+    "citing_paper_id": "W2979750740",
+    "citing_title": "Dynamic Graph CNN for Learning on Point Clouds",
+    "citing_authors": [
+      "Yue Wang",
+      "Yongbin Sun",
+      "Ziwei Liu",
+      "Sanjay Emani Sarma",
+      "Michael M. Bronstein",
+      "Justin Solomon"
+    ],
+    "citing_year": 2019,
+    "citation_context": "Results of our model with different numbers of nearest neighbors. 4.4 Part Segmentation Data. We extend our EdgeConv model architectures for part segmentation task on ShapeNet part dataset [Yi et al. 2016]. For this task, each point from a point cloud set is classified into one of a few predefined part category labels. The dataset contains 16,881 3D shapes from 16 object categories, annotated with 50 parts in total.",
+    "context_position": "p.8",
+    "source_url": "https://arxiv.org/pdf/1801.07829",
+    "paper_version": "arXiv 预印本",
+    "citation_type": "DATASET_REUSE_ONLY",
+    "citation_types": [
+      "DATASET_REUSE_ONLY"
+    ],
+    "stance": "NEUTRAL",
+    "author_honor_evidence": [],
+    "honor_checks": [
+      {
+        "name": "Yue Wang",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100372061",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Yongbin Sun",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5018812000",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Ziwei Liu",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5100406050",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Sanjay Emani Sarma",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5019788273",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Michael M. Bronstein",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5013638126",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      },
+      {
+        "name": "Justin Solomon",
+        "status": "unverified",
+        "title": "",
+        "source_url": "",
+        "identity_url": "https://openalex.org/A5036542947",
+        "reason": "仅有论文作者标识，未找到匹配的当选记录"
+      }
+    ],
+    "verified_quote": "We extend our EdgeConv model architectures for part segmentation task on ShapeNet part dataset [Yi et al. 2016].",
+    "verification_status": "VERIFIED_FULLTEXT",
+    "quote_verified": true,
+    "confidence": 0.93,
+    "decision_note": "",
+    "llm_reasoning": "上下文仅将 [Yi et al. 2016] 作为 ShapeNet part 数据集的来源引用，用于部件分割实验的数据说明，未提及采用或评价其主动学习框架方法。"
+  }
+]

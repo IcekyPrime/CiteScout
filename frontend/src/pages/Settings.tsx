@@ -96,9 +96,7 @@ export default function Settings() {
 
       <div className="settings-grid">
         <section className="card">
-          <SectionTitle extra={<span className="muted small">{API_BASE}/api/config</span>}>
-            {t('LLM 调用配置', 'LLM settings')}
-          </SectionTitle>
+          <SectionTitle>{t('LLM 调用配置', 'LLM settings')}</SectionTitle>
 
           <div className="form-grid">
             <label className="field">
@@ -195,8 +193,8 @@ export default function Settings() {
 
           <p className="muted small">
             {t(
-              'arXiv 无需 API Key；Acemap 无稳定公开 REST API，后端每次运行只做可用性探测并把结果写入 coverage.json 与报告，不作为引用证据来源。',
-              'arXiv needs no API key. Acemap exposes no stable public REST API: each run only probes its availability and records the result in coverage.json and the report; it is never used as citation evidence.',
+              'arXiv 无需 API Key。',
+              'arXiv needs no API key.',
             )}
           </p>
         </section>

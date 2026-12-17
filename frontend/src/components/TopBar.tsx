@@ -59,7 +59,7 @@ export function TopBar({ bundle }: { bundle?: RunBundle | null }) {
         {bundle ? (
           <div className="top-actions">
             <button className="btn" type="button" onClick={onDownloadReport}>
-              {t('下载报告', 'Download report')}
+              {t('下载原始报告', 'Download original report')}
             </button>
             <button className="btn btn-ghost" type="button" onClick={onExport}>
               {t('导出证据表', 'Export CSV')}

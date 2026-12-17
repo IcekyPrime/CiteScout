@@ -1,18 +1,28 @@
 import { usePrefs } from '../app/prefs';
 import { CitationBar } from '../components/CitationBar';
 import { CoverageFunnel } from '../components/CoverageFunnel';
+import { ExternalImpactOverview } from '../components/ExternalImpactOverview';
 import { ScholarCard } from '../components/ScholarCard';
 import { ScopePanel } from '../components/ScopePanel';
 import { WorkCard } from '../components/WorkCard';
 import { Banner, SectionTitle } from '../components/common';
 import type { RunBundle } from '../data/contract';
-import { coverageCheck, typeDistribution } from '../data/derive';
+import { coverageCheck, isSupportedSource, typeDistribution } from '../data/derive';
 
 export default function Overview({ bundle }: { bundle: RunBundle }) {
   const { t } = usePrefs();
   const distribution = typeDistribution(bundle.evidence);
   const check = coverageCheck(bundle, t);
-  const failedSources = Object.entries(bundle.coverage.failed_sources ?? {});
+  const failedSources = Object.entries(bundle.coverage.failed_sources ?? {}).filter(([id]) => isSupportedSource(id));
+  const retiredSources = Object.keys(bundle.coverage.source_status ?? {})
+    .filter((id) => !isSupportedSource(id))
+    .map((id) => id.toLowerCase());
+  const notes = bundle.coverage.notes.filter((note) => {
+    const source = note.trim().split(/[\s:：]/, 1)[0].toLowerCase();
+    if (retiredSources.includes(source)) return false;
+    // 最早的归档没有 source_status，只能从当时生成的探测说明识别来源。
+    return isSupportedSource(source) || !/^\S+\s+当前无稳定公开 REST API，本次未将其作为引用证据来源/.test(note.trim());
+  });
 
   return (
     <div className="view">
@@ -24,7 +34,7 @@ export default function Overview({ bundle }: { bundle: RunBundle }) {
         </h2>
         <div className="hero-actions">
           <a className="btn btn-ghost" href={bundle.reportUrl} target="_blank" rel="noopener noreferrer">
-            {t('在线查看报告 ↗', 'View report ↗')}
+            {t('查看原始报告 ↗', 'View original report ↗')}
           </a>
         </div>
       </section>
@@ -80,13 +90,15 @@ export default function Overview({ bundle }: { bundle: RunBundle }) {
         )}
       </section>
 
+      <ExternalImpactOverview bundle={bundle} />
+
       <section className="card">
         <SectionTitle>{t('覆盖说明与已知局限', 'Coverage notes and known limits')}</SectionTitle>
-        {bundle.coverage.notes.length === 0 ? (
+        {notes.length === 0 ? (
           <p className="muted">{t('后端未记录覆盖说明。', 'No coverage notes were recorded.')}</p>
         ) : (
           <ul className="limits">
-            {bundle.coverage.notes.map((note, i) => (
+            {notes.map((note, i) => (
               <li key={i}>{note}</li>
             ))}
           </ul>

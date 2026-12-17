@@ -9,6 +9,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from backend.agent.trace import cache_hit, traced_request
 from backend.config import settings
 from backend.utils import read_json, write_json
 
@@ -64,13 +65,14 @@ class HttpClient:
         if cache and cache_path.exists():
             cached = read_json(cache_path)
             if cached is not None:
+                cache_hit(source, 'get_json')
                 return cached
 
         last_error: Exception | None = None
         for attempt in range(settings.http_max_retries):
             self._throttle(url)
             try:
-                resp = self.session.get(
+                resp = traced_request(self.session.get, source, 'get_json', 'GET', attempt + 1,
                     url,
                     params=params,
                     timeout=settings.request_timeout,
@@ -89,11 +91,11 @@ class HttpClient:
                     continue
                 if 500 <= resp.status_code < 600:
                     time.sleep(2 * (attempt + 1))
-                    last_error = ProviderError(source, resp.text[:200], resp.status_code)
+                    last_error = ProviderError(source, f"status {resp.status_code}", resp.status_code)
                     continue
-                raise ProviderError(source, resp.text[:300], resp.status_code)
+                raise ProviderError(source, f"status {resp.status_code}", resp.status_code)
             except requests.RequestException as exc:
-                last_error = ProviderError(source, str(exc))
+                last_error = ProviderError(source, type(exc).__name__)
                 time.sleep(2 * (attempt + 1))
         raise last_error or ProviderError(source, "request failed")
 
@@ -108,13 +110,15 @@ class HttpClient:
         key = url + "?" + json.dumps(params or {}, sort_keys=True)
         cache_path = self._cache_path(key, ".txt")
         if cache and cache_path.exists():
-            return cache_path.read_text(encoding="utf-8", errors="ignore")
+            text = cache_path.read_text(encoding="utf-8", errors="ignore")
+            cache_hit(source, 'get_text')
+            return text
 
         last_error: Exception | None = None
         for attempt in range(settings.http_max_retries):
             self._throttle(url)
             try:
-                resp = self.session.get(
+                resp = traced_request(self.session.get, source, 'get_text', 'GET', attempt + 1,
                     url,
                     params=params,
                     timeout=settings.request_timeout,
@@ -131,9 +135,9 @@ class HttpClient:
                     time.sleep(2 * (attempt + 1))
                     last_error = ProviderError(source, f"status {resp.status_code}", resp.status_code)
                     continue
-                raise ProviderError(source, resp.text[:300], resp.status_code)
+                raise ProviderError(source, f"status {resp.status_code}", resp.status_code)
             except requests.RequestException as exc:
-                last_error = ProviderError(source, str(exc))
+                last_error = ProviderError(source, type(exc).__name__)
                 time.sleep(2 * (attempt + 1))
         raise last_error or ProviderError(source, "request failed")
 
@@ -148,7 +152,7 @@ class HttpClient:
         for attempt in range(settings.http_max_retries):
             self._throttle(url)
             try:
-                resp = self.session.post(
+                resp = traced_request(self.session.post, source, 'post_json', 'POST', attempt + 1,
                     url,
                     params=params,
                     json=payload,
@@ -160,22 +164,23 @@ class HttpClient:
                     time.sleep(3 * (attempt + 1))
                     last_error = ProviderError(source, f"status {resp.status_code}", resp.status_code)
                     continue
-                raise ProviderError(source, resp.text[:300], resp.status_code)
+                raise ProviderError(source, f"status {resp.status_code}", resp.status_code)
             except requests.RequestException as exc:
-                last_error = ProviderError(source, str(exc))
+                last_error = ProviderError(source, type(exc).__name__)
                 time.sleep(2 * (attempt + 1))
         raise last_error or ProviderError(source, "request failed")
 
     def download_pdf(self, url: str, dest: Path, source: str = "http") -> bool:
         if dest.exists() and dest.stat().st_size > 2000:
+            cache_hit(source, 'download_pdf')
             return True
         dest.parent.mkdir(parents=True, exist_ok=True)
         last_error: Exception | None = None
-        attempts = 2 if source in ("arxiv", "acl") else 1
+        attempts = 3 if source in ("arxiv", "acl") else 2
         for attempt in range(attempts):
             self._throttle(url)
             try:
-                resp = self.session.get(
+                resp = traced_request(self.session.get, source, 'download_pdf', 'GET', attempt + 1,
                     url,
                     timeout=(8, 40),
                     stream=True,
@@ -205,7 +210,14 @@ class HttpClient:
                     if fh.read(5) != b"%PDF-":
                         tmp.unlink(missing_ok=True)
                         raise ProviderError(source, "not a pdf")
-                tmp.replace(dest)
+                for attempt in range(3):
+                    try:
+                        tmp.replace(dest)
+                        break
+                    except PermissionError:
+                        if attempt == 2:
+                            raise
+                        time.sleep(0.5)
                 return True
             except ProviderError as exc:
                 last_error = exc
@@ -213,9 +225,16 @@ class HttpClient:
                 if exc.status in (403, 404):
                     break
             except requests.RequestException as exc:
-                last_error = ProviderError(source, str(exc))
+                last_error = ProviderError(source, type(exc).__name__)
                 dest.with_suffix(".part").unlink(missing_ok=True)
                 time.sleep(2)
+            except PermissionError as exc:
+                last_error = ProviderError(source, "file busy")
+                try:
+                    dest.with_suffix(".part").unlink(missing_ok=True)
+                except OSError:
+                    pass
+                time.sleep(1)
         if last_error:
             raise last_error
         return False
